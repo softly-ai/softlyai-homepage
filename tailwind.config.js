@@ -1,0 +1,38 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    fontSize: {
+      headline1: "64px",
+      headline2: "48px",
+      headline3: "36px",
+      headline4: "24px",
+      headline5: "20px",
+      label: "14px",
+    },
+    colors: {
+      gray000: "#FFFFFF",
+      gray100: "#F5F5F5",
+      gray200: "#EEEEEE",
+      gray300: "#E0E0E0",
+      gray400: "#BDBDBD",
+      gray500: "#9E9E9E",
+      gray600: "#757575",
+      gray700: "#616161",
+      gray800: "#424242",
+      gray900: "#000000",
+      yellow050: "#FFFBE6",
+      yellow100: "#FFF2B0",
+      yellow200: "#FFEC8A",
+      yellow300: "#FFE454",
+      yellow400: "#FFDE33",
+      yellow500: "#FFD600",
+      yellow600: "#E8C300",
+      yellow700: "#B59800",
+      yellow800: "#8C7600",
+      yellow900: "#6B5A00",
+    },
+    extend: {},
+  },
+  plugins: [],
+};
