@@ -21,4 +21,13 @@ body {
   .button.ghost {
     @apply border border-yellow500 text-yellow500;
   }
+
+  .footer-link {
+    @apply text-gray400 font-normal py-2 px-4;
+    transition: all 0.2s ease;
+  }
+
+  .footer-link:hover {
+    @apply text-gray000;
+  }
 }
