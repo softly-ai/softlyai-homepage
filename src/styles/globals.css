@@ -8,3 +8,17 @@ body {
   background-color: #1b1a17;
   color: #ffffff;
 }
+
+@layer components {
+  .button {
+    @apply py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer;
+  }
+
+  .button.cta {
+    @apply bg-yellow500;
+  }
+
+  .button.ghost {
+    @apply border border-yellow500 text-yellow500;
+  }
+}
