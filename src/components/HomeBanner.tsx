@@ -11,8 +11,12 @@ export default function HomeBanner() {
             <br />
             비즈니스 성장을 달성하세요.
           </h2>
-          <p className="text-label font-medium">나의 비즈니스에 최적화된 개발된 AI 솔루션을 얻을 수 있습니다.</p>
-          <p className="text-label font-medium">Softly.AI와 함께 비즈니스를 다음 단계로 발전시키세요.</p>
+          <p className="text-label font-medium md:text-headline4">
+            나의 비즈니스에 최적화된 개발된 AI 솔루션을 얻을 수 있습니다.
+          </p>
+          <p className="text-label font-medium md:text-headline4">
+            Softly.AI와 함께 비즈니스를 다음 단계로 발전시키세요.
+          </p>
         </div>
         <div className="">
           <Link href="/" className="cta button inline-block">
