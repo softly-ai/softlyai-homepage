@@ -10,6 +10,9 @@ body {
 }
 
 @layer components {
+  .app-container {
+    @apply container mx-auto p-4;
+  }
   .button {
     @apply py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer;
   }
