@@ -18,7 +18,7 @@ export default function AppHeader(props: Props) {
 
   return (
     <header>
-      <div className="container mx-auto p-4 flex gap-6 items-center justify-between">
+      <div className="app-container flex gap-6 items-center justify-between">
         <h1 className="flex-0">
           <Link href="/">
             <Image src={Logo} alt="SoftlyAI" width={126} />
@@ -31,7 +31,7 @@ export default function AppHeader(props: Props) {
             ))}
           </div>
           <Link href="/" legacyBehavior>
-            <a className="button cta">Talk to Sales</a>
+            <a className="button cta">AI 도입 문의하기</a>
           </Link>
         </nav>
         <button type="button" className="flex md:hidden" onClick={props.onHamburgerClick}>
