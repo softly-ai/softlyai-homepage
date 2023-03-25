@@ -40,10 +40,14 @@ export default function NavItem(props: Props) {
 type NavItemExpandedProps = React.PropsWithChildren<{ navItems: Navigation[] }>;
 function NavItemExpanded(props: NavItemExpandedProps) {
   const navList = props.navItems.map((nav) => (
-    <div key={nav.label} className="p-2">
-      <Link href={nav.url!}>{nav.label}</Link>
-    </div>
+    <Link key={nav.label} href={nav.url!} legacyBehavior>
+      <a className="pl-2 py-2">{nav.label}</a>
+    </Link>
   ));
 
-  return <div className="absolute top-12 left-0 bg-gray800 rounded p-2 flex flex-col gap-1 font-bold">{navList}</div>;
+  return (
+    <div className="bg-gray800 absolute top-12 left-0 rounded flex flex-col p-2 font-bold min-w-[120px] drop-shadow-lg">
+      {navList}
+    </div>
+  );
 }

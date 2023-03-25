@@ -13,7 +13,7 @@ export default function MobileNavbar(props: Props) {
   ));
 
   return (
-    <div className="z-50 fixed top-15 right-0 h-full w-full p-4 bg-[#1b1a17]">
+    <div className="z-50 fixed top-16 right-0 h-full w-full p-4 bg-[#1b1a17]">
       <nav className="flex flex-col py-2 px-16 font-bold">{navItems}</nav>
     </div>
   );

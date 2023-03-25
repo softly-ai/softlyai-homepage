@@ -1,15 +1,35 @@
 import Image from "next/image";
 import Link from "next/link";
+import routes from "@/routes";
+import { Navigation } from "@/types";
 import Blog from "../../public/icons/blog.png";
 import Facebook from "../../public/icons/facebook.png";
 import LinkedIn from "../../public/icons/linkedin.png";
 import Logo from "../../public/images/logo.png";
 
 export default function AppFooterContainer() {
+  const flattenRoutes = routes.reduce((acc, route) => {
+    if (route.subNavItems) {
+      return [...acc, ...route.subNavItems];
+    }
+    return [...acc, route];
+  }, [] as Array<Partial<Navigation>>);
+
+  const gridItems = Array.from({ length: 6 }, (_, index) => {
+    const route = flattenRoutes[index];
+    return (
+      route && (
+        <Link key={index} href={route.url!} className="footer-link">
+          {route.label}
+        </Link>
+      )
+    );
+  });
+
   return (
     <footer>
-      <div className="container mx-auto p-4 py-16">
-        <div className="flex justify-between mb-10">
+      <div className="app-container py-16">
+        <div className="flex flex-col gap-10 md:flex-row justify-between mb-10">
           <div className="flex flex-col gap-6">
             <Image src={Logo} width={128} alt="SoftlyAI" />
             <p className="text-label text-gray100">
@@ -17,48 +37,10 @@ export default function AppFooterContainer() {
             </p>
           </div>
           <nav className="flex gap-3">
-            <div className="products-nav">
-              <h3 className="font-bold px-4 pb-3">Products</h3>
-              <div className="flex flex-col">
-                <Link className="footer-link" href="/extract">
-                  /extract
-                </Link>
-                <Link className="footer-link" href="/detect">
-                  /detect
-                </Link>
-                <Link className="footer-link" href="/moderate">
-                  /moderate
-                </Link>
-              </div>
-            </div>
-            <div className="publications-nav">
-              <h3 className="font-bold px-4 pb-3">Publications</h3>
-            </div>
-            <div className="company-nav">
-              <h3 className="font-bold px-4 pb-3">Company</h3>
-              <div className="flex flex-col">
-                <Link className="footer-link" href="/about">
-                  About
-                </Link>
-                <Link className="footer-link" href="https://blog.softly.ai" target="_blank" rel="noopener noreferrer">
-                  Blog
-                </Link>
-                <Link
-                  className="footer-link"
-                  href="https://careers.softly.ai/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Careers
-                </Link>
-                <Link className="footer-link" href="/press">
-                  Press
-                </Link>
-              </div>
-            </div>
+            <div className="grid grid-cols-2 grid-rows-3">{gridItems}</div>
           </nav>
         </div>
-        <div className="flex justify-between">
+        <div className="flex flex-col gap-2 md:flex-row justify-between">
           <div>
             <p className="text-label text-gray100">2023 © SoftlyAI. All Rights Reserved</p>
           </div>
