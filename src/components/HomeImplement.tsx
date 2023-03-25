@@ -6,7 +6,7 @@ type Strength = { imgSrc: StaticImageData; title: string; description: string };
 
 type Props = React.PropsWithChildren<{ strenghts: Strength[] }>;
 
-export default function HomeImplementSection(props: Props) {
+export default function HomeImplement(props: Props) {
   return (
     <div className="bg-gray900">
       <div className="app-container py-16 flex flex-col gap-10 md:py-20 md:gap-16">

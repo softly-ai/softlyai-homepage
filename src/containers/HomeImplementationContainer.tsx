@@ -1,4 +1,4 @@
-import HomeImplementSection from "@/components/HomeImplementSection";
+import HomeImplement from "@/components/HomeImplement";
 import Strenght1Img from "../../public/images/strength-arrow-up.png";
 import Strenght2Img from "../../public/images/strength-click.png";
 
@@ -16,5 +16,5 @@ export default function HomeImplementationContainer() {
     },
   ];
 
-  return <HomeImplementSection strenghts={strengths} />;
+  return <HomeImplement strenghts={strengths} />;
 }
