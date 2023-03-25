@@ -1,11 +1,13 @@
 import HomeBanner from "@/components/HomeBanner";
-import HomeImplementSection from "@/components/HomeImplementSection";
+import HomeExploreContainer from "@/containers/HomeExploreContainer";
+import HomeImplementationContainer from "@/containers/HomeImplementationContainer";
 
 export default function Home() {
   return (
     <>
       <HomeBanner />
-      <HomeImplementSection />
+      <HomeImplementationContainer />
+      <HomeExploreContainer />
     </>
   );
 }
