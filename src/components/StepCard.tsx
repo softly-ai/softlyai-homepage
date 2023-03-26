@@ -24,7 +24,7 @@ export default function StepCard(props: Props) {
         </div>
         <div className={`md:flex-1 ${direction === "left" && "md:order-first"}`}>
           <div className="relative min-h-[400px]">
-            <Image src={imgSrc} alt={title} fill style={{ objectFit: "cover" }} />
+            <Image src={imgSrc} alt={title} fill />
           </div>
         </div>
       </div>

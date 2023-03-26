@@ -16,13 +16,13 @@ export default function HomeUseCase() {
         <div className="grid grid-cols-1 md:grid-cols-3">
           <div className="flex flex-col gap-6 mb-4 md:flex-1">
             <div className="pt-[380px] relative">
-              <Image src={UseCase1Img} alt="" fill style={{ objectFit: "cover" }} />
+              <Image src={UseCase1Img} alt="" fill />
             </div>
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">VoC에서 자주 언급되는 기능 추출</p>
           </div>
           <div className="flex flex-col gap-6 mb-4 md:flex-1">
             <div className="pt-[380px] relative">
-              <Image src={UseCase2Img} alt="" fill style={{ objectFit: "cover" }} />
+              <Image src={UseCase2Img} alt="" fill />
             </div>
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">
               고객 피드백에서 감정 분석 및 톤 감지를 통한 인사이트 도출
@@ -30,7 +30,7 @@ export default function HomeUseCase() {
           </div>
           <div className="flex flex-col gap-6 mb-4 md:flex-1">
             <div className="pt-[380px] relative">
-              <Image src={UseCase3Img} alt="" fill style={{ objectFit: "cover" }} />
+              <Image src={UseCase3Img} alt="" fill />
             </div>
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">
               실시간 채팅에서 이슈를 일으킬 수 있는 콘텐츠 식별 및 차단
