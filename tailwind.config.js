@@ -8,6 +8,7 @@ module.exports = {
       headline3: "36px",
       headline4: "24px",
       headline5: "20px",
+      paragraph: "16px",
       label: "14px",
     },
     colors: {
