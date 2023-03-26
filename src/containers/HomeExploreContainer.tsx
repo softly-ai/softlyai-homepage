@@ -1,8 +1,8 @@
 import HomeExploreDevelop, { Step } from "@/components/HomeExploreDevelop";
-import DevelopStep1Img from "../../public/images/develop-step-1.png";
-import DevelopStep2Img from "../../public/images/develop-step-2.png";
-import ExploreStep1Img from "../../public/images/explore-step-1.png";
-import ExploreStep2Img from "../../public/images/explore-step-2.png";
+import DevelopStep1Img from "../../public/images/develop-step-1.svg";
+import DevelopStep2Img from "../../public/images/develop-step-2.svg";
+import ExploreStep1Img from "../../public/images/explore-step-1.svg";
+import ExploreStep2Img from "../../public/images/explore-step-2.svg";
 
 export default function HomeExploreContainer() {
   const explores: Step[] = [

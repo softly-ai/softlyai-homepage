@@ -3,6 +3,7 @@ import HomeExpertiseContainer from "@/containers/HomeExpertiseContainer";
 import HomeExploreContainer from "@/containers/HomeExploreContainer";
 import HomeImplementationContainer from "@/containers/HomeImplementationContainer";
 import HomePursuadeContainer from "@/containers/HomePursuadeContainer";
+import HomeUseCaseContainer from "@/containers/HomeUseCaseContainer";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <HomeExploreContainer />
       <HomePursuadeContainer />
       <HomeExpertiseContainer />
+      <HomeUseCaseContainer />
     </>
   );
 }

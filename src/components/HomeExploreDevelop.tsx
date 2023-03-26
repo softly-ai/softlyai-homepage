@@ -14,7 +14,7 @@ export default function HomeExploreDevelop(props: Props) {
     <div>
       <div className="app-container flex flex-col py-7 gap-5 md:gap-20 md:py-16">
         <div className="py-8 text-center">
-          <p className="subtitle">{props.subTitle}</p>
+          <p className="subtitle text-label">{props.subTitle}</p>
           {props.title}
         </div>
         <div className="flex flex-col gap-10 md:gap-20">

@@ -30,7 +30,7 @@ export default function HomeExpertise(props: Props) {
           ))}
         </div>
         <div className="flex justify-end">
-          <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 ">
+          <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 text-label">
             모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
           </Link>
         </div>

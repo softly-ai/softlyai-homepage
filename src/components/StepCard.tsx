@@ -14,16 +14,18 @@ export default function StepCard(props: Props) {
 
   return (
     <div>
-      <div className="flex flex-col gap-10 md:flex-row">
+      <div className="flex flex-col gap-10 md:flex-row md:items-center">
         <div className="flex flex-col gap-4 md:flex-1 md:gap-6">
           <header>
-            <p className="subtitle">{subTitle}</p>
+            <p className="subtitle text-label">{subTitle}</p>
             <p className="text-headline4 font-bold md:text-headline3">{title}</p>
           </header>
           <p className="text-gray200">{description}</p>
         </div>
-        <div className={`image-area md:flex-1 ${direction === "left" && "md:order-first"}`}>
-          <Image src={imgSrc} alt={title} />
+        <div className={`md:flex-1 ${direction === "left" && "md:order-first"}`}>
+          <div className="relative min-h-[400px]">
+            <Image src={imgSrc} alt={title} fill style={{ objectFit: "cover" }} />
+          </div>
         </div>
       </div>
     </div>
