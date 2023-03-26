@@ -16,7 +16,7 @@ export default function HomeExpertise(props: Props) {
         <h3 className="text-headline5 font-extrabold text-center md:text-headline3 md:text-left">
           Softly.AI는 <span className="highlight">최신 NLP 전문 지식</span>을 갖고 있습니다.
         </h3>
-        <div className="gradient-1 flex flex-col gap-6 py-9 items-center md:gap-9">
+        <div className="gradient-3 flex flex-col gap-6 py-9 items-center md:gap-9">
           <h3 className="font-bold text-yellow300 uppercase md:text-headline5">publications in top-tier venues</h3>
           <div className="w-full flex items-center justify-between gap-5">
             <Image src={ACLLogo} className="w-[120px] md:w-[200px]" alt="ACL" />

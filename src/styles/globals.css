@@ -52,7 +52,7 @@ body {
   }
 
   .gradient-1 {
-    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000000 52.6%, rgba(0, 0, 0, 0) 100%);
+    background: linear-gradient(104.8deg, rgba(41, 41, 41, 0.97) 2.07%, #000000 100%);
   }
 
   .gradient-2 {
@@ -61,5 +61,9 @@ body {
     -webkit-text-fill-color: transparent;
     background-clip: text;
     text-fill-color: transparent;
+  }
+
+  .gradient-3 {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000000 52.6%, rgba(0, 0, 0, 0) 100%);
   }
 }
