@@ -1,4 +1,5 @@
 import HomeBanner from "@/components/HomeBanner";
+import HomeExpertiseContainer from "@/containers/HomeExpertiseContainer";
 import HomeExploreContainer from "@/containers/HomeExploreContainer";
 import HomeImplementationContainer from "@/containers/HomeImplementationContainer";
 import HomePursuadeContainer from "@/containers/HomePursuadeContainer";
@@ -10,6 +11,7 @@ export default function Home() {
       <HomeImplementationContainer />
       <HomeExploreContainer />
       <HomePursuadeContainer />
+      <HomeExpertiseContainer />
     </>
   );
 }
