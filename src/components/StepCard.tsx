@@ -15,7 +15,7 @@ export default function StepCard(props: Props) {
   return (
     <div>
       <div className="flex flex-col gap-10 md:flex-row">
-        <div className="flex flex-col gap-4 md:flex-1">
+        <div className="flex flex-col gap-4 md:flex-1 md:gap-6">
           <header>
             <p className="subtitle">{subTitle}</p>
             <p className="text-headline4 font-bold md:text-headline3">{title}</p>
