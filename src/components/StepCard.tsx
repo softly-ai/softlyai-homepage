@@ -23,9 +23,7 @@ export default function StepCard(props: Props) {
           <p className="text-gray200">{description}</p>
         </div>
         <div className={`md:flex-1 ${direction === "left" && "md:order-first"}`}>
-          <div className="relative min-h-[400px]">
-            <Image src={imgSrc} alt={title} fill />
-          </div>
+          <Image src={imgSrc} alt={title} />
         </div>
       </div>
     </div>
