@@ -6,6 +6,7 @@ import UseCase3Img from "../../public/images/usecase-case-3.svg";
 import UseCase4Img from "../../public/images/usecase-case-4.svg";
 import UseCase5Img from "../../public/images/usecase-case-5.svg";
 import UseCase6Img from "../../public/images/usecase-case-6.svg";
+import UseCase7Img from "../../public/images/usecase-case-7.svg";
 
 export default function UseCaseListContainer() {
   const useCases: UseCase[] = [
@@ -44,6 +45,12 @@ export default function UseCaseListContainer() {
       name: "실시간 채팅에서 이슈를 일으킬 수 있는 콘텐츠 식별 및 차단",
       description:
         "실시간 채팅에서 인신공격, 욕설, 논란 컨텐츠를 차단하여 연예인 커뮤니티, 유튜브 스트리밍, 상황 게임 등에서 사용할 수 있습니다.",
+    },
+    {
+      imgSrc: UseCase7Img,
+      name: "커뮤니티 플랫폼에서 각 게시물 분석을 통한 커뮤니티 개선 및 관리",
+      description:
+        "커뮤니티 플랫폼에서 각 게시물이 어떤 목적과 특징을 가지고 있는지를 분석할 수 있습니다. 해당 게시물이 광고성 목적 혹은 단순 정보 전달 목적인지, 나아가 커뮤니티 가이드라인에 알맞은 내용을 포함하는지 등을 탐지합니다. 이를 통해, 관리자는 커뮤니티를 신속하게 개선 혹은 관리할 수 있습니다.",
     },
   ];
 
