@@ -40,8 +40,14 @@ export default function NavItem(props: Props) {
 type NavItemExpandedProps = React.PropsWithChildren<{ navItems: Navigation[] }>;
 function NavItemExpanded(props: NavItemExpandedProps) {
   const navList = props.navItems.map((nav) => (
-    <Link key={nav.label} href={nav.url!} legacyBehavior>
-      <a className="pl-2 py-2">{nav.label}</a>
+    <Link
+      key={nav.label}
+      href={nav.url!}
+      target={nav.isExtrenal ? "_blank" : ""}
+      rel={nav.isExtrenal ? "noopener noreferrer" : ""}
+      className="pl-2 py-2"
+    >
+      {nav.label}
     </Link>
   ));
 

@@ -30,8 +30,11 @@ export default function AppHeader(props: Props) {
               <NavItem key={nav.label} index={index} onHover={props.onItemHover} {...nav} />
             ))}
           </div>
-          <Link href="/" legacyBehavior>
-            <a className="button cta">AI 도입 문의하기</a>
+          <Link
+            href="/"
+            className="inline-block py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer bg-yellow500"
+          >
+            AI 도입 문의하기
           </Link>
         </nav>
         <button type="button" className="flex md:hidden" onClick={props.onHamburgerClick}>

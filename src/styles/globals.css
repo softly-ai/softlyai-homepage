@@ -36,6 +36,10 @@ body {
     .section-title {
       @apply text-headline2;
     }
+
+    .button {
+      @apply py-3 px-8;
+    }
   }
 
   .highlight {
