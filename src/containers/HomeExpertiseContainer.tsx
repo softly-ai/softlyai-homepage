@@ -1,5 +1,5 @@
 import HomeExpertise from "@/components/HomeExpertise";
-import { Publication } from "@/components/PublicationItem";
+import { Publication } from "@/components/HomePublicationItem";
 
 export default function HomeExpertiseContainer() {
   const publications: Publication[] = [

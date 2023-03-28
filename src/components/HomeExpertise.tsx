@@ -5,7 +5,7 @@ import ArrowRight from "../../public/icons/arrow-forward-yellow.svg";
 import ACLLogo from "../../public/images/acl-logo.png";
 import EMNLPLogo from "../../public/images/emnlp-logo.png";
 import NAACLLogo from "../../public/images/naacl-logo.png";
-import PublicationItem, { Publication } from "./PublicationItem";
+import HomePublicationItem, { Publication } from "./HomePublicationItem";
 
 type Props = React.PropsWithChildren<{ publications: Publication[] }>;
 
@@ -26,7 +26,7 @@ export default function HomeExpertise(props: Props) {
         </div>
         <div className="flex flex-col md:flex-row md:flex-wrap md:justify-between md:gap-8">
           {props.publications.map((publication) => (
-            <PublicationItem key={publication.title} publication={publication} />
+            <HomePublicationItem key={publication.title} publication={publication} />
           ))}
         </div>
         <div className="flex justify-end">
