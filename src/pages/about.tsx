@@ -1,4 +1,5 @@
 import AboutBanner from "@/containers/AboutBannerContainer";
+import AboutInvestorContainer from "@/containers/AboutInvestorContainer";
 import AboutMemberContainer from "@/containers/AboutMemberContainer";
 import AboutPublicationContainer from "@/containers/AboutPublicationContainer";
 
@@ -8,6 +9,7 @@ export default function about() {
       <AboutBanner />
       <AboutPublicationContainer />
       <AboutMemberContainer />
+      <AboutInvestorContainer />
     </>
   );
 }
