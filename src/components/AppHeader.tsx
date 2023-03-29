@@ -31,7 +31,9 @@ export default function AppHeader(props: Props) {
             ))}
           </div>
           <Link
-            href="/"
+            href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer bg-yellow500"
           >
             AI 도입 문의하기
