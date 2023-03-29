@@ -1,0 +1,29 @@
+import Link from "next/link";
+import React from "react";
+
+export default function HomeBanner() {
+  return (
+    <div className="bg-[url('/images/app-banner.png')] bg-right bg-no-repeat bg-[length:360px_520px] md:bg-[length:688px_1000px]">
+      <div className="app-container flex flex-col gap-10 py-16 md:py-36 md:gap-20 ">
+        <div>
+          <h2 className="text-headline2 font-bold mb-7 md:text-[76px]">
+            우리 회사만을 위한 AI로
+            <br />
+            비즈니스 성장을 달성하세요
+          </h2>
+          <p className="text-label font-medium md:text-headline4">
+            우리 회사의 비즈니스 목표에 최적화하여 개발된 AI 솔루션을 얻을 수 있습니다.
+          </p>
+          <p className="text-label font-medium md:text-headline4">
+            SoftlyAI와 함께 비즈니스를 다음 단계로 발전시키세요.
+          </p>
+        </div>
+        <div className="">
+          <Link href="/" className="cta button inline-block">
+            AI 도입 문의하기
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
