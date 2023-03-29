@@ -1,5 +1,3 @@
-import Image from "next/image";
-import BannerImg from "../../public/images/solution-banner.svg";
 import CTAButton from "./CTAButton";
 
 export default function SolutionBanner() {
@@ -12,9 +10,7 @@ export default function SolutionBanner() {
             <CTAButton />
           </div>
           <div className="image-container hidden md:block">
-            <div className="relative min-h-[260px]">
-              <Image src={BannerImg} alt="SoftlyAI" />
-            </div>
+            <div className="relative min-h-[260px]" />
           </div>
         </div>
       </div>

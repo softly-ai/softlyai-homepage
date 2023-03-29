@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Navigation } from "@/types";
 import Close from "../../public/icons/close.svg";
 import Hamburger from "../../public/icons/hamburger.svg";
-import Logo from "../../public/images/logo.png";
+import Logo from "../../public/images/logo.svg";
 import NavItem from "./NavItem";
 
 type Props = {
