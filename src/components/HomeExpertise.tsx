@@ -2,9 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import ArrowRight from "../../public/icons/arrow-forward-yellow.svg";
-import ACLLogo from "../../public/images/acl-logo.png";
-import EMNLPLogo from "../../public/images/emnlp-logo.png";
-import NAACLLogo from "../../public/images/naacl-logo.png";
+import ACLLogo from "../../public/images/acl-logo.svg";
+import EMNLPLogo from "../../public/images/emnlp-logo.svg";
+import NAACLLogo from "../../public/images/naacl-logo.svg";
 import HomePublicationItem, { Publication } from "./HomePublicationItem";
 
 type Props = React.PropsWithChildren<{ publications: Publication[] }>;
