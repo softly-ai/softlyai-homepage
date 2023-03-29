@@ -17,7 +17,12 @@ export default function CTABanner() {
             </div>
           </div>
           <div className="">
-            <Link href="/" className="cta button">
+            <Link
+              href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="cta button"
+            >
               AI 도입 문의하기
             </Link>
           </div>
