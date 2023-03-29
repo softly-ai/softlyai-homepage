@@ -18,10 +18,10 @@ export default function HomeExpertise(props: Props) {
         </h3>
         <div className="gradient-3 flex flex-col gap-6 py-9 items-center md:gap-9">
           <h3 className="font-bold text-yellow300 uppercase md:text-headline5">publications in top-tier venues</h3>
-          <div className="w-full flex items-center justify-between gap-5">
-            <Image src={ACLLogo} className="w-[120px] md:w-[200px]" alt="ACL" />
-            <Image src={EMNLPLogo} className="w-[120px] md:w-[200px]" alt="EMNLP" />
-            <Image src={NAACLLogo} className="w-[120px] md:w-[200px]" alt="NAACL" />
+          <div className="w-full grid grid-cols-1 place-items-center justify-center gap-5 md:grid-cols-3">
+            <Image src={ACLLogo} alt="ACL" />
+            <Image src={EMNLPLogo} alt="EMNLP" />
+            <Image src={NAACLLogo} alt="NAACL" />
           </div>
         </div>
         <div className="flex flex-col md:flex-row md:flex-wrap md:justify-between md:gap-8">
