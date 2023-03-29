@@ -1,6 +1,6 @@
 import HomeImplement from "@/components/HomeImplement";
-import Strenght1Img from "../../public/images/strength-arrow-up.png";
-import Strenght2Img from "../../public/images/strength-click.png";
+import Strenght1Img from "../../public/images/strength-arrow-up.svg";
+import Strenght2Img from "../../public/images/strength-click.svg";
 
 export default function HomeImplementationContainer() {
   const strengths = [
