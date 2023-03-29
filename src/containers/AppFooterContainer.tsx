@@ -5,7 +5,7 @@ import { Navigation } from "@/types";
 import Blog from "../../public/icons/blog.png";
 import Facebook from "../../public/icons/facebook.png";
 import LinkedIn from "../../public/icons/linkedin.png";
-import Logo from "../../public/images/logo.png";
+import Logo from "../../public/images/logo.svg";
 
 export default function AppFooterContainer() {
   const flattenRoutes = routes.reduce((acc, route) => {
