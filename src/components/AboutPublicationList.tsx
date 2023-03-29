@@ -11,7 +11,7 @@ export default function AboutPublicationList(props: Props) {
     <div className="my-10 md:my-20">
       <div className="app-container md:flex md:justify-between md:gap-20">
         <div className="header flex flex-col gap-2 md:shrink-0">
-          <h3 className="text-headline4 font-extrabold md:text-headline3">Softly.AI 논문</h3>
+          <h3 className="text-headline4 font-extrabold md:text-headline3">Publications</h3>
           <Link
             href="/publications"
             className="flex items-center gap-2 font-bold text-yellow500 text-label md:text-paragraph"

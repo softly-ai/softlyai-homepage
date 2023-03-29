@@ -12,7 +12,7 @@ export default function CTABanner() {
                 AI를 활용해 더 매력적인 서비스를 개발하고 싶으신가요?
               </p>
               <p className="text-label text-gray800 md:text-paragraph">
-                Softly AI와 함께, AI가 열어주는 가능성을 탐색하고, 나만의 AI 솔루션을 도입하세요.
+                SoftlyAI와 함께 AI가 열어주는 가능성을 탐색하고, 나만의 AI 솔루션을 도입하세요.
               </p>
             </div>
           </div>
