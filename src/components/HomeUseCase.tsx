@@ -14,19 +14,19 @@ export default function HomeUseCase() {
           SoftlyAI는 <span className="highlight">다양한 AI 솔루션</span>에 대한 경험이 있습니다.
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 md:gap-5">
-          <div className="flex flex-col gap-6 mb-4 md:flex-1">
+          <div className="flex flex-col items-center gap-6 mb-4 md:flex-1">
             <Image src={UseCase1Img} alt="리뷰에서 제품에 대해 만족 / 불만족한 특징 추출" />
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">
               리뷰에서 제품에 대해 만족 / 불만족한 특징 추출
             </p>
           </div>
-          <div className="flex flex-col gap-6 mb-4 md:flex-1">
+          <div className="flex flex-col items-center gap-6 mb-4 md:flex-1">
             <Image src={UseCase2Img} alt="텍스트에서 전달되는 단순 긍/부정 이상의 다양한 감정 탐지" />
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">
               텍스트에서 전달되는 단순 긍/부정 이상의 다양한 감정 탐지
             </p>
           </div>
-          <div className="flex flex-col gap-6 mb-4 md:flex-1">
+          <div className="flex flex-col items-center gap-6 mb-4 md:flex-1">
             <Image src={UseCase3Img} alt="커뮤니티 플랫폼에서 각 게시물 분석을 통한 커뮤니티 개선 및 관리" />
             <p className="font-bold text-center md:text-headline5 md:font-extrabold">
               커뮤니티 플랫폼에서 각 게시물 분석을 통한 커뮤니티 개선 및 관리
