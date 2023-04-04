@@ -20,6 +20,16 @@ export default function AppHeaderContainer() {
     setIsMobileOpen(() => false);
   }, [pathname]);
 
+  useEffect(() => {
+    const isLocked = document.body.classList.contains("locked");
+
+    if (isMobileOpen && !isLocked) {
+      document.body.classList.add("locked");
+    }
+
+    return () => document.body.classList.remove("locked");
+  }, [isMobileOpen]);
+
   return (
     <>
       <AppHeader
