@@ -2,6 +2,15 @@
 module.exports = {
   content: ["./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
+    screens: {
+      sm: "640px",
+      md: "768px",
+      lg: "1024px",
+      xl: "1280px",
+      labtop: "1100px",
+      desktop: "1300px",
+      "2xl": "1536px",
+    },
     fontSize: {
       headline1: "64px",
       headline2: "48px",
