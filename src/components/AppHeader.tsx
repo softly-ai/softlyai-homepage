@@ -18,7 +18,7 @@ export default function AppHeader(props: Props) {
 
   return (
     <header>
-      <div className="app-container flex gap-6 items-center justify-between">
+      <div className="app-container py-4 flex gap-6 items-center justify-between">
         <h1 className="flex-0">
           <Link href="/">
             <Image src={Logo} alt="SoftlyAI" width={126} />
