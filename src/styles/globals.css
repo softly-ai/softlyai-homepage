@@ -11,6 +11,10 @@ body {
   word-break: keep-all;
 }
 
+.locked {
+  overflow: hidden;
+}
+
 @layer components {
   .app-container {
     @apply mx-auto px-5 labtop:max-w-[1300px];
