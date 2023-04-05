@@ -3,9 +3,9 @@ import React from "react";
 
 export default function AboutCTABanner() {
   return (
-    <div className="my-24">
+    <div>
       <div className="app-container">
-        <div className="bg-yellow100 rounded  flex flex-col gap-6 items-center text-center py-12 px-6 md:py-16 md:gap-10">
+        <div className="text-center rounded bg-yellow100 pt-[60px] pb-12 px-5 flex flex-col items-center justify-between gap-6">
           <h3 className="text-headline4 font-extrabold text-gray900 md:text-headline3">
             We are always looking for pople to join our team
           </h3>
