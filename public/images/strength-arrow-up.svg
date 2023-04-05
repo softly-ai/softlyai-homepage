@@ -1,23 +1,4 @@
-<svg width="112" height="113" viewBox="0 0 112 113" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#filter0_d_1198_20246)">
-<rect x="28" y="28.5" width="72" height="72" rx="36" fill="url(#paint0_linear_1198_20246)" shape-rendering="crispEdges"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M64.7346 47.5558C64.3386 47.1272 63.6614 47.1272 63.2654 47.5558L48.2301 63.8321C47.6384 64.4726 48.0927 65.5106 48.9646 65.5106H55V75.7606C55 76.3129 55.4477 76.7606 56 76.7606H72C72.5523 76.7606 73 76.3129 73 75.7606V65.5106H79.0354C79.9073 65.5106 80.3616 64.4726 79.7699 63.8321L64.7346 47.5558Z" fill="#FFDE33"/>
-<path d="M55 80.2578C55 79.4294 55.6716 78.7578 56.5 78.7578H71.5C72.3284 78.7578 73 79.4294 73 80.2578C73 81.0862 72.3284 81.7578 71.5 81.7578H56.5C55.6716 81.7578 55 81.0862 55 80.2578Z" fill="#FFDE33"/>
-</g>
-<defs>
-<filter id="filter0_d_1198_20246" x="0" y="0.5" width="112" height="112" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dx="-8" dy="-8"/>
-<feGaussianBlur stdDeviation="10"/>
-<feComposite in2="hardAlpha" operator="out"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.4 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1198_20246"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1198_20246" result="shape"/>
-</filter>
-<linearGradient id="paint0_linear_1198_20246" x1="28" y1="28.5" x2="128.343" y2="128.059" gradientUnits="userSpaceOnUse">
-<stop stop-color="#424242"/>
-<stop offset="0.776042" stop-color="#1E1E1E"/>
-</linearGradient>
-</defs>
+<svg width="34" height="36" viewBox="0 0 34 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.7346 1.05582C17.3386 0.627225 16.6614 0.627226 16.2654 1.05582L1.23007 17.3321C0.638419 17.9726 1.09269 19.0106 1.96462 19.0106H8V29.2606C8 29.8129 8.44771 30.2606 9 30.2606H25C25.5523 30.2606 26 29.8129 26 29.2606V19.0106H32.0354C32.9073 19.0106 33.3616 17.9726 32.7699 17.3321L17.7346 1.05582Z" fill="#FFDE33"/>
+<path d="M8 33.7578C8 32.9294 8.67157 32.2578 9.5 32.2578H24.5C25.3284 32.2578 26 32.9294 26 33.7578C26 34.5862 25.3284 35.2578 24.5 35.2578H9.5C8.67157 35.2578 8 34.5862 8 33.7578Z" fill="#FFDE33"/>
 </svg>
