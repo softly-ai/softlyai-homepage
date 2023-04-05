@@ -6,9 +6,9 @@ type Props = React.PropsWithChildren<{}>;
 
 export default function Layout(props: Props) {
   return (
-    <div className="flex flex-col h-screen">
+    <div>
       <AppHeaderContainer />
-      <main className="flex-grow">{props.children}</main>
+      <main className="flex flex-col gap-[60px] labtop:gap-[150px]">{props.children}</main>
       <AppFooterContainer />
     </div>
   );
