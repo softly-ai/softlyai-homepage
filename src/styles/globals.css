@@ -36,26 +36,12 @@ body {
     @apply text-headline4 font-extrabold;
   }
 
-  @screen labtop {
-    .section-title {
-      @apply text-headline2;
-    }
-
-    .subtitle {
-      @apply text-headline5 font-bold;
-    }
-
-    .button {
-      @apply py-4 px-6 text-headline5 font-bold;
-    }
-  }
-
   .highlight {
     @apply text-yellow500;
   }
 
   .footer-link {
-    @apply text-gray400 font-normal py-2 px-4;
+    @apply text-gray400 font-normal py-[10px];
     transition: all 0.2s ease;
   }
 
@@ -77,5 +63,19 @@ body {
 
   .gradient-3 {
     background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000000 52.6%, rgba(0, 0, 0, 0) 100%);
+  }
+
+  @screen labtop {
+    .section-title {
+      @apply text-headline2;
+    }
+
+    .subtitle {
+      @apply text-headline5 font-bold;
+    }
+
+    .button {
+      @apply py-4 px-6 text-headline5 font-bold;
+    }
   }
 }
