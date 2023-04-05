@@ -12,7 +12,7 @@ export default function Home() {
     <>
       <Head>
         <title>SoftlyAI</title>
-        <meta content="Make AI part of every business" name="description" />
+        <meta name="description" content="Make AI part of every business" />
         <meta content="SoftlyAI, softly, 소프트리, 소프트리에이아이, 소프틀리" name="keywords" />
         <meta property="og:title" content="SoftlyAI" />
         <meta
