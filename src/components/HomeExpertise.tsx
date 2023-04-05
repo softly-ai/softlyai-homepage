@@ -12,24 +12,26 @@ type Props = React.PropsWithChildren<{ publications: Publication[] }>;
 export default function HomeExpertise(props: Props) {
   return (
     <div>
-      <div className="app-container py-16 flex flex-col gap-5 md:gap-16 md:py-32 ">
-        <h3 className="text-headline5 font-extrabold text-center md:text-headline3 md:text-left">
+      <div className="app-container py-5 flex flex-col gap-8 labtop:gap-[60px]">
+        <h3 className="text-headline4 font-bold labtop:text-headline3">
           SoftlyAI는 <span className="highlight">글로벌 수준의 AI 전문성</span>을 갖추고 있습니다
         </h3>
-        <div className="gradient-3 flex flex-col gap-6 py-9 items-center md:gap-9">
-          <h3 className="font-bold text-yellow300 uppercase md:text-headline5">publications in top-tier venues</h3>
-          <div className="w-full grid grid-cols-1 place-items-center justify-center gap-5 md:grid-cols-3">
+        <div className="gradient-3 py-8 flex flex-col gap-5 items-center labtop:py-9 labtop:gap-9">
+          <h3 className="text-label font-bold text-yellow300 uppercase labtop:text-headline5">
+            publications in top-tier venues
+          </h3>
+          <div className="w-full grid grid-cols-1 place-items-center justify-center gap-5 labtop:grid-cols-3">
             <Image src={ACLLogo} alt="ACL" />
             <Image src={EMNLPLogo} alt="EMNLP" />
             <Image src={NAACLLogo} alt="NAACL" />
           </div>
         </div>
-        <div className="flex flex-col md:flex-row md:flex-wrap md:justify-between md:gap-8">
+        <div className="flex flex-col labtop:flex-row labtop:flex-wrap labtop:justify-between labtop:gap-8">
           {props.publications.map((publication) => (
             <HomePublicationItem key={publication.title} publication={publication} />
           ))}
         </div>
-        <div className="flex justify-end">
+        <div className="my-5 flex justify-center labtop:justify-end">
           <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 text-label">
             모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
           </Link>
