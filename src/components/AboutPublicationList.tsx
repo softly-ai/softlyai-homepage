@@ -8,18 +8,18 @@ type Props = React.PropsWithChildren<{ publications: Publication[] }>;
 
 export default function AboutPublicationList(props: Props) {
   return (
-    <div className="my-10 md:my-20">
-      <div className="app-container md:flex md:justify-between md:gap-20">
-        <div className="header flex flex-col gap-2 md:shrink-0">
-          <h3 className="text-headline4 font-extrabold md:text-headline3">Publications</h3>
+    <div>
+      <div className="app-container py-5 flex flex-col gap-5 labtop:py-0 labtop:flex-row labtop:gap-20 ">
+        <div className="flex flex-col gap-2 labtop:shrink-0">
+          <h3 className="text-headline4 font-extrabold labtop:text-headline3">Publications</h3>
           <Link
             href="/publications"
-            className="flex items-center gap-2 font-bold text-yellow500 text-label md:text-paragraph"
+            className="flex items-center gap-2 font-bold text-yellow500 text-label labtop:text-paragraph"
           >
             모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
           </Link>
         </div>
-        <div className="my-5 md:my-0">
+        <div>
           {props.publications.map((publication) => (
             <HomePublicationItem key={publication.title} publication={publication} />
           ))}
