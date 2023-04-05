@@ -14,9 +14,9 @@ export default function HomeUseCase(props: Props) {
         <h3 className="text-headline4 font-extrabold labtop:text-headline3">
           SoftlyAI는 <span className="highlight">다양한 AI 솔루션</span>에 대한 경험이 있습니다.
         </h3>
-        <div className="grid grid-cols-1 gap-10 labtop:grid-cols-3 labtop:gap-5">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 labtop:grid-cols-3 labtop:gap-5">
           {props.useCases.map((useCase) => (
-            <div className="flex flex-col gap-3 labtop:flex-1">
+            <div className="flex flex-col gap-3 items-center labtop:flex-1">
               <Image src={useCase.imgSrc} alt="리뷰에서 제품에 대해 만족 / 불만족한 특징 추출" />
               <p className="text-paragraph font-bold text-center text-gray100 labtop:text-headline5 labtop:font-extrabold">
                 {useCase.description}
