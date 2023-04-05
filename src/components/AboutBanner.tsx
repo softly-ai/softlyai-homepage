@@ -1,7 +1,7 @@
 export default function AboutBanner() {
   return (
     <div className="gradient-1">
-      <div className="app-container py-28 md:py-44">
+      <div className="app-container py-20 flex flex-col gap-5 md:py-44">
         <h2 className="text-center text-headline4 text-yellow300 font-bold md:text-headline2">
           Make AI part of every business
         </h2>
