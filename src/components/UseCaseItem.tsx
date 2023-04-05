@@ -11,11 +11,11 @@ type Props = React.PropsWithChildren<{ useCase: UseCase }>;
 export default function UseCaseItem(props: Props) {
   const { imgSrc, name, description } = props.useCase;
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-5">
       <Image src={imgSrc} alt={name} />
-      <div className="flex flex-col gap-2">
-        <h3 className="text-paragraph font-bold text-gray100 md:text-headline5 md:font-extrabold">{name}</h3>
-        <p className="text-label text-gray200 md:text-paragraph">{description}</p>
+      <div className="flex flex-col gap-[10px]">
+        <h3 className="text-headline5 font-bold text-gray000 labtop:font-extrabold">{name}</h3>
+        <p className="text-label text-gray200 labtop:text-paragraph">{description}</p>
       </div>
     </div>
   );
