@@ -21,7 +21,7 @@ body {
   }
 
   .button {
-    @apply inline-block py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer;
+    @apply inline-block py-[10px] px-5 text-paragraph font-bold rounded outline-none text-gray900 hover:cursor-pointer;
   }
 
   .cta {
@@ -36,13 +36,13 @@ body {
     @apply text-headline4 font-extrabold;
   }
 
-  @screen md {
+  @screen labtop {
     .section-title {
       @apply text-headline2;
     }
 
     .button {
-      @apply py-3 px-8;
+      @apply py-4 px-6 text-headline5 font-bold;
     }
   }
 
