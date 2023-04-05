@@ -3,6 +3,7 @@ import React from "react";
 export type Publication = {
   venue: string;
   title: string;
+  date?: string;
   authors?: string[];
   abstract?: string;
   link?: string;
