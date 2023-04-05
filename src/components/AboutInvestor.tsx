@@ -7,9 +7,9 @@ type Props = React.PropsWithChildren<{ investors: Investor[] }>;
 export default function AboutInvestor(props: Props) {
   return (
     <div className="bg-gray900">
-      <div className="app-container py-12">
+      <div className="app-container py-[52px] flex flex-col gap-4">
         <h2 className="uppercase text-headline5 font-bold text-yellow300 text-center">our investors</h2>
-        <div className="flex flex-col gap-10 items-center mt-4 md:max-w-5xl md:flex-row md:justify-between md:mx-auto">
+        <div className="grid grid-cols-1 place-items-center gap-2 sm:grid-cols-2 labtop:grid-cols-3">
           {props.investors.map((investor) => (
             <Image key={investor.name} src={investor.imgSrc} alt={investor.name} />
           ))}
