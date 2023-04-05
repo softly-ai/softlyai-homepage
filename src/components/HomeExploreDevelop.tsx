@@ -12,12 +12,12 @@ type Props = React.PropsWithChildren<{ title: React.ReactNode; subTitle: string;
 export default function HomeExploreDevelop(props: Props) {
   return (
     <div>
-      <div className="app-container flex flex-col py-7 gap-5 md:gap-20 md:py-16">
-        <div className="py-8 text-center">
-          <p className="subtitle text-label">{props.subTitle}</p>
+      <div className="app-container flex flex-col py-5 gap-10 labtop:gap-20 labtop:py-0">
+        <div className="text-center">
+          <p className="subtitle text-label labtop:mb-1">{props.subTitle}</p>
           {props.title}
         </div>
-        <div className="flex flex-col gap-10 md:gap-20">
+        <div className="flex flex-col gap-[60px] labtop:gap-20">
           {props.steps.map((step, index) => (
             <StepCard key={step.title} direction={index % 2 ? "left" : "right"} {...step} />
           ))}

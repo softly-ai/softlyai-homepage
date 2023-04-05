@@ -29,7 +29,7 @@ body {
   }
 
   .subtitle {
-    @apply mb-2 font-bold text-yellow300 uppercase;
+    @apply text-label font-bold text-yellow100 uppercase;
   }
 
   .section-title {
@@ -39,6 +39,10 @@ body {
   @screen labtop {
     .section-title {
       @apply text-headline2;
+    }
+
+    .subtitle {
+      @apply text-headline5 font-bold;
     }
 
     .button {
