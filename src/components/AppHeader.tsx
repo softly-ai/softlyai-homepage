@@ -24,7 +24,7 @@ export default function AppHeader(props: Props) {
             <Image src={Logo} alt="SoftlyAI" width={126} />
           </Link>
         </h1>
-        <nav className="hidden md:flex grow items-center justify-between">
+        <nav className="hidden bp:flex grow items-center justify-between">
           <div className="flex items-center">
             {props.navItems.map((nav, index) => (
               <NavItem key={nav.label} index={index} onHover={props.onItemHover} {...nav} />
@@ -39,7 +39,7 @@ export default function AppHeader(props: Props) {
             AI 도입 문의하기
           </Link>
         </nav>
-        <button type="button" className="flex md:hidden" onClick={props.onHamburgerClick}>
+        <button type="button" className="flex bp:hidden" onClick={props.onHamburgerClick}>
           <Image src={hamburgerSrc} alt="hamburger" width={28} />
         </button>
       </div>

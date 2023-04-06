@@ -3,16 +3,16 @@ import React from "react";
 
 export default function HomeBanner() {
   return (
-    <div className="bg-[url('/images/app-banner.png')] bg-right bg-no-repeat bg-[length:360px_520px] labtop:bg-[length:688px_1000px]">
-      <div className="app-container flex flex-col gap-10 py-16 labtop:py-[280px] labtop:gap-20 ">
+    <div className="bg-[url('/images/app-banner.png')] bg-right bg-no-repeat bg-[length:360px_520px] bp:bg-[length:688px_1000px]">
+      <div className="app-container flex flex-col gap-10 py-16 bp:py-[280px] bp:gap-20 ">
         <div>
-          <h2 className="text-headline2 font-bold mb-7 labtop:text-[76px] labtop:max-w-[900px]">
+          <h2 className="text-headline2 font-bold mb-7 bp:text-[76px] bp:max-w-[900px]">
             우리 회사만을 위한 AI로 비즈니스 성장을 달성하세요
           </h2>
-          <p className="text-label font-medium labtop:text-headline4">
+          <p className="text-label font-medium bp:text-headline4">
             우리 회사의 비즈니스 목표에 최적화하여 개발된 AI 솔루션을 얻을 수 있습니다.
           </p>
-          <p className="text-label font-medium labtop:text-headline4">
+          <p className="text-label font-medium bp:text-headline4">
             SoftlyAI와 함께 비즈니스를 다음 단계로 발전시키세요.
           </p>
         </div>

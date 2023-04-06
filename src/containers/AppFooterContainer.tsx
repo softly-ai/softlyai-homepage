@@ -28,17 +28,17 @@ export default function AppFooterContainer() {
 
   return (
     <footer>
-      <div className="app-container py-10 flex flex-col gap-10 labtop:py-20">
-        <div className="flex flex-col gap-10 items-start labtop:flex-row labtop:justify-between">
+      <div className="app-container py-10 flex flex-col gap-10 bp:py-20">
+        <div className="flex flex-col gap-10 items-start bp:flex-row bp:justify-between">
           <div className="flex flex-col gap-6">
             <Image src={Logo} width={143} alt="SoftlyAI" />
             <p className="text-label text-gray100">
               회사명: 주식회자 소프트리에이아이 | 대표자: 박성준 | 사업자등록번호: 843-81-02613
             </p>
           </div>
-          <div className="grid grid-cols-2 grid-rows-3 gap-x-5 labtop:gap-x-10">{gridItems}</div>
+          <div className="grid grid-cols-2 grid-rows-3 gap-x-5 bp:gap-x-10">{gridItems}</div>
         </div>
-        <div className="flex flex-col gap-3 labtop:flex-row justify-between">
+        <div className="flex flex-col gap-3 bp:flex-row justify-between">
           <div>
             <p className="text-label text-gray100">2023 © SoftlyAI. All Rights Reserved</p>
           </div>

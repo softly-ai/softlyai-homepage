@@ -5,7 +5,7 @@ type Props = React.PropsWithChildren<{ presses: Press[] }>;
 export default function PressList(props: Props) {
   return (
     <div>
-      <div className="app-container md:flex md:flex-col md:gap-20">
+      <div className="app-container bp:flex bp:flex-col bp:gap-20">
         {props.presses.map((press) => (
           <PressItem key={press.title} press={press} />
         ))}
