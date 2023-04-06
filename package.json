@@ -6,8 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "build:static": "next build && next export",
-    "deploy:preprocess": "aws s3 rm s3://softly.ai --recursive",
-    "deploy:static": "aws s3 cp out s3://softly.ai --recursive",
+    "deploy:preprocess": "aws s3 rm s3://softly-homepage --recursive",
+    "deploy:static": "aws s3 cp out s3://softly-homepage --recursive",
     "start": "next start",
     "lint": "next lint"
   },
