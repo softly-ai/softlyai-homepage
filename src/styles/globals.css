@@ -40,7 +40,9 @@ p {
   }
 
   .button {
-    @apply flex flex-row gap-[2px] items-center justify-between py-[10px] px-4 text-label font-bold;
+    transition: all 0.2s ease;
+    @apply inline-flex flex-row gap-[2px] items-center justify-between py-[10px] px-4 text-label font-bold;
+    @apply hover:bg-yellow200;
   }
 
   .filled {
