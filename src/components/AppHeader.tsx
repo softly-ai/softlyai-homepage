@@ -4,6 +4,7 @@ import { Navigation } from "@/types";
 import Close from "../../public/icons/close.svg";
 import Hamburger from "../../public/icons/hamburger.svg";
 import Logo from "../../public/images/logo.svg";
+import Button from "./Button";
 import NavItem from "./NavItem";
 
 type Props = {
@@ -30,14 +31,9 @@ export default function AppHeader(props: Props) {
               <NavItem key={nav.label} index={index} onHover={props.onItemHover} {...nav} />
             ))}
           </div>
-          <Link
-            href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block py-2 px-4 font-bold rounded outline-none text-gray900 hover:cursor-pointer bg-yellow500"
-          >
+          <Button button filled round href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
             AI 도입 문의하기
-          </Link>
+          </Button>
         </nav>
         <button type="button" className="flex md:hidden" onClick={props.onHamburgerClick}>
           <Image src={hamburgerSrc} alt="hamburger" width={28} />

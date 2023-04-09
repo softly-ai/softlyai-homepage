@@ -8,6 +8,7 @@ body {
   background-color: #0e0e0e;
   color: #ffffff;
   word-break: keep-all;
+  line-height: 1;
 }
 
 h1,
@@ -19,6 +20,7 @@ h6 {
   line-height: 135%;
 }
 
+a,
 label,
 p {
   line-height: 140%;
@@ -29,12 +31,24 @@ p {
 }
 
 @layer components {
+  a {
+    @apply flex flex-row gap-[2px] items-center justify-between py-[10px] text-label font-bold;
+  }
+
   .app-container {
     @apply mx-auto px-5 md:max-w-[1300px];
   }
 
   .button {
-    @apply inline-block py-[10px] px-5 text-paragraph font-bold rounded outline-none text-gray900 hover:cursor-pointer;
+    @apply flex flex-row gap-[2px] items-center justify-between py-[10px] px-4 text-label font-bold;
+  }
+
+  .filled {
+    @apply bg-yellow500 text-gray900;
+  }
+
+  .round {
+    @apply rounded;
   }
 
   .cta {
@@ -85,10 +99,6 @@ p {
 
     .subtitle {
       @apply text-headline5 font-bold;
-    }
-
-    .button {
-      @apply py-4 px-6 text-headline5 font-bold;
     }
   }
 }
