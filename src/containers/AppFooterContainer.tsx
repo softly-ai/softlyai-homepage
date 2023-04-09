@@ -31,7 +31,9 @@ export default function AppFooterContainer() {
       <div className="app-container py-10 flex flex-col gap-10 md:py-20">
         <div className="flex flex-col gap-10 items-start md:flex-row md:justify-between">
           <div className="flex flex-col gap-6">
-            <Image src={Logo} width={143} alt="SoftlyAI" />
+            <Link href="/">
+              <Image src={Logo} width={143} alt="SoftlyAI" />
+            </Link>
             <p className="text-label text-gray100">
               회사명: 주식회자 소프트리에이아이 | 대표자: 박성준 | 사업자등록번호: 843-81-02613
             </p>
