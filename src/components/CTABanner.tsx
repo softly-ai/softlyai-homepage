@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Button from "./Button";
 
 export default function CTABanner() {
   return (
@@ -19,14 +19,9 @@ export default function CTABanner() {
             </div>
           </div>
           <div>
-            <Link
-              href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="cta button"
-            >
+            <Button filled round href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
               AI 도입 문의하기
-            </Link>
+            </Button>
           </div>
         </div>
       </div>
