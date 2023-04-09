@@ -5,12 +5,12 @@ import CTAButton from "./CTAButton";
 export default function SolutionCTABanner() {
   return (
     <div className="bg-bg2 ">
-      <div className="app-container py-[52px] bp:py-20 bp:flex bp:items-center bp:justify-between bp:gap-20">
-        <div className="flex flex-col gap-6 bp:gap-12">
-          <div className="flex flex-col gap-3 bp:gap-5">
+      <div className="app-container py-[52px] md:py-20 md:flex md:items-center md:justify-between md:gap-20">
+        <div className="flex flex-col gap-6 md:gap-12">
+          <div className="flex flex-col gap-3 md:gap-5">
             <header>
-              <span className="text-label font-bold text-yellow100 bp:text-paragraph">/api/&#123;your_model&#125;</span>
-              <h3 className="text-headline4 font-extrabold mt-[2px] bp:text-headline3">
+              <span className="text-label font-bold text-yellow100 md:text-paragraph">/api/&#123;your_model&#125;</span>
+              <h3 className="text-headline4 font-extrabold mt-[2px] md:text-headline3">
                 나만을 위한 AI로 비즈니스 성장을 달성하세요
               </h3>
             </header>
@@ -24,7 +24,7 @@ export default function SolutionCTABanner() {
             <CTAButton />
           </div>
         </div>
-        <div className="hidden bp:block">
+        <div className="hidden md:block">
           <Image src={BannerImg} alt="SoftlyAI" />
         </div>
       </div>

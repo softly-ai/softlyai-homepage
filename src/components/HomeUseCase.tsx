@@ -10,15 +10,15 @@ type Props = React.PropsWithChildren<{
 export default function HomeUseCase(props: Props) {
   return (
     <div>
-      <div className="app-container py-5 flex flex-col gap-10 bp:gap-16">
-        <h3 className="text-headline4 font-extrabold bp:text-headline3">
+      <div className="app-container py-5 flex flex-col gap-10 md:gap-16">
+        <h3 className="text-headline4 font-extrabold md:text-headline3">
           SoftlyAI는 <span className="highlight">다양한 AI 솔루션</span>에 대한 경험이 있습니다.
         </h3>
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 bp:grid-cols-3 bp:gap-5">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 md:grid-cols-3 md:gap-5">
           {props.useCases.map((useCase) => (
-            <div key={useCase.description} className="flex flex-col gap-3 items-center bp:flex-1">
+            <div key={useCase.description} className="flex flex-col gap-3 items-center md:flex-1">
               <Image src={useCase.imgSrc} alt="리뷰에서 제품에 대해 만족 / 불만족한 특징 추출" />
-              <p className="text-paragraph font-bold text-center text-gray100 bp:text-headline5 bp:font-extrabold">
+              <p className="text-paragraph font-bold text-center text-gray100 md:text-headline5 md:font-extrabold">
                 {useCase.description}
               </p>
             </div>

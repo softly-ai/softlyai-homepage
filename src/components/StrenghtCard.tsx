@@ -13,8 +13,8 @@ export default function StrenghtCard(props: Props) {
           <Image src={image} alt={title} />
         </div>
         <div className="flex flex-col gap-4 text-center">
-          <h4 className="text-headline5 font-bold gradient-2 bp:text-headline4">{title}</h4>
-          <p className="text-label font-medium bp:text-paragraph">{description}</p>
+          <h4 className="text-headline5 font-bold gradient-2 md:text-headline4">{title}</h4>
+          <p className="text-label font-medium md:text-paragraph">{description}</p>
         </div>
       </div>
     </div>

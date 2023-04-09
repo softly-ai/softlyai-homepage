@@ -14,8 +14,8 @@ export default function UseCaseItem(props: Props) {
     <div className="flex flex-col gap-5">
       <Image src={imgSrc} alt={name} />
       <div className="flex flex-col gap-[10px]">
-        <h3 className="text-headline5 font-bold text-gray000 bp:font-extrabold">{name}</h3>
-        <p className="text-label text-gray200 bp:text-paragraph">{description}</p>
+        <h3 className="text-headline5 font-bold text-gray000 md:font-extrabold">{name}</h3>
+        <p className="text-label text-gray200 md:text-paragraph">{description}</p>
       </div>
     </div>
   );

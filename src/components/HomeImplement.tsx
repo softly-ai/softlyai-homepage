@@ -9,13 +9,13 @@ type Props = React.PropsWithChildren<{ strenghts: Strength[] }>;
 export default function HomeImplement(props: Props) {
   return (
     <div className="bg-gray900">
-      <div className="app-container py-[60px] flex flex-col gap-10 bp:py-[100px] bp:gap-[60px]">
+      <div className="app-container py-[60px] flex flex-col gap-10 md:py-[100px] md:gap-[60px]">
         <div className="text-container">
-          <h2 className="text-headline4 font-extrabold text-center bp:text-headline3 bp:font-bold">
+          <h2 className="text-headline4 font-extrabold text-center md:text-headline3 md:font-bold">
             우리 회사의 비즈니스에 최적화된 유일한 AI 솔루션을 도입하세요
           </h2>
         </div>
-        <div className="grid grid-cols-1 gap-6 bp:grid-cols-2 bp:gap-[60px]">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-[60px]">
           {props.strenghts.map((strength) => (
             <StrenghtCard
               key={strength.title}
