@@ -2,7 +2,6 @@ import Link from "next/link";
 import React from "react";
 
 type Props = React.PropsWithChildren<{
-  button?: boolean;
   filled?: boolean;
   disabled?: boolean;
   round?: boolean;
@@ -30,10 +29,10 @@ function buildClassName(classNameObj: Record<string, any>) {
 }
 
 export default function Button(props: Props) {
-  const { button, filled, disabled, round, size, startIcon, endIcon } = props;
+  const { filled, disabled, round, size, startIcon, endIcon } = props;
 
   const className = buildClassName({
-    button,
+    button: true,
     filled,
     round,
     size,

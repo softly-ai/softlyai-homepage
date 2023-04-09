@@ -1,5 +1,5 @@
-import Link from "next/link";
 import React from "react";
+import Button from "./Button";
 
 export default function HomeBanner() {
   return (
@@ -16,15 +16,10 @@ export default function HomeBanner() {
             SoftlyAI와 함께 비즈니스를 다음 단계로 발전시키세요.
           </p>
         </div>
-        <div className="">
-          <Link
-            href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cta button inline-block"
-          >
+        <div>
+          <Button filled round href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
             AI 도입 문의하기
-          </Link>
+          </Button>
         </div>
       </div>
     </div>
