@@ -13,7 +13,7 @@ module.exports = {
       "2xl": "1536px",
     },
     fontSize: {
-      headline1: "64px",
+      headline1: "76px",
       headline2: "48px",
       headline3: "36px",
       headline4: "24px",
