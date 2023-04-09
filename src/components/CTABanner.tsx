@@ -4,14 +4,14 @@ export default function CTABanner() {
   return (
     <div>
       <div className="app-container">
-        <div className="bg-yellow100 rounded  flex flex-col gap-6 items-center text-center pt-[60px] pb-12 px-5 bp:pt-[76px] bp:pb-[68px]">
+        <div className="bg-yellow100 rounded  flex flex-col gap-6 items-center text-center pt-[60px] pb-12 px-5 md:pt-[76px] md:pb-[68px]">
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-3">
-              <h3 className="text-headline4 font-extrabold text-gray900 bp:text-headline3">
+              <h3 className="text-headline4 font-extrabold text-gray900 md:text-headline3">
                 지금 바로 AI를 도입하세요!
               </h3>
               <div>
-                <p className="text-label text-gray800 bp:text-paragraph">
+                <p className="text-label text-gray800 md:text-paragraph">
                   AI를 활용해 더 매력적인 서비스를 개발하고 싶으신가요? SoftlyAI와 함께 AI가 열어주는 가능성을 탐색하고,
                   나만의 AI 솔루션을 도입하세요.
                 </p>

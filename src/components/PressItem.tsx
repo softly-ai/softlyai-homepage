@@ -14,16 +14,16 @@ type Props = React.PropsWithChildren<{ press: Press }>;
 export default function PressItem(props: Props) {
   const { press } = props;
   return (
-    <div className="flex flex-col gap-5 border-b border-gray700 py-4 bp:gap-10 bp:pb-8">
-      <div className="flex flex-col gap-5 bp:flex-row bp:justify-between">
+    <div className="flex flex-col gap-5 border-b border-gray700 py-4 md:gap-10 md:pb-8">
+      <div className="flex flex-col gap-5 md:flex-row md:justify-between">
         <div>
-          <h4 className="text-headline5 font-extrabold bp:text-headline4">{press.title}</h4>
+          <h4 className="text-headline5 font-extrabold md:text-headline4">{press.title}</h4>
           <p className="text-label font-bold text-gray400">{press.date}</p>
         </div>
         <div className="link-container">
           <Link
             href={press.link}
-            className="flex items-center gap-2 font-bold text-yellow500 text-label bp:text-paragraph"
+            className="flex items-center gap-2 font-bold text-yellow500 text-label md:text-paragraph"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -31,7 +31,7 @@ export default function PressItem(props: Props) {
           </Link>
         </div>
       </div>
-      <div className="hidden bp:block">
+      <div className="hidden md:block">
         <p className="text-paragraph">{press.preview}</p>
       </div>
     </div>
