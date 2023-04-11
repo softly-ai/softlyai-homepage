@@ -26,15 +26,17 @@ export default function HomeExpertise(props: Props) {
             <Image src={NAACLLogo} alt="NAACL" />
           </div>
         </div>
-        <div className="flex flex-col md:flex-row md:flex-wrap md:justify-between md:gap-8">
-          {props.publications.map((publication) => (
-            <HomePublicationItem key={publication.title} publication={publication} />
-          ))}
-        </div>
-        <div className="my-5 flex justify-center md:justify-end">
-          <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 text-label">
-            모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
-          </Link>
+        <div className="flex flex-col gap-10">
+          <div className="flex flex-col md:flex-row md:flex-wrap md:justify-between md:gap-8">
+            {props.publications.map((publication) => (
+              <HomePublicationItem key={publication.title} publication={publication} />
+            ))}
+          </div>
+          <div className="my-5 flex justify-center md:justify-end">
+            <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 text-label">
+              모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
+            </Link>
+          </div>
         </div>
       </div>
     </div>
