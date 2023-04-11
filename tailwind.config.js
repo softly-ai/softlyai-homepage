@@ -21,6 +21,7 @@ module.exports = {
       label: "14px",
     },
     colors: {
+      bg: "#0e0e0e",
       bg2: "#1b1a17",
       gray000: "#FFFFFF",
       gray100: "#F5F5F5",
