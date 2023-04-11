@@ -18,7 +18,7 @@ export default function AppHeader(props: Props) {
   const hamburgerSrc = props.mobileOpen ? Close : Hamburger;
 
   return (
-    <header className="h-20 flex sticky top-0 bg-bg z-50">
+    <header className="flex sticky top-0 bg-bg z-50 h-[60px] md:h-20">
       <div className="app-container w-full flex gap-6 items-center justify-between">
         <h1 className="flex-0">
           <Link href="/">
