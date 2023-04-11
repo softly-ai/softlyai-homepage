@@ -11,7 +11,7 @@ export default function FeaturedPress(props: Props) {
     <div>
       <div className="app-container py-5 md:flex">
         <Image src={imgSrc} alt={press.title} className="w-full md:flex-1" />
-        <div className="text-container gradient-1 py-8 px-5 md:flex-1 md:px-8 md:flex md:flex-col md:items-center md:justify-center">
+        <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:px-8 ">
           <div className="flex flex-col gap-[10px]">
             <p className="text-label font-bold text-yellow100 uppercase md:text-paragraph">featured</p>
             <div className="meta-container flex flex-col gap-5">

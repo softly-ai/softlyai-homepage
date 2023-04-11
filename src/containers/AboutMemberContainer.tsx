@@ -78,7 +78,7 @@ export default function AboutMemberContainer() {
       imgSrc: jinwookImg,
       name: "Jinwook Lee",
       role: "Business Operation",
-      linkedin: "www.linkedin.com/in/funco247",
+      linkedin: "https://www.linkedin.com/in/funco247",
     },
     {
       imgSrc: yeeunImg,
