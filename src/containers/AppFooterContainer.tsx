@@ -20,7 +20,7 @@ export default function AppFooterContainer() {
     const route = flattenRoutes[index];
     return (
       route && (
-        <TextLink key={route.label} href={route.url!} target={route.isExtrenal ? "_blank" : ""}>
+        <TextLink key={route.label} plain href={route.url!} target={route.isExtrenal ? "_blank" : ""}>
           {route.label}
         </TextLink>
       )
