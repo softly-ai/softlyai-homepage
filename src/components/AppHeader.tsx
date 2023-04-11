@@ -31,7 +31,7 @@ export default function AppHeader(props: Props) {
               <NavItem key={nav.label} index={index} onHover={props.onItemHover} {...nav} />
             ))}
           </div>
-          <Button filled round href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
+          <Button filled round size="small" href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
             AI 도입 문의하기
           </Button>
         </nav>

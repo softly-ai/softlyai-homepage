@@ -5,7 +5,7 @@ type Props = React.PropsWithChildren<{
   filled?: boolean;
   disabled?: boolean;
   round?: boolean;
-  size?: "normal" | "medium" | "large";
+  size?: "small" | "medium" | "large";
   href?: string;
   to?: string;
   onClick?: React.MouseEventHandler<HTMLAnchorElement>;
@@ -29,7 +29,7 @@ function buildClassName(classNameObj: Record<string, any>) {
 }
 
 export default function Button(props: Props) {
-  const { filled, disabled, round, size, startIcon, endIcon } = props;
+  const { filled, disabled, round, size = "medium", startIcon, endIcon } = props;
 
   const className = buildClassName({
     button: true,

@@ -4,6 +4,7 @@ import React from "react";
 
 type Props = React.PropsWithChildren<{
   href: string;
+  plain?: boolean;
   onClick?: React.MouseEventHandler<HTMLAnchorElement>;
   target?: string;
   startIcon?: React.ReactNode;
@@ -15,9 +16,9 @@ type Props = React.PropsWithChildren<{
 export default function TextLink(props: Props) {
   const router = useRouter();
   const currentRoute = router.pathname;
-  const isActive = currentRoute === props.href;
 
-  const { startIcon, endIcon } = props;
+  const { startIcon, endIcon, plain } = props;
+  const isActive = !plain && currentRoute === props.href;
 
   const style = {
     ...(props.fontSize ? { fontSize: props.fontSize } : {}),

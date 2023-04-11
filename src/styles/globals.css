@@ -30,6 +30,10 @@ p {
   overflow: hidden;
 }
 
+footer a {
+  color: #fff;
+}
+
 @layer components {
   .app-container {
     @apply mx-auto px-5 md:max-w-[1300px];
@@ -39,6 +43,14 @@ p {
     transition: all 0.2s ease;
     @apply inline-flex flex-row gap-[2px] items-center justify-between py-[10px] px-4 text-label font-bold;
     @apply hover:bg-yellow200;
+  }
+
+  .small {
+    @apply text-paragraph;
+  }
+
+  .medium {
+    @apply text-headline5 font-bold;
   }
 
   .filled {
