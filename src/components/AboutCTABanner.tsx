@@ -1,5 +1,5 @@
-import Link from "next/link";
 import React from "react";
+import Button from "./Button";
 
 export default function AboutCTABanner() {
   return (
@@ -10,9 +10,9 @@ export default function AboutCTABanner() {
             We are always looking for pople to join our team
           </h3>
           <div>
-            <Link href="https://careers.softly.ai/" className="cta button" target="_blank" rel="noopener noreferrer">
+            <Button filled round href="https://careers.softly.ai/" target="_blank">
               Join Us
-            </Link>
+            </Button>
           </div>
         </div>
       </div>

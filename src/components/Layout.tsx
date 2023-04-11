@@ -8,7 +8,7 @@ export default function Layout(props: Props) {
   return (
     <div>
       <AppHeaderContainer />
-      <main className="flex flex-col gap-[60px] md:gap-[150px]">{props.children}</main>
+      <main className="flex flex-col gap-[60px] md:gap-[100px]">{props.children}</main>
       <AppFooterContainer />
     </div>
   );

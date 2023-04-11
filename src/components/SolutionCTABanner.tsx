@@ -1,6 +1,6 @@
 import Image from "next/image";
 import BannerImg from "../../public/images/usecase-cta-banner.svg";
-import CTAButton from "./CTAButton";
+import Button from "./Button";
 
 export default function SolutionCTABanner() {
   return (
@@ -21,7 +21,9 @@ export default function SolutionCTABanner() {
             </p>
           </div>
           <div>
-            <CTAButton />
+            <Button filled round href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
+              AI 도입 문의하기
+            </Button>
           </div>
         </div>
         <div className="hidden md:block">
