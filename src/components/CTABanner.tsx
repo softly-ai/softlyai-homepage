@@ -3,7 +3,7 @@ import Button from "./Button";
 export default function CTABanner() {
   return (
     <div>
-      <div className="app-container">
+      <div className="app-container mb-[60px]">
         <div className="bg-yellow100 rounded  flex flex-col gap-6 items-center text-center pt-[60px] pb-12 px-5 md:pt-[76px] md:pb-[68px]">
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-3">
