@@ -4,7 +4,7 @@ import CTAButton from "./CTAButton";
 
 export default function SolutionCTABanner() {
   return (
-    <div className="bg-bg2 ">
+    <div className="bg-bg2 mb-[60px]">
       <div className="app-container py-[52px] md:py-20 md:flex md:items-center md:justify-between md:gap-20">
         <div className="flex flex-col gap-6 md:gap-12">
           <div className="flex flex-col gap-3 md:gap-5">
