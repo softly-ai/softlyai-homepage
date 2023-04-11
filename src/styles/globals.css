@@ -31,10 +31,6 @@ p {
 }
 
 @layer components {
-  a {
-    @apply flex flex-row gap-[2px] items-center justify-between py-[10px] text-label font-bold;
-  }
-
   .app-container {
     @apply mx-auto px-5 md:max-w-[1300px];
   }

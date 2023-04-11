@@ -14,7 +14,7 @@ export default function MobileNavbar(props: Props) {
 
   navItems.unshift(<MobileNavItem index={0} onItemExpand={props.onItemExpand} label="홈" url="/" />);
   return (
-    <div className="z-50 fixed top-[60px] left-0 h-full w-full py-4 bg-[#1b1a17]">
+    <div className="z-50 fixed top-20 left-0 h-full w-full py-4 bg-[#1b1a17]">
       <nav className="flex flex-col py-6 px-16 font-bold">{navItems}</nav>
     </div>
   );

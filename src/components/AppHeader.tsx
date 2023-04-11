@@ -18,8 +18,8 @@ export default function AppHeader(props: Props) {
   const hamburgerSrc = props.mobileOpen ? Close : Hamburger;
 
   return (
-    <header>
-      <div className="app-container py-4 flex gap-6 items-center justify-between">
+    <header className="h-20 flex">
+      <div className="app-container w-full flex gap-6 items-center justify-between">
         <h1 className="flex-0">
           <Link href="/">
             <Image src={Logo} alt="SoftlyAI" width={126} />
