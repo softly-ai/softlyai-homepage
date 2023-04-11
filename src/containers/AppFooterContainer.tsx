@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import TextLink from "@/components/TextLink";
 import routes from "@/routes";
 import { Navigation } from "@/types";
 import Blog from "../../public/icons/blog.png";
@@ -19,15 +20,9 @@ export default function AppFooterContainer() {
     const route = flattenRoutes[index];
     return (
       route && (
-        <Link
-          key={route.label}
-          href={route.url!}
-          target={route.isExtrenal ? "_blank" : ""}
-          rel={route.isExtrenal ? "noopener noreferrer" : ""}
-          className="pl-2 py-2"
-        >
+        <TextLink key={route.label} href={route.url!} target={route.isExtrenal ? "_blank" : ""}>
           {route.label}
-        </Link>
+        </TextLink>
       )
     );
   });

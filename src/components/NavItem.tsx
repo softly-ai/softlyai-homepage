@@ -1,8 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
 import React from "react";
 import { Navigation } from "@/types";
 import ChevronDown from "../../public/icons/chevron-down.svg";
+import TextLink from "./TextLink";
 
 type Props = React.PropsWithChildren<{
   index: number;
@@ -14,9 +14,9 @@ export default function NavItem(props: Props) {
   const { label, url, subNavItems, isExpanded, isExtrenal, onHover, index } = props;
 
   const navItemContent = url ? (
-    <Link href={url} target={isExtrenal ? "_blank" : ""} rel={isExtrenal ? "noopener noreferrer" : ""}>
+    <TextLink href={url} target={isExtrenal ? "_blank" : ""}>
       {props.label}
-    </Link>
+    </TextLink>
   ) : (
     <>
       {label} <Image src={ChevronDown} alt="chevron" width={24} />
@@ -40,19 +40,13 @@ export default function NavItem(props: Props) {
 type NavItemExpandedProps = React.PropsWithChildren<{ navItems: Navigation[] }>;
 function NavItemExpanded(props: NavItemExpandedProps) {
   const navList = props.navItems.map((nav) => (
-    <Link
-      key={nav.label}
-      href={nav.url!}
-      target={nav.isExtrenal ? "_blank" : ""}
-      rel={nav.isExtrenal ? "noopener noreferrer" : ""}
-      className="pl-2 py-2"
-    >
+    <TextLink key={nav.label} href={nav.url!} target={nav.isExtrenal ? "_blank" : ""}>
       {nav.label}
-    </Link>
+    </TextLink>
   ));
 
   return (
-    <div className="bg-gray800 absolute top-12 left-0 rounded flex flex-col p-2 font-bold min-w-[120px] drop-shadow-lg">
+    <div className="bg-gray800 absolute top-12 left-0 rounded flex flex-col p-2 px-4 font-bold min-w-[120px] drop-shadow-lg">
       {navList}
     </div>
   );
