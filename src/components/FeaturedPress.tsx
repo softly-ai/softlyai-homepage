@@ -9,7 +9,7 @@ export default function FeaturedPress(props: Props) {
   const { press, imgSrc } = props;
   return (
     <div>
-      <div className="app-container py-5 md:flex">
+      <div className="app-container py-5 md:grid md:grid-cols-2">
         <Image src={imgSrc} alt={press.title} className="w-full md:flex-1" />
         <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:px-8 ">
           <div className="flex flex-col gap-[10px]">
