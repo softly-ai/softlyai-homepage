@@ -19,7 +19,13 @@ export default function AppFooterContainer() {
     const route = flattenRoutes[index];
     return (
       route && (
-        <Link key={index} href={route.url!} className="footer-link">
+        <Link
+          key={route.label}
+          href={route.url!}
+          target={route.isExtrenal ? "_blank" : ""}
+          rel={route.isExtrenal ? "noopener noreferrer" : ""}
+          className="pl-2 py-2"
+        >
           {route.label}
         </Link>
       )
