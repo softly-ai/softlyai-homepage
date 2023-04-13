@@ -3,7 +3,7 @@ import Button from "./Button";
 
 export default function HomeBanner() {
   return (
-    <div className="bg-[url('/images/app-banner.png')] bg-right bg-no-repeat bg-[length:260px_520px] md:h-[calc(100vh-80px)] md:bg-[length:300px_1000px]">
+    <div className="md:bg-[url('/images/app-banner.png')] md:bg-right md:bg-no-repeat md:h-[calc(100vh-80px)] md:bg-[length:600px_1000px]">
       <div className="app-container h-full flex flex-col justify-center gap-10 py-[120px]">
         <div>
           <h2 className="text-headline3 font-bold mb-7 md:text-headline1 md:max-w-[900px]">
