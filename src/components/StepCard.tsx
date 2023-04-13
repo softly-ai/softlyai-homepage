@@ -1,8 +1,8 @@
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import React from "react";
 
 type Props = React.PropsWithChildren<{
-  imgSrc: StaticImageData;
+  imgSrc: any;
   title: string;
   subTitle: string;
   description: string;

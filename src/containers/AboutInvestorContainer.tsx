@@ -5,9 +5,9 @@ import Stonebridge from "../../public/images/logo-stonebridge.svg";
 
 export default function AboutInvestorContainer() {
   const investors = [
-    { name: "schmidt", imgSrc: Schmidt },
-    { name: "smilegate", imgSrc: Smilegate },
-    { name: "stonebridge", imgSrc: Stonebridge },
+    { name: "schmidt", imgSrc: <Schmidt /> },
+    { name: "stonebridge", imgSrc: <Stonebridge /> },
+    { name: "smilegate", imgSrc: <Smilegate /> },
   ];
 
   return <AboutInvestor investors={investors} />;

@@ -1,7 +1,7 @@
 import Image, { StaticImageData } from "next/image";
-import Link from "next/link";
 import React from "react";
-import ArrowRight from "../../public/icons/arrow-forward-yellow.svg";
+import ArrowRight from "./ArrowRight";
+import NavigationLink from "./NavigationLink";
 import { Press } from "./PressItem";
 
 type Props = React.PropsWithChildren<{ press: Press; imgSrc: StaticImageData }>;
@@ -10,7 +10,9 @@ export default function FeaturedPress(props: Props) {
   return (
     <div>
       <div className="app-container py-5 md:grid md:grid-cols-2">
-        <Image src={imgSrc} alt={press.title} className="w-full md:flex-1" />
+        <div className="relative w-full flex item-center justify-center bg-white md:flex-1">
+          <Image src={imgSrc} alt={press.title} style={{ objectFit: "contain" }} />
+        </div>
         <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:px-8 ">
           <div className="flex flex-col gap-[10px]">
             <p className="text-label font-bold text-yellow100 uppercase md:text-paragraph">featured</p>
@@ -20,14 +22,9 @@ export default function FeaturedPress(props: Props) {
             </div>
           </div>
           <div className="w-full flex justify-end">
-            <Link
-              href={press.link}
-              className="flex items-center gap-2 font-bold text-yellow500 text-label py-[10px] md:text-paragraph"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              자세히 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
-            </Link>
+            <NavigationLink colored href={press.link} target="blank" icon={<ArrowRight />}>
+              자세히 보기
+            </NavigationLink>
           </div>
         </div>
       </div>

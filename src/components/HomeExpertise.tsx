@@ -1,11 +1,10 @@
-import Image from "next/image";
-import Link from "next/link";
+import { ArrowForward } from "@mui/icons-material";
 import React from "react";
-import ArrowRight from "../../public/icons/arrow-forward-yellow.svg";
 import ACLLogo from "../../public/images/acl-logo.svg";
 import EMNLPLogo from "../../public/images/emnlp-logo.svg";
 import NAACLLogo from "../../public/images/naacl-logo.svg";
 import HomePublicationItem, { Publication } from "./HomePublicationItem";
+import NavigationLink from "./NavigationLink";
 
 type Props = React.PropsWithChildren<{ publications: Publication[] }>;
 
@@ -21,9 +20,9 @@ export default function HomeExpertise(props: Props) {
             publications in top-tier venues
           </h3>
           <div className="w-full grid grid-cols-1 place-items-center justify-center gap-5 md:grid-cols-3">
-            <Image src={ACLLogo} alt="ACL" />
-            <Image src={EMNLPLogo} alt="EMNLP" />
-            <Image src={NAACLLogo} alt="NAACL" />
+            <ACLLogo />
+            <EMNLPLogo />
+            <NAACLLogo />
           </div>
         </div>
         <div className="flex flex-col gap-10">
@@ -33,9 +32,9 @@ export default function HomeExpertise(props: Props) {
             ))}
           </div>
           <div className="my-5 flex justify-center md:justify-end">
-            <Link href="/publications" className="flex items-center gap-2 font-bold text-yellow500 text-label">
-              모든 논문 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
-            </Link>
+            <NavigationLink colored to="/publications" icon={<ArrowForward />}>
+              모든 논문 보기
+            </NavigationLink>
           </div>
         </div>
       </div>

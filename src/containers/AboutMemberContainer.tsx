@@ -1,29 +1,29 @@
 import AboutMemberList from "@/components/AboutMemberList";
 import { Member } from "@/components/MemberItem";
-import donghoImg from "../../public/images/profile-dongho.svg";
-import gyutaeImg from "../../public/images/profile-gyutae.svg";
-import hojaeImg from "../../public/images/profile-hojae.svg";
-import hyeminImg from "../../public/images/profile-hyeomin.svg";
-import jihyunImg from "../../public/images/profile-jihyun.svg";
-import jihyungImg from "../../public/images/profile-jihyung.svg";
-import jinwookImg from "../../public/images/profile-jinwook.svg";
-import kyuminImg from "../../public/images/profile-kyumin.svg";
-import seunghoonImg from "../../public/images/profile-seunghoon.svg";
-import SungjoonImg from "../../public/images/profile-sungjoon.svg";
-import yeeunImg from "../../public/images/profile-yeeun.svg";
+import Dongho from "../../public/images/profile-dongho.png";
+import Gyutae from "../../public/images/profile-gyutae.png";
+import Hojae from "../../public/images/profile-hojae.png";
+import Hyemin from "../../public/images/profile-hyeomin.png";
+import Jihyun from "../../public/images/profile-jihyun.png";
+import Jihyung from "../../public/images/profile-jihyung.png";
+import Jinwook from "../../public/images/profile-jinwook.png";
+import Kyumin from "../../public/images/profile-kyumin.png";
+import Seunghoon from "../../public/images/profile-seunghoon.png";
+import Sungjoon from "../../public/images/profile-sungjoon.png";
+import Yeeun from "../../public/images/profile-yeeun.png";
 
 export default function AboutMemberContainer() {
   const members: Member[] = [
     {
       name: "Sungjoon Park",
       role: "CEO / Co-founder",
-      imgSrc: SungjoonImg,
+      imgSrc: Sungjoon,
       linkedin: "https://www.linkedin.com/in/sungjoon-park-815b6456/",
       social: "https://sungjoonpark.github.io/",
       github: "https://github.com/SungjoonPark",
     },
     {
-      imgSrc: jihyungImg,
+      imgSrc: Jihyung,
       name: "Jihyung Moon",
       role: "CTO / Co-founder",
       linkedin: "https://www.linkedin.com/in/mjihyung/",
@@ -31,7 +31,7 @@ export default function AboutMemberContainer() {
       github: "https://github.com/inmoonlight",
     },
     {
-      imgSrc: donghoImg,
+      imgSrc: Dongho,
       name: "Dong-Ho Lee",
       role: "AI Research Engineer",
       linkedin: "https://www.linkedin.com/in/dong-ho-lee-2993b9136/",
@@ -39,7 +39,7 @@ export default function AboutMemberContainer() {
       github: "https://github.com/danny911kr",
     },
     {
-      imgSrc: gyutaeImg,
+      imgSrc: Gyutae,
       name: "Gyutae Kim",
       role: "Software Engineer",
       linkedin: "https://www.linkedin.com/in/gyutae-kim-a4529346/",
@@ -47,14 +47,14 @@ export default function AboutMemberContainer() {
       github: "https://github.com/kimgyu",
     },
     {
-      imgSrc: kyuminImg,
+      imgSrc: Kyumin,
       name: "Kyumin Park",
       role: "AI Research Engineer",
       linkedin: "https://www.linkedin.com/in/kyumin-park-6b2431195/",
       github: "https://github.com/Kyumin-Park",
     },
     {
-      imgSrc: seunghoonImg,
+      imgSrc: Seunghoon,
       name: "Seunghoon Oh",
       role: "Software Engineer",
       linkedin: "https://www.linkedin.com/in/1005hoon/",
@@ -62,32 +62,32 @@ export default function AboutMemberContainer() {
       github: "https://github.com/1005hoon",
     },
     {
-      imgSrc: jihyunImg,
+      imgSrc: Jihyun,
       name: "Jihyun Yeon",
       role: "UX/UI Designer",
       linkedin: "https://www.linkedin.com/in/jihyun-yeon-548075220/",
       social: "https://twitter.com/su_zyeon628",
     },
     {
-      imgSrc: hyeminImg,
+      imgSrc: Hyemin,
       name: "Hyeomin Park",
       role: "Business Development",
       linkedin: "https://www.linkedin.com/in/hyeominpark/",
     },
     {
-      imgSrc: jinwookImg,
+      imgSrc: Jinwook,
       name: "Jinwook Lee",
       role: "Business Operation",
       linkedin: "https://www.linkedin.com/in/funco247",
     },
     {
-      imgSrc: yeeunImg,
+      imgSrc: Yeeun,
       name: "Ye-Eun Shin",
       role: "AI Intern",
       linkedin: "https://www.linkedin.com/in/yen-shin-334992254/",
     },
     {
-      imgSrc: hojaeImg,
+      imgSrc: Hojae,
       name: "Hojae Lee",
       role: "AI Intern",
       linkedin: "https://www.linkedin.com/in/hojae-lee-938318246/",

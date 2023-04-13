@@ -32,12 +32,7 @@ export default function AppHeaderContainer() {
 
   return (
     <>
-      <AppHeader
-        navItems={navigation}
-        mobileOpen={isMobileOpen}
-        onHamburgerClick={handleHamburgerClick}
-        onItemHover={handleNavExpand}
-      />
+      <AppHeader mobileOpen={isMobileOpen} onHamburgerClick={handleHamburgerClick} onItemHover={handleNavExpand} />
       {isMobileOpen && <MobileNavbar navItems={navigation} onItemExpand={handleNavExpand} />}
     </>
   );

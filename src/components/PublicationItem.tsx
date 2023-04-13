@@ -1,13 +1,18 @@
-import Image from "next/image";
-import Link from "next/link";
+/* eslint-disable react/no-danger */
 import React from "react";
-import ArrowRight from "../../public/icons/arrow-forward-yellow.svg";
+
+import concatNames from "@/utils/concatNames";
+import ArrowRight from "./ArrowRight";
 import { Publication } from "./HomePublicationItem";
+
+import NavigationLink from "./NavigationLink";
 
 type Props = React.PropsWithChildren<{ publication: Publication }>;
 
 export default function PublicationItem(props: Props) {
   const { venue, title, authors, date, link, abstract } = props.publication;
+
+  const authorNames = { __html: concatNames(authors!).join(", ") };
 
   return (
     <div className="flex flex-col">
@@ -17,17 +22,12 @@ export default function PublicationItem(props: Props) {
             <div className="flex flex-col gap-2">
               <span className="text-label md:text-headline5 text-yellow100 font-bold uppercase">{venue}</span>
               <h2 className="text-headline5 md:text-headline3 font-bold">{title}</h2>
-              <p className="text-label text-gray300">{authors?.join(", ")}</p>
-              <p className="text-label text-gray300">{date}</p>
+              <p className="text-label text-gray400 line-clamp-3" dangerouslySetInnerHTML={authorNames} />
+              <p className="text-label text-gray400">{date}</p>
             </div>
-            <Link
-              href={link!}
-              className="flex items-center gap-2 font-bold text-yellow500 text-label md:text-paragraph md:shrink-0"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              자세히 보기 <Image className="text-yellow500" src={ArrowRight} alt="arrow forward" />
-            </Link>
+            <NavigationLink colored href={link!} target="_blank" icon={<ArrowRight />}>
+              자세히 보기
+            </NavigationLink>
           </div>
           <div>
             <p className="text-paragraph hidden md:block">{abstract}</p>

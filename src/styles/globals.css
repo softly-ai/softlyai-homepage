@@ -35,6 +35,10 @@ footer a {
 }
 
 @layer components {
+  a.active,
+  a.colored {
+    @apply text-yellow500;
+  }
   .app-container {
     @apply mx-auto px-5 md:max-w-[1300px];
   }
@@ -59,6 +63,9 @@ footer a {
 
   .round {
     @apply rounded;
+  }
+  .bold {
+    @apply font-bold;
   }
 
   .cta {

@@ -2,7 +2,7 @@ import React from "react";
 import FeaturedPress from "@/components/FeaturedPress";
 import { Press } from "@/components/PressItem";
 import PressList from "@/components/PressList";
-import FeaturedImg from "../../public/images/featured-press.svg";
+import FeaturedImg from "../../public/images/featured-image.png";
 
 export default function PressContainer() {
   const featured: Press = {
@@ -37,9 +37,9 @@ export default function PressContainer() {
   ];
 
   return (
-    <>
+    <div>
       <FeaturedPress press={featured} imgSrc={FeaturedImg} />
       <PressList presses={presses} />
-    </>
+    </div>
   );
 }
