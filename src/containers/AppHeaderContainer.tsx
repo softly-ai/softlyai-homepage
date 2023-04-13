@@ -1,24 +1,17 @@
-import { useRouter } from "next/router";
 import React, { useEffect, useState } from "react";
 import AppHeader from "@/components/AppHeader";
 import MobileNavbar from "@/components/MobileNavbar";
-import routes from "@/routes";
-import { Navigation } from "@/types";
 
 export default function AppHeaderContainer() {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
-  const [navigation, setNavigation] = useState<Navigation[]>(routes);
-  const { pathname } = useRouter();
+  const [isMobileExpanded, setIsMobileExpanded] = useState(false);
 
   const handleHamburgerClick = () => setIsMobileOpen((prev) => !prev);
-  const handleNavExpand = (index: number, isHovering: boolean) =>
-    setNavigation((prevNavigation) =>
-      prevNavigation.map((navItem, i) => (i !== index ? navItem : { ...navItem, isExpanded: isHovering })),
-    );
-
-  useEffect(() => {
+  const handleMobileExpand = () => setIsMobileExpanded((prev) => !prev);
+  const handlePageChange = () => {
     setIsMobileOpen(() => false);
-  }, [pathname]);
+    setIsMobileExpanded(() => false);
+  };
 
   useEffect(() => {
     const isLocked = document.body.classList.contains("locked");
@@ -32,8 +25,14 @@ export default function AppHeaderContainer() {
 
   return (
     <>
-      <AppHeader mobileOpen={isMobileOpen} onHamburgerClick={handleHamburgerClick} onItemHover={handleNavExpand} />
-      {isMobileOpen && <MobileNavbar navItems={navigation} onItemExpand={handleNavExpand} />}
+      <AppHeader mobileOpen={isMobileOpen} onHamburgerClick={handleHamburgerClick} />
+      {isMobileOpen && (
+        <MobileNavbar
+          mobileExpand={isMobileExpanded}
+          onItemExpand={handleMobileExpand}
+          onLinkClick={handlePageChange}
+        />
+      )}
     </>
   );
 }

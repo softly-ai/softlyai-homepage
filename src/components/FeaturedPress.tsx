@@ -10,7 +10,7 @@ export default function FeaturedPress(props: Props) {
   return (
     <div>
       <div className="app-container py-5 md:grid md:grid-cols-2">
-        <div className="relative w-full flex item-center justify-center bg-white md:flex-1">
+        <div className="relative w-full flex item-center justify-center h-[230px] bg-white md:flex-1 md:h-auto">
           <Image src={imgSrc} alt={press.title} style={{ objectFit: "contain" }} />
         </div>
         <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:px-8 ">

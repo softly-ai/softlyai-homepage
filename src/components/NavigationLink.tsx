@@ -10,6 +10,7 @@ type Props = React.PropsWithChildren<{
   exact?: boolean;
   disabled?: boolean;
   colored?: boolean;
+  onClick?: () => void;
 }>;
 
 export default function NavigationLink(props: Props) {
@@ -27,14 +28,14 @@ export default function NavigationLink(props: Props) {
 
   if (props.to) {
     return (
-      <Link href={props.to} className={className}>
+      <Link href={props.to} className={className} onClick={props.onClick}>
         {body}
       </Link>
     );
   }
 
   return (
-    <Link href={props.href!} target={props.target} className={className}>
+    <Link href={props.href!} target={props.target} className={className} onClick={props.onClick}>
       {body}
     </Link>
   );
