@@ -8,7 +8,7 @@ export default function CTAButton(props: Props) {
 
   return (
     <Link
-      href={props.to ?? "https://99w83yas2g4.typeform.com/to/wG9Yeh2p"}
+      href={props.to ?? "https://195cgp443hh.typeform.com/to/Gl4kaMrY"}
       target="_blank"
       rel="noopener noreferrer"
       className="cta button"

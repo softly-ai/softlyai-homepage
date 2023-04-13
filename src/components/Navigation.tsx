@@ -47,7 +47,7 @@ export default function Navigation(props: Props) {
         {routeContent}
         {companyContent}
       </div>
-      <Button filled round size="small" href="https://99w83yas2g4.typeform.com/to/wG9Yeh2p" target="_blank">
+      <Button filled round size="small" href="https://195cgp443hh.typeform.com/to/Gl4kaMrY" target="_blank">
         AI 도입 문의하기
       </Button>
     </nav>
