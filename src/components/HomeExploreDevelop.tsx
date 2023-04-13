@@ -1,9 +1,8 @@
-import { StaticImageData } from "next/image";
 import React from "react";
 import StepCard from "./StepCard";
 
 export type Step = {
-  imgSrc: StaticImageData;
+  imgSrc: any;
   title: string;
   subTitle: string;
   description: string;

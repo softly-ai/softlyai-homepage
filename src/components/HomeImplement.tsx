@@ -1,8 +1,7 @@
-import { StaticImageData } from "next/image";
 import React from "react";
 import StrenghtCard from "./StrenghtCard";
 
-type Strength = { imgSrc: StaticImageData; title: string; description: string };
+type Strength = { imgSrc: any; title: string; description: string };
 
 type Props = React.PropsWithChildren<{ strenghts: Strength[] }>;
 

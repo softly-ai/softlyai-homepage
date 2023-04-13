@@ -1,7 +1,6 @@
-import Image, { StaticImageData } from "next/image";
 import React from "react";
 
-type Investor = { name: string; imgSrc: StaticImageData };
+type Investor = { name: string; imgSrc: any };
 type Props = React.PropsWithChildren<{ investors: Investor[] }>;
 
 export default function AboutInvestor(props: Props) {
@@ -10,9 +9,7 @@ export default function AboutInvestor(props: Props) {
       <div className="app-container py-[52px] flex flex-col gap-4">
         <h2 className="uppercase text-headline5 font-bold text-yellow300 text-center">our investors</h2>
         <div className="grid grid-cols-1 place-items-center gap-2 sm:grid-cols-2 md:grid-cols-3">
-          {props.investors.map((investor) => (
-            <Image key={investor.name} src={investor.imgSrc} alt={investor.name} />
-          ))}
+          {props.investors.map((investor) => investor.imgSrc)}
         </div>
       </div>
     </div>

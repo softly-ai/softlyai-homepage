@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import TextLink from "@/components/TextLink";
+
+import NavigationLink from "@/components/NavigationLink";
 import routes from "@/routes";
 import { Navigation } from "@/types";
 import Blog from "../../public/icons/blog.png";
 import Facebook from "../../public/icons/facebook.png";
 import LinkedIn from "../../public/icons/linkedin.png";
-import Logo from "../../public/images/logo.svg";
 
 export default function AppFooterContainer() {
   const flattenRoutes = routes.reduce((acc, route) => {
@@ -20,9 +20,9 @@ export default function AppFooterContainer() {
     const route = flattenRoutes[index];
     return (
       route && (
-        <TextLink key={route.label} plain href={route.url!} target={route.isExtrenal ? "_blank" : ""}>
+        <NavigationLink key={route.label} href={route.url!} target={route.isExtrenal ? "_blank" : ""}>
           {route.label}
-        </TextLink>
+        </NavigationLink>
       )
     );
   });
@@ -32,14 +32,12 @@ export default function AppFooterContainer() {
       <div className="app-container py-10 flex flex-col gap-10 md:py-20">
         <div className="flex flex-col gap-10 items-start md:flex-row md:justify-between">
           <div className="flex flex-col gap-6">
-            <Link href="/">
-              <Image src={Logo} width={143} alt="SoftlyAI" />
-            </Link>
+            <Link href="/" className="bg-logo w-[143px] h-7 inline-block bg-no-repeat bg-center" />
             <p className="text-label text-gray100">
-              회사명: 주식회자 소프트리에이아이 | 대표자: 박성준 | 사업자등록번호: 843-81-02613
+              회사명: 주식회사 소프트리에이아이 | 대표자: 박성준 | 사업자등록번호: 843-81-02613
             </p>
           </div>
-          <div className="grid grid-cols-2 grid-rows-3 gap-x-5 md:gap-x-10">{gridItems}</div>
+          <div className="grid grid-cols-2 grid-rows-3 grid-flow-col gap-x-5 md:gap-x-10">{gridItems}</div>
         </div>
         <div className="flex flex-col gap-3 md:flex-row justify-between">
           <div>

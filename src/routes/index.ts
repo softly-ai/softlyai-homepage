@@ -8,9 +8,9 @@ const routes: Navigation[] = [
     label: "회사",
     isExpanded: false,
     subNavItems: [
-      { label: "회사소개", url: "/about" },
-      { label: "커리어", url: "https://careers.softly.ai", isExtrenal: true },
-      { label: "뉴스", url: "/press" },
+      { label: "회사 소개", url: "/about" },
+      { label: "채용", url: "https://careers.softly.ai", isExtrenal: true },
+      { label: "회사 소식", url: "/press" },
     ],
   },
 ];

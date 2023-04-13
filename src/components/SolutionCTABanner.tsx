@@ -1,5 +1,5 @@
 import Image from "next/image";
-import BannerImg from "../../public/images/usecase-cta-banner.svg";
+import BannerImg from "../../public/images/usecase-cta-banner.png";
 import Button from "./Button";
 
 export default function SolutionCTABanner() {
@@ -27,7 +27,8 @@ export default function SolutionCTABanner() {
           </div>
         </div>
         <div className="hidden md:block">
-          <Image src={BannerImg} alt="SoftlyAI" />
+          <Image src={BannerImg} alt="test" />
+          {/* <BannerImg /> */}
         </div>
       </div>
     </div>

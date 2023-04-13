@@ -1,8 +1,8 @@
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import React from "react";
 
 export type UseCase = {
-  imgSrc: StaticImageData;
+  imgSrc: any;
   name: string;
   description: string;
 };
