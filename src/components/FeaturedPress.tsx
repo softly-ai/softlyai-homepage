@@ -13,8 +13,8 @@ export default function FeaturedPress(props: Props) {
         <div className="relative w-full flex item-center justify-center h-[230px] bg-white md:flex-1 md:h-auto">
           <Image src={imgSrc} alt={press.title} style={{ objectFit: "contain" }} />
         </div>
-        <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:px-8 ">
-          <div className="flex flex-col gap-[10px]">
+        <div className="text-container gradient-1 py-8 px-5 flex-1 flex flex-col justify-center gap-[10px] md:p-10 ">
+          <div className="flex flex-col gap-[2px]">
             <p className="text-label font-bold text-yellow100 uppercase md:text-paragraph">featured</p>
             <div className="meta-container flex flex-col gap-5">
               <h2 className="text-headline5 font-bold md:text-headline4">{press.title}</h2>
