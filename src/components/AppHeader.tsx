@@ -8,7 +8,6 @@ import Navigation from "./Navigation";
 type Props = {
   mobileOpen: boolean;
   onHamburgerClick: () => void;
-  onItemHover: (index: number, isHovering: boolean) => void;
 };
 
 export default function AppHeader(props: Props) {
