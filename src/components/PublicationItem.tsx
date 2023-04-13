@@ -17,7 +17,7 @@ export default function PublicationItem(props: Props) {
   return (
     <div className="flex flex-col">
       <div className="border-b border-gray700">
-        <div className="pt-7 md:py-[44px] px-5 flex flex-col gap-5">
+        <div className="pt-7 md:py-12 px-5 flex flex-col gap-5">
           <div className="flex items-start justify-between flex-col gap-5 md:flex-row">
             <div className="flex flex-col gap-2">
               <span className="text-label md:text-headline5 text-yellow100 font-bold uppercase">{venue}</span>

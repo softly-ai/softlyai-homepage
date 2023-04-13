@@ -16,13 +16,14 @@ type Props = React.PropsWithChildren<{
 export default function NavigationLink(props: Props) {
   const { disabled, colored } = props;
 
-  const baseClassName = "shrink-0 relative py-[10px] text-paragraph font-bold hover:text-gray500 transition";
+  const baseClassName =
+    "text-label shrink-0 relative py-[10px] font-bold hover:text-gray500 transition md:text-paragraph";
   const className = buildClassName(baseClassName, { disabled, colored });
 
   const body = (
-    <div className="flex items-center">
+    <div className="flex items-center gap-[2px]">
       {props.children}
-      {props.icon && <div className="ml-1">{props.icon}</div>}
+      {props.icon && props.icon}
     </div>
   );
 

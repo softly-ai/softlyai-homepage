@@ -1,4 +1,5 @@
 import HomeExploreDevelop, { Step } from "@/components/HomeExploreDevelop";
+
 import DevelopStep1 from "../../public/images/develop-step-1.png";
 import DevelopStep2 from "../../public/images/develop-step-2.png";
 import ExploreStep1 from "../../public/images/explore-step-1.png";

@@ -6,7 +6,7 @@ export default function AboutCTABanner() {
     <div>
       <div className="app-container mb-[60px]">
         <div className="text-center rounded bg-yellow100 pt-[60px] pb-12 px-5 flex flex-col items-center justify-between gap-6">
-          <h3 className="text-headline4 font-extrabold text-gray900 md:text-headline3">
+          <h3 className="text-headline4 font-extrabold text-gray900">
             We are always looking for people to join our team
           </h3>
           <div>

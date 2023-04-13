@@ -1,9 +1,9 @@
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 import Blog from "../../public/images/blog.svg";
 import Github from "../../public/images/github.svg";
 import LinkedIn from "../../public/images/linkedin.svg";
-import NavigationLink from "./NavigationLink";
 
 export type Member = {
   imgSrc: any;
@@ -20,25 +20,25 @@ export default function MemberItem(props: Props) {
   return (
     <div className="max-w-[200px] flex flex-col gap-5 md:basis-1/2 mx-auto">
       <Image src={imgSrc} alt={name} />
-      <div className="text-center">
-        <h4 className="text-headline5 font-extrabold mb-2">{name}</h4>
+      <div className="text-center flex flex-col gap-1">
+        <h4 className="text-headline5 font-extrabold">{name}</h4>
         <p className="font-light">{role}</p>
       </div>
-      <div className="flex justify-center gap-2 -mt-4">
+      <div className="flex justify-center gap-2">
         {linkedin && (
-          <NavigationLink href={linkedin} target="_blank">
+          <Link href={linkedin} target="_blank">
             <LinkedIn />
-          </NavigationLink>
+          </Link>
         )}
         {github && (
-          <NavigationLink href={github} target="_blank">
+          <Link href={github} target="_blank">
             <Github />
-          </NavigationLink>
+          </Link>
         )}
         {social && (
-          <NavigationLink href={social} target="_blank">
+          <Link href={social} target="_blank">
             <Blog />
-          </NavigationLink>
+          </Link>
         )}
       </div>
     </div>

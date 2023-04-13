@@ -49,6 +49,11 @@ module.exports = {
         yellow800: "#8C7600",
         yellow900: "#6B5A00",
       },
+      fontWeight: {
+        medium: 400,
+        bold: 600,
+        extrabold: 700,
+      },
     },
   },
   // eslint-disable-next-line global-require
