@@ -10,24 +10,26 @@ type Props = React.PropsWithChildren<{
 export default function HomeUseCase(props: Props) {
   return (
     <div>
-      <div className="app-container py-5 flex flex-col gap-10 md:gap-16">
+      <div className="app-container py-5 flex flex-col gap-10 md:gap-[60px]">
         <h3 className="text-headline4 font-extrabold md:text-headline3">
           SoftlyAI는 <span className="highlight">다양한 AI 솔루션</span>에 대한 경험이 있습니다.
         </h3>
-        <div className="grid grid-cols-1 gap-10  md:grid-cols-3 md:gap-5">
-          {props.useCases.map((useCase) => (
-            <div key={useCase.description} className="flex flex-col gap-3 items-center md:flex-1">
-              <Image src={useCase.imgSrc} alt={useCase.description} />
-              <p className="text-paragraph font-bold text-center text-gray100 md:text-headline5 md:font-extrabold">
-                {useCase.description}
-              </p>
-            </div>
-          ))}
-        </div>
-        <div className="flex justify-center md:justify-end">
-          <NavigationLink colored to="/solutions" icon={<ArrowRight />}>
-            다양한 AI 적용사례 살펴보기
-          </NavigationLink>
+        <div className="flex flex-col gap-y-10">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-3 ">
+            {props.useCases.map((useCase) => (
+              <div key={useCase.description} className="flex flex-col gap-3 items-center md:flex-1">
+                <Image src={useCase.imgSrc} alt={useCase.description} />
+                <p className="text-paragraph font-bold text-center text-gray100 md:text-headline5 md:font-extrabold">
+                  {useCase.description}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="flex justify-center md:justify-end">
+            <NavigationLink colored to="/solutions" icon={<ArrowRight />}>
+              다양한 AI 적용사례 살펴보기
+            </NavigationLink>
+          </div>
         </div>
       </div>
     </div>

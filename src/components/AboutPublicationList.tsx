@@ -10,7 +10,7 @@ export default function AboutPublicationList(props: Props) {
     <div>
       <div className="app-container py-5 flex flex-col gap-5 md:py-0 md:flex-row md:gap-20 ">
         <div className="flex flex-col gap-2 md:shrink-0">
-          <h3 className="text-headline4 font-extrabold md:text-headline3">Publications</h3>
+          <h3 className="text-headline4 font-extrabold md:text-headline3">Our Publications</h3>
           <NavigationLink to="/publications" colored icon={<ArrowRight />}>
             모든 논문 보기
           </NavigationLink>

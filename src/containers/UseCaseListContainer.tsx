@@ -1,12 +1,12 @@
 import { UseCase } from "@/components/UseCaseItem";
 import UseCaseList from "@/components/UseCaseList";
-import UseCase1 from "../../public/images/2-1.png";
-import UseCase2 from "../../public/images/2-2.png";
-import UseCase3 from "../../public/images/2-3.png";
-import UseCase4 from "../../public/images/2-4.png";
-import UseCase5 from "../../public/images/2-5.png";
-import UseCase6 from "../../public/images/2-6.png";
-import UseCase7 from "../../public/images/2-7.png";
+import UseCase1 from "../../public/images/usecase-case-1.png";
+import UseCase2 from "../../public/images/usecase-case-2.png";
+import UseCase3 from "../../public/images/usecase-case-3.png";
+import UseCase4 from "../../public/images/usecase-case-4.png";
+import UseCase5 from "../../public/images/usecase-case-5.png";
+import UseCase6 from "../../public/images/usecase-case-6.png";
+import UseCase7 from "../../public/images/usecase-case-7.png";
 
 export default function UseCaseListContainer() {
   const useCases: UseCase[] = [

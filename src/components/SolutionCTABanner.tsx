@@ -6,7 +6,7 @@ export default function SolutionCTABanner() {
   return (
     <div className="bg-bg2 mb-[60px]">
       <div className="app-container py-[52px] md:py-20 md:flex md:items-center md:justify-between md:gap-20">
-        <div className="flex flex-col gap-6 md:gap-12">
+        <div className="flex flex-col gap-6 md:gap-12 md:shrink-0">
           <div className="flex flex-col gap-3 md:gap-5">
             <header>
               <span className="text-label font-bold text-yellow100 md:text-paragraph">/api/&#123;your_model&#125;</span>
@@ -28,7 +28,6 @@ export default function SolutionCTABanner() {
         </div>
         <div className="hidden md:block">
           <Image src={BannerImg} alt="test" />
-          {/* <BannerImg /> */}
         </div>
       </div>
     </div>
