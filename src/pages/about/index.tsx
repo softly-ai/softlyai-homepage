@@ -9,7 +9,7 @@ export default function about() {
   return (
     <>
       <Head>
-        <title>SoftlyAI - AI Solutions</title>
+        <title>SoftlyAI - About</title>
         <meta content="SoftlyAI - About" name="title" />
         <meta
           name="description"
