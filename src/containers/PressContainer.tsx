@@ -14,6 +14,13 @@ export default function PressContainer() {
 
   const presses: Press[] = [
     {
+      title: "인공지능 스타트업 ‘소프트리에이아이’, KISO 신규 가입",
+      date: "September 27, 2022",
+      link: "https://journal.kiso.or.kr/?p=11827",
+      preview:
+        "온라인 커뮤니티 유해콘텐츠 필터링 AI 서비스 개발 스타트업인 소프트리에이아이가 한국인터넷자율정책기구(KISO)에 가입하여 회원사가 15개사로 늘어났다.",
+    },
+    {
       title: "소프트리에이아이, 중기부 팁스(TIPS) 선정",
       date: "August 30, 2022",
       link: "https://www.venturesquare.net/861977",
