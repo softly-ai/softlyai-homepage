@@ -1,4 +1,4 @@
-const defaultCoworkers = ["Sungjoon Park", "Jihyung Moon", "Dong-Ho Lee", "Kyumin Park"];
+const defaultCoworkers = ["Sungjoon Park", "Jihyung Moon", "Dong-Ho Lee", "Kyumin Park", "Gyu Tae Kim"];
 
 export default function concatNames(authors: string[], coworkers: string[] = defaultCoworkers) {
   // Convert the coworkers array to a Set for efficient membership checking
