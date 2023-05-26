@@ -349,7 +349,7 @@ export default function PublicationsListContainer() {
         "Jung-Woo Ha**",
         "Kyunghyun Cho**",
       ],
-      link: "https://aclanthology.org/2020.acl-main.752/",
+      link: "https://arxiv.org/abs/2105.09680/",
     },
     {
       venue: "EMNLP 2021",
