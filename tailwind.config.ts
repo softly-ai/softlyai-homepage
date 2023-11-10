@@ -10,9 +10,10 @@ module.exports = {
   theme: {
     container: {
       center: true,
-      padding: "2rem",
+      padding: "1.5rem",
       screens: {
-        "2xl": "1400px",
+        tablet: "834px",
+        desktop: { min: "1280px", max: "1280px" },
       },
     },
     extend: {
