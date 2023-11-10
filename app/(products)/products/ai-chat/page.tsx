@@ -27,14 +27,14 @@ export default function Page() {
         </div>
       </section>
       <section>
-        <div className="container pt-20">
-          <h2 className="mb-12 text-center text-3xl font-semibold text-zinc-300">
+        <div className="container pt-20 desktop:pt-[140px]">
+          <h2 className="mb-12 text-center text-3xl font-semibold text-zinc-300 desktop:mb-20 desktop:text-[40px]">
             Use Case
           </h2>
           <div>
-            <div className="usecase pb-[100px]">
+            <div className="usecase pb-[100px] desktop:pb-[140px]">
               <header className="border-b border-zinc-700 pb-6">
-                <h3 className="text-lg font-semibold text-zinc-300">
+                <h3 className="text-lg font-semibold text-zinc-300 desktop:text-[20px]">
                   01. 블로그와 FAQ를 참조한 답변
                 </h3>
               </header>
@@ -71,9 +71,9 @@ export default function Page() {
                 </div>
               </div>
             </div>
-            <div className="usecase pb-[100px]">
+            <div className="usecase pb-[100px] desktop:pb-[140px]">
               <header className="border-b border-zinc-700 pb-6">
-                <h3 className="text-lg font-semibold text-zinc-300">
+                <h3 className="text-lg font-semibold text-zinc-300 desktop:text-[20px]">
                   02. CRM 담당자와 미팅 일정 예약
                 </h3>
               </header>
@@ -110,9 +110,9 @@ export default function Page() {
                 </div>
               </div>
             </div>
-            <div className="usecase pb-[100px]">
+            <div className="usecase pb-[100px] desktop:pb-[140px]">
               <header className="border-b border-zinc-700 pb-6">
-                <h3 className="text-lg font-semibold text-zinc-300">
+                <h3 className="text-lg font-semibold text-zinc-300 desktop:text-[20px]">
                   03. 제품 소개와 시연
                 </h3>
               </header>
