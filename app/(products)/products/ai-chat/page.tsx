@@ -38,14 +38,14 @@ export default function Page() {
                   01. 블로그와 FAQ를 참조한 답변
                 </h3>
               </header>
-              <div className="flex flex-col gap-4 pt-6">
-                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6">
+              <div className="flex flex-col gap-4 pt-6 tablet:flex-row tablet:items-start">
+                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6 tablet:basis-1/3">
                   <p className="text-sm text-zinc-400">Query / 질문</p>
                   <p className="text-sm leading-6">
                     AI 챗봇이 고객 문의에 대해 정확하게 답변을 만들 수 있나요?
                   </p>
                 </div>
-                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6">
+                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6 tablet:basis-2/3">
                   <p className="text-sm text-zinc-400">Answer / 답변</p>
                   <p className="mt-2.5 text-sm leading-6">
                     네, 챗봇은 고객의 컨텐츠 마케팅을 위한 블로그 컨텐츠 및
@@ -77,14 +77,14 @@ export default function Page() {
                   02. CRM 담당자와 미팅 일정 예약
                 </h3>
               </header>
-              <div className="flex flex-col gap-4 pt-6">
-                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6">
+              <div className="flex flex-col gap-4 pt-6 tablet:flex-row tablet:items-start">
+                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6 tablet:basis-1/3">
                   <p className="text-sm text-zinc-400">Query / 질문</p>
                   <p className="text-sm leading-6">
                     안녕하세요, AI Chat API 가격이 어떻게 되나요?
                   </p>
                 </div>
-                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6">
+                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6 tablet:basis-2/3">
                   <p className="text-sm text-zinc-400">Answer / 답변</p>
                   <p className="mt-2.5 text-sm leading-6">
                     챗봇의 수, 문서 수, 쿼리 수에 비례하여 산정됩니다. 자세한
@@ -116,14 +116,14 @@ export default function Page() {
                   03. 제품 소개와 시연
                 </h3>
               </header>
-              <div className="flex flex-col gap-4 pt-6">
-                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6">
+              <div className="flex flex-col gap-4 pt-6 tablet:flex-row tablet:items-start">
+                <div className="usecase-question flex flex-col gap-2.5 rounded-t-[20px] rounded-br-[20px] border border-zinc-800 bg-black p-6 tablet:basis-1/3">
                   <p className="text-sm text-zinc-400">Query / 질문</p>
                   <p className="text-sm leading-6">
                     안녕하세요, AI Chat API 가격이 어떻게 되나요?
                   </p>
                 </div>
-                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6">
+                <div className="usecase-question rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6 tablet:basis-2/3">
                   <p className="text-sm text-zinc-400">Answer / 답변</p>
                   <p className="mt-2.5 text-sm leading-6">
                     API는 크게 챗봇, 대화, 문서, 메세지로 구성되어 있어요.
