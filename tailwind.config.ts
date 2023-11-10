@@ -12,11 +12,15 @@ module.exports = {
       center: true,
       padding: "1.5rem",
       screens: {
-        tablet: "834px",
-        desktop: { min: "1280px", max: "1280px" },
+        tablet: "100%",
+        desktop: "1280px",
       },
     },
     extend: {
+      screens: {
+        tablet: "834px",
+        desktop: "1280px",
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
