@@ -28,7 +28,6 @@ export default function RootLayout({
         )}
       >
         {children}
-
         <TailwindIndicator />
       </body>
     </html>
