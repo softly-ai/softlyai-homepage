@@ -14,26 +14,46 @@ import {
   navigationMenuTriggerStyle,
 } from "./ui/navigation-menu";
 
-export default function NavigationMenuBar() {
+type MenuItemProps = {
+  title: string;
+  description: string;
+  href: string;
+  badgeName: string | null;
+};
+
+export default function SiteMenubar() {
   return (
     <NavigationMenu className="hidden desktop:block">
       <NavigationMenuList>
         <NavigationMenuItem>
-          <NavigationMenuTrigger className="bg-inherit">
+          <NavigationMenuTrigger
+            className={cn(
+              navigationMenuTriggerStyle(),
+              "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+            )}
+          >
             Product
           </NavigationMenuTrigger>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <Link href={"/docs"} legacyBehavior passHref>
             <NavigationMenuLink
-              className={cn(navigationMenuTriggerStyle(), "bg-inherit")}
+              className={cn(
+                navigationMenuTriggerStyle(),
+                "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+              )}
             >
               Careers
             </NavigationMenuLink>
           </Link>
         </NavigationMenuItem>
         <NavigationMenuItem>
-          <NavigationMenuTrigger className="bg-inherit">
+          <NavigationMenuTrigger
+            className={cn(
+              navigationMenuTriggerStyle(),
+              "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+            )}
+          >
             Company
           </NavigationMenuTrigger>
         </NavigationMenuItem>
