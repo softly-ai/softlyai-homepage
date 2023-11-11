@@ -61,7 +61,7 @@ export default function SiteMenubar() {
           <NavigationMenuTrigger
             className={cn(
               navigationMenuTriggerStyle(),
-              "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+              "bg-inherit text-base hover:bg-accent/10 hover:text-white data-[state=open]:bg-accent/10",
             )}
           >
             Product
@@ -88,7 +88,7 @@ export default function SiteMenubar() {
             <NavigationMenuLink
               className={cn(
                 navigationMenuTriggerStyle(),
-                "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+                "bg-inherit text-base hover:bg-accent/10 hover:text-white data-[state=open]:bg-accent/10",
               )}
             >
               Careers
@@ -99,7 +99,7 @@ export default function SiteMenubar() {
           <NavigationMenuTrigger
             className={cn(
               navigationMenuTriggerStyle(),
-              "bg-inherit hover:bg-accent/20 hover:text-white data-[state=open]:bg-accent/20",
+              "bg-inherit text-base hover:bg-accent/10 hover:text-white data-[state=open]:bg-accent/10",
             )}
           >
             Company
