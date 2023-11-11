@@ -1,17 +1,23 @@
 import Image from "next/image";
 
+import NavigationMenuBar from "./navigation-menubar";
+import { Button } from "./ui/button";
 import { Icons } from "./ui/icons";
 
 export default function SiteHeader() {
   return (
     <>
       <div className="container flex justify-between p-4">
-        <Image
-          src="softlyai-logo-full.svg"
-          alt="logo"
-          width={127}
-          height={25}
-        />
+        <div className="flex gap-10">
+          <Image
+            src="softlyai-logo.svg"
+            alt="logo"
+            width={127}
+            height={25}
+          />
+          <NavigationMenuBar />
+        </div>
+        <Button className="hidden desktop:block">도입 문의</Button>
         <Icons.menu className="h-6 w-6 desktop:hidden" />
       </div>
     </>
