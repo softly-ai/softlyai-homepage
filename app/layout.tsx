@@ -5,6 +5,7 @@ import "./globals.css";
 
 import { cn } from "@/lib/utils";
 
+import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -24,7 +25,10 @@ export default function RootLayout({
       <body
         className={cn(inter.className, "min-h-screen bg-[#131315] antialiased")}
       >
-        {children}
+        <div className="relative flex min-h-screen flex-col">
+          <SiteHeader />
+          {children}
+        </div>
         <TailwindIndicator />
       </body>
     </html>

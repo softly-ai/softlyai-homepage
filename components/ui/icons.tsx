@@ -8,6 +8,7 @@ import {
   Link,
   ListEnd,
   LucideProps,
+  Menu,
   Milestone,
   Send,
   Verified,
@@ -25,4 +26,5 @@ export const Icons = {
   arrowUpRight: ArrowUpRight,
   fileCheckc2: FileCheck2,
   listEnd: ListEnd,
+  menu: Menu,
 };
