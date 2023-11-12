@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   mainNav: [
     {
       title: "Product",
-      items: [
+      subItems: [
         {
           title: "AI.LookUp",
           description: "Done with ctrl+F. Just Ask.",
@@ -26,7 +26,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "Company",
-      items: [
+      subItems: [
         {
           title: "About",
           href: "/about",

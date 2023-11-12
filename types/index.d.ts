@@ -11,7 +11,7 @@ export type NavItem = {
 
 export type NavGroup = {
   title: string;
-  items: NavItemWithDetails[];
+  subItems: NavItemWithDetails[];
 };
 
 export type NavItemWithDetails = NavItem & {
