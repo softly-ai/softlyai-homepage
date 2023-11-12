@@ -1,8 +1,6 @@
 import React from "react";
 import Link from "next/link";
 
-import { cn } from "@/lib/utils";
-
 import { MenuItemProps } from "@/components/main-nav";
 import { Badge } from "@/components/ui/badge";
 

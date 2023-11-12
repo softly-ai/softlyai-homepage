@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import MainNavigationBar from "@/components/main-nav";
