@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { NavItemWithDetails } from "@/types";
 
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 import {
@@ -9,8 +10,6 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-
-import { Badge } from "./ui/badge";
 
 export type NavigationItemProps = {
   trigger: string;
