@@ -13,6 +13,7 @@ import {
   Milestone,
   Send,
   Verified,
+  X,
 } from "lucide-react";
 
 export const Icons = {
@@ -29,6 +30,7 @@ export const Icons = {
   listEnd: ListEnd,
   menu: Menu,
   chevronDown: ChevronDown,
+  close: X,
   softlyAI: (props: any) => (
     <svg
       width="127"
