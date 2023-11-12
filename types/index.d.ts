@@ -1,5 +1,7 @@
+export type MainNavItem = NavItem | NavGroup;
+
 export type SiteConfig = {
-  mainNav: (NavItem | NavGroup)[];
+  mainNav: MainNavItem[];
 };
 
 export type NavItem = {
