@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import SiteMenubar from "./site-menubar";
-import { Button } from "./ui/button";
-import { Icons } from "./ui/icons";
+import MainNavigationBar from "@/components/main-nav";
+import { Button } from "@/components/ui/button";
+import { Icons } from "@/components/ui/icons";
 
 export default function SiteHeader() {
   return (
