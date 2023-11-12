@@ -1,8 +1,9 @@
-import { ChevronDown, Menu } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 
 export const Icons = {
   menu: Menu,
   chevronDown: ChevronDown,
+  close: X,
   softlyAI: (props: any) => (
     <svg
       width="127"
