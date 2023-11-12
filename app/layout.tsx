@@ -25,10 +25,8 @@ export default function RootLayout({
       <body
         className={cn(inter.className, "min-h-screen bg-[#131315] antialiased")}
       >
-        <div className="relative flex min-h-screen flex-col">
-          <SiteHeader />
-          {children}
-        </div>
+        <SiteHeader />
+        {children}
         <TailwindIndicator />
       </body>
     </html>
