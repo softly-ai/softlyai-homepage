@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 
-import { MenuItemProps } from "@/components/main-nav";
+import { MenuItemProps } from "@/components/main-navigation-bar";
 import { Badge } from "@/components/ui/badge";
 
 export default function MainNavigationItem({
