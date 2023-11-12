@@ -28,10 +28,8 @@ export default function RootLayout({
           "min-h-screen bg-[#131315] text-white antialiased",
         )}
       >
-        <div className="relative flex min-h-screen flex-col">
-          <SiteHeader />
-          {children}
-        </div>
+        <SiteHeader />
+        {children}
         <TailwindIndicator />
       </body>
     </html>
