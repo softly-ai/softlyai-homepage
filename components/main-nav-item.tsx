@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import { NavItemWithDetails } from "@/types";
 
-import { MenuItemProps } from "@/components/main-navigation-bar";
 import { Badge } from "@/components/ui/badge";
 
 export default function MainNavigationItem({
@@ -9,11 +9,12 @@ export default function MainNavigationItem({
   description,
   href,
   comingSoon,
-}: MenuItemProps) {
+  disabled,
+}: NavItemWithDetails) {
   return (
     <Link href={href} className="flex flex-col gap-1 p-3">
       <div className="flex gap-1">
-        <p className={comingSoon ? "text-zinc-500" : "text-white"}>{title}</p>
+        <p className={disabled ? "text-zinc-500" : "text-white"}>{title}</p>
         {comingSoon && (
           <Badge className="pointer-events-none rounded-[6px] border-[1px] border-zinc-600 bg-zinc-800 px-2 text-zinc-400">
             출시예정
