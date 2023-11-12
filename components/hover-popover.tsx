@@ -20,13 +20,17 @@ export default function HoverPopover({
   popOverContentClassName,
 }: HoverPopoverProps) {
   const [isOpen, setIsOpen] = React.useState(false);
+  const closeTimeoutRef = React.useRef<NodeJS.Timeout>();
 
   const handleMouseEnter = () => {
+    clearTimeout(closeTimeoutRef.current);
     setIsOpen(true);
   };
 
   const handleMouseLeave = () => {
-    setIsOpen(false);
+    closeTimeoutRef.current = setTimeout(() => {
+      setIsOpen(false);
+    }, 100);
   };
 
   return (
