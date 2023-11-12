@@ -3,8 +3,8 @@ import Link from "next/link";
 
 import { cn } from "@/lib/utils";
 
-import { MenuItemProps } from "./main-nav";
-import { Badge } from "./ui/badge";
+import { MenuItemProps } from "@/components/main-nav";
+import { Badge } from "@/components/ui/badge";
 
 export default function MainNavigationItem({
   title,
