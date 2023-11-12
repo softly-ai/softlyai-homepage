@@ -19,3 +19,8 @@ export type NavItemWithDetails = NavItem & {
   comingSoon?: boolean;
   disabled?: boolean;
 };
+
+export type IconProps = {
+  className?: string;
+  viewBox?: string;
+};

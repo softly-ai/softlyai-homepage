@@ -1,3 +1,4 @@
+import { IconProps } from "@/types";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -31,12 +32,11 @@ export const Icons = {
   menu: Menu,
   chevronDown: ChevronDown,
   close: X,
-  softlyAI: (props: any) => (
+  logo: (props: IconProps) => (
     <svg
-      width="127"
-      height="26"
-      viewBox="0 0 127 26"
-      fill="none"
+      className={props.className}
+      viewBox={props.viewBox}
+      fill="currentColor"
       xmlns="http://www.w3.org/2000/svg"
       xmlnsXlink="http://www.w3.org/1999/xlink"
     >
