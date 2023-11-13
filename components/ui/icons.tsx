@@ -1,4 +1,14 @@
-import { ArrowRight, File, Import, Link, Send } from "lucide-react";
+import {
+  ArrowRight,
+  File,
+  Import,
+  LineChart,
+  Link,
+  LucideProps,
+  Milestone,
+  Send,
+  Verified,
+} from "lucide-react";
 
 export const Icons = {
   link: Link,
@@ -6,4 +16,7 @@ export const Icons = {
   file: File,
   import: Import,
   send: Send,
+  growth: LineChart,
+  helpful: Milestone,
+  excellence: Verified,
 };
