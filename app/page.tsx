@@ -1,3 +1,4 @@
+import { Product } from "@/components/product";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 
@@ -35,6 +36,17 @@ export default function Home() {
               <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
             </Button>
           </div>
+        </div>
+      </section>
+      <section className="container space-y-12 py-[100px] desktop:space-y-20 desktop:py-[140px]">
+        <header>
+          <h2 className="text-center text-3xl font-semibold text-zinc-300 desktop:text-[40px]">
+            Meet Our Products
+          </h2>
+        </header>
+        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
+          <Product title="AI.LookUp" description="For Investors" comingSoon />
+          <Product title="AI.Chat API" description="For CRM Specialists" />
         </div>
       </section>
     </>
