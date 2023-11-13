@@ -1,10 +1,14 @@
 module.exports = {
-  // App
-  "app/**/*.(ts|tsx|js)": (filenames) => [
+  // Apps
+  "apps/**/*.(ts|tsx|js)": (filenames) => [
+    `yarn eslint --fix ${filenames.join(" ")}`,
+    `yarn prettier --write ${filenames.join(" ")}`,
+  ],
+  // UI Packages
+  "packages/ui/**/*.(ts|tsx|js)": (filenames) => [
     `yarn eslint --fix ${filenames.join(" ")}`,
     `yarn prettier --write ${filenames.join(" ")}`,
   ],
   // Format MarkDown and JSON
-  "**/*.(md|mdx|json)": (filenames) =>
-    `yarn prettier --write ${filenames.join(" ")}`,
-};
+  "**/*.(md|mdx|json)": (filenames) => `yarn prettier --write ${filenames.join(" ")}`,
+}
