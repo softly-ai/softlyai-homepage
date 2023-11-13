@@ -18,12 +18,8 @@ export function MainNav({ items }: MainNavProps) {
     <div className="desktop:w-full">
       <div className="hidden desktop:flex desktop:justify-between">
         <nav className="flex items-center gap-2 px-4 py-2 font-medium">
-          {items.map((item: MainNavItem, index) => (
-            <NavigationItem
-              key={index}
-              trigger={item.title}
-              contents={"subItems" in item ? item.subItems : null}
-            />
+          {items.map((navItem, index) => (
+            <NavigationItem key={index} {...navItem} />
           ))}
         </nav>
         <Button>
