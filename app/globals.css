@@ -63,3 +63,12 @@
 .author {
   @apply text-zinc-100 underline underline-offset-2;
 }
+
+.bg-feature-card {
+  background: radial-gradient(
+      86.29% 44.87% at 50% 99.88%,
+      rgba(217, 178, 38, 0.12) 0%,
+      rgba(81, 80, 79, 0) 100%
+    ),
+    rgba(0, 0, 0, 0.5);
+}
