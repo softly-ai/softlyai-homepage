@@ -1,6 +1,21 @@
+import Image from "next/image";
+
 import { Product } from "@/components/product";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
+
+const logoNames = [
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "google",
+  "maru",
+];
 
 export default function Home() {
   return (
@@ -47,6 +62,25 @@ export default function Home() {
         <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
           <Product title="AI.LookUp" description="For Investors" comingSoon />
           <Product title="AI.Chat API" description="For CRM Specialists" />
+        </div>
+      </section>
+      <section className="bg-black/50">
+        <div className="container py-[60px]">
+          <header>
+            <h2 className="text-center text-lg font-semibold text-zinc-600">
+              Trusted by
+            </h2>
+          </header>
+          <div className="grid grid-cols-2 place-items-center gap-x-7 gap-y-6 pb-5 pt-10 tablet:grid-cols-4 desktop:mx-auto desktop:max-w-[800px] desktop:grid-cols-5">
+            {logoNames.map((name) => (
+              <Image
+                src={`/logos/${name}.svg`}
+                alt={name}
+                width={112}
+                height={42.56}
+              />
+            ))}
+          </div>
         </div>
       </section>
     </>
