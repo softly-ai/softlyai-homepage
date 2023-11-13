@@ -5,13 +5,13 @@ export default function Page() {
   return (
     <>
       <section className="bg-black">
-        <div className="container flex flex-col gap-20 py-[140px] tablet:flex-row tablet:items-center tablet:gap-[60px]">
+        <div className="container flex flex-col gap-20 py-[140px]">
           <div className="space-y-7">
             <Badge className="bg-[#1f1f21]/70 px-5 py-2.5 text-sm font-normal text-zinc-300 hover:bg-[#1f1f21]/70">
               AI.Chat API
             </Badge>
-            <h2 className="break-keep text-4xl font-semibold leading-snug desktop:text-[56px]">
-              Build in-app <br />
+            <h2 className="break-keep text-4xl font-semibold leading-snug">
+              Build in-app <br className="block desktop:hidden" />
               <span className="text-yellow-400">AI CRM Assistant</span>
             </h2>
             <p className="break-keep text-sm leading-6 text-zinc-100">
@@ -20,8 +20,8 @@ export default function Page() {
             </p>
             <Button className="font-semibold">도입 문의하기</Button>
           </div>
-          <div className="basis-1/2">
-            <div className="image h-full w-full bg-red-300 pt-[300px] tablet:pt-[417px]"></div>
+          <div>
+            <div className="image h-full w-full bg-red-300 pt-[300px]"></div>
           </div>
         </div>
       </section>
