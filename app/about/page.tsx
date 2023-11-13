@@ -62,8 +62,8 @@ export default function Page() {
             meta="EACL 2023"
             title="AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction"
           />
-          <Link className=" col-span-1 row-span-1" href="/publications">
-            <div className="group flex  h-full min-h-[212px] items-center justify-center border border-zinc-800 bg-zinc-800/20 p-6 py-0 text-base font-medium desktop:p-9">
+          <Link href="/publications">
+            <div className="group flex min-h-[212px] items-center justify-center border border-zinc-800 bg-zinc-800/20 py-0 text-base font-medium desktop:p-9">
               SoftlyAI 논문 더보기{" "}
               <Icons.arrowRight className="h-6 w-6 translate-x-2 transition-transform group-hover:translate-x-3" />
             </div>
