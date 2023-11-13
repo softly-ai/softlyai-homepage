@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { NavItem } from "@/types";
 
-import { cn } from "@/lib/utils";
-
 import NavigationItem from "@/components/nav-item";
 import {
   Accordion,
@@ -10,7 +8,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
 
 export default function MobileNavigationItem({ title, href, items }: NavItem) {
   if (!items) {
