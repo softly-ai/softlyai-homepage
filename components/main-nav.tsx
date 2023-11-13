@@ -27,7 +27,7 @@ export function MainNav({
           ))}
         </nav>
         <Button>
-          <Link href="#" className="font-semibold">
+          <Link href="#" className="text-base font-semibold">
             도입 문의하기
           </Link>
         </Button>
