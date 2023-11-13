@@ -14,7 +14,7 @@ import { Icons } from "@/components/ui/icons";
 export default function SiteHeader() {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
   return (
-    <div className="sticky top-0 z-50 w-full bg-black">
+    <div className={cn("fixed top-0 z-50 w-full bg-black")}>
       <div
         className={cn(
           "container flex items-center justify-between px-6 py-4 desktop:gap-10",
