@@ -53,8 +53,13 @@
   * {
     @apply border-border;
   }
+
   body {
     @apply bg-background text-foreground;
     @apply break-keep;
   }
+}
+
+.author {
+  @apply text-zinc-100 underline underline-offset-2;
 }
