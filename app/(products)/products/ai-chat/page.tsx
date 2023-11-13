@@ -1,4 +1,3 @@
-import { FAQ } from "@/components/faq";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
@@ -178,14 +177,6 @@ export default function Page() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-      <section>
-        <div className="container py-[100px] desktop:py-[140px]">
-          <h2 className="mb-12 text-center text-3xl font-semibold text-zinc-300 desktop:mb-20 desktop:text-[40px]">
-            FAQ
-          </h2>
-          <FAQ />
         </div>
       </section>
     </>
