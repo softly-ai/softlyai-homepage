@@ -1,0 +1,20 @@
+interface PublicationOrNewsCardProps {
+  meta: string;
+  title: string;
+}
+
+export function PublicationOrNewsCard({
+  meta,
+  title,
+}: PublicationOrNewsCardProps) {
+  return (
+    <article className="flex min-h-[212px] flex-col gap-4 rounded-md bg-black/50 p-6 desktop:p-9">
+      <header>
+        <span className="text-sm text-zinc-300">{meta}</span>
+      </header>
+      <div>
+        <h2 className="break-keep text-lg font-semibold text-white">{title}</h2>
+      </div>
+    </article>
+  );
+}
