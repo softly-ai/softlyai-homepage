@@ -1,3 +1,7 @@
+import Link from "next/link";
+
+import { PublicationOrNewsCard } from "@/components/publication-or-news-card";
+import { Icons } from "@/components/ui/icons";
 import { ValueCard } from "@/components/value-card";
 
 export default function Page() {
@@ -37,6 +41,33 @@ export default function Page() {
             value="Excellence"
             description="실체가 있는 변화를 만들기 위해서는 차별적 전문성을 바탕으로 결과물을 만들어내고자 합니다.  SoftlyAI가 고성능 AI 모델을 자체적으로 개발하고 있는 이유입니다."
           />
+        </div>
+      </section>
+      <section className="container space-y-12 py-[100px] desktop:space-y-20 desktop:py-[140px]">
+        <header>
+          <h2 className="text-center text-3xl font-semibold text-zinc-300 desktop:text-[40px]">
+            Our Publications
+          </h2>
+        </header>
+        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2 desktop:grid-cols-4">
+          <PublicationOrNewsCard
+            meta="ACL 2023"
+            title="Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation"
+          />
+          <PublicationOrNewsCard
+            meta="ACL 2023 demo"
+            title="XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models"
+          />
+          <PublicationOrNewsCard
+            meta="EACL 2023"
+            title="AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction"
+          />
+          <Link href="/publications">
+            <div className="group flex min-h-[212px] items-center justify-center border border-zinc-800 bg-zinc-800/20 py-0 text-base font-medium desktop:p-9">
+              SoftlyAI 논문 더보기{" "}
+              <Icons.arrowRight className="h-6 w-6 translate-x-2 transition-transform group-hover:translate-x-3" />
+            </div>
+          </Link>
         </div>
       </section>
     </>
