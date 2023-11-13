@@ -1,7 +1,9 @@
 export default function Home() {
   return (
-    <div>
-      <h1>hello softly</h1>
+    <div className="container">
+      <div className="h-[1000px] items-center justify-center">
+        hello
+      </div>
     </div>
   );
 }
