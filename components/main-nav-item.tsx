@@ -15,12 +15,12 @@ import {
 
 export default function MainNavigationItem({ title, href, items }: NavItem) {
   if (!items) {
-    return MainNavigationLink(title, href);
+    return NavigationLink({ title, href });
   }
 
   return (
     <Popover>
-      <Button variant={"ghost"} asChild>
+      <Button className="hover:bg-zinc-800 hover:text-white" variant={"ghost"} asChild>
         <PopoverTrigger className="px-4 py-2">
           <p className="text-base font-medium">{title}</p>
           <Icons.chevronDown className="ml-2 h-4 w-4" />
@@ -41,9 +41,9 @@ export default function MainNavigationItem({ title, href, items }: NavItem) {
   );
 }
 
-function MainNavigationLink(title: string, href: string) {
+function NavigationLink({ title, href }: { title: string; href: string }) {
   return (
-    <Button className="w-full" variant={"ghost"} asChild>
+    <Button className="w-full hover:bg-zinc-800 hover:text-white" variant={"ghost"} asChild>
       <Link href={href} className="px-4">
         <p className="text-base font-medium">{title}</p>
       </Link>
