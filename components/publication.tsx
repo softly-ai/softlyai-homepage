@@ -2,9 +2,7 @@ import Link from "next/link";
 
 import concatNames from "@/lib/utils";
 
-import { Button } from "@/components/ui/button";
-
-import { Icons } from "./ui/icons";
+import { Icons } from "@/components/ui/icons";
 
 interface PublicationProps {
   venue: string;
