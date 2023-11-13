@@ -1,23 +1,21 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { NavItem } from "@/types";
 
 import MainNavigationItem from "@/components/main-nav-item";
+import MobileNav from "@/components/mobile-nav";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 
 interface MainNavProps {
   items: NavItem[];
-  showMobileMenu: boolean;
-  setShowMobileMenu: (showMobileMenu: boolean) => void;
 }
 
-export function MainNav({
-  items,
-  showMobileMenu,
-  setShowMobileMenu,
-}: MainNavProps) {
+export function MainNav({ items }: MainNavProps) {
+  const [showMobileMenu, setShowMobileMenu] = useState(false);
+
   return (
     <div className="desktop:w-full">
       <div className="hidden items-center desktop:flex desktop:justify-between">
@@ -38,6 +36,7 @@ export function MainNav({
       >
         {showMobileMenu ? <Icons.close /> : <Icons.menu />}
       </button>
+      {showMobileMenu && <MobileNav items={items} />}
     </div>
   );
 }
