@@ -1,24 +1,29 @@
 export type MainNavItem = NavItem | NavGroup;
 
 export type SiteConfig = {
-  mainNav: MainNavItem[];
+  mainNav: NavItem[];
 };
 
-export type NavItem = {
+type NavItemsWithDetail = {
   title: string;
   href: string;
-};
-
-export type NavGroup = {
-  title: string;
-  subItems: NavItemWithDetails[];
-};
-
-export type NavItemWithDetails = NavItem & {
   description?: string;
   comingSoon?: boolean;
   disabled?: boolean;
 };
+
+export type NavItem = {
+  title: string;
+} & (
+  | {
+      href: string;
+      items?: never;
+    }
+  | {
+      href?: string;
+      items: NavItemsWithDetail[];
+    }
+);
 
 export type IconProps = {
   className?: string;
