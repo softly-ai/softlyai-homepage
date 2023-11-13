@@ -20,9 +20,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body
-        className={cn(inter.className, "min-h-screen bg-[#131315] antialiased")}
+        className={cn(
+          inter.className,
+          "min-h-screen bg-[#131315] text-white antialiased",
+        )}
       >
         {children}
         <TailwindIndicator />
