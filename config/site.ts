@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   mainNav: [
     {
       title: "Product",
-      subItems: [
+      items: [
         {
           title: "AI.LookUp",
           description: "Done with ctrl+F. Just Ask.",
@@ -15,7 +15,7 @@ export const siteConfig: SiteConfig = {
         {
           title: "AI.Chat API",
           description:
-            "회사 고유 자료를  참고해 의도에 알맞은 답변을 생성합니다.",
+            "회사 고유 자료를 참고해 의도에 알맞은 답변을 생성합니다.",
           href: "/products/ai-chat",
         },
       ],
@@ -26,7 +26,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       title: "Company",
-      subItems: [
+      items: [
         {
           title: "About",
           href: "/about",
