@@ -29,7 +29,7 @@ export default function RootLayout({
         )}
       >
         <SiteHeader />
-        {children}
+        <main className="relative top-[72px]">{children}</main>
         <TailwindIndicator />
       </body>
     </html>
