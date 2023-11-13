@@ -11,7 +11,7 @@ type MainNavProps = {
 
 export default function MobileNav({ items }: MainNavProps) {
   return (
-    <div className="fixed inset-x-0 top-[62px] z-50 bg-[#131315] desktop:hidden">
+    <div className="fixed inset-x-0 top-[72px] z-50 bg-[#131315] desktop:hidden">
       <div className="container flex h-screen flex-col items-center justify-start">
         <Accordion className="w-full" type="single" collapsible>
           {items.map((navItem, index) => (

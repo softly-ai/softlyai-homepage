@@ -30,12 +30,13 @@ export function MainNav({ items }: MainNavProps) {
           </Link>
         </Button>
       </div>
-      <button
-        className="tablet:block desktop:hidden"
+      <Button
+        variant={"ghost"}
+        className="asChild hover:bg-black hover:text-white tablet:block desktop:hidden"
         onClick={() => setShowMobileMenu(!showMobileMenu)}
       >
         {showMobileMenu ? <Icons.close /> : <Icons.menu />}
-      </button>
+      </Button>
       {showMobileMenu && <MobileNav items={items} />}
     </div>
   );
