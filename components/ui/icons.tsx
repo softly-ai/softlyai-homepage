@@ -1,5 +1,6 @@
 import {
   ArrowRight,
+  ArrowUpRight,
   File,
   Import,
   LineChart,
@@ -19,4 +20,5 @@ export const Icons = {
   growth: LineChart,
   helpful: Milestone,
   excellence: Verified,
+  arrowUpRight: ArrowUpRight,
 };
