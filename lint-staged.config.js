@@ -1,6 +1,5 @@
 module.exports = {
-  // App
-  "app/**/*.(ts|tsx|js)": (filenames) => [
+  "**/*.(ts|tsx|js)": (filenames) => [
     `yarn eslint --fix ${filenames.join(" ")}`,
     `yarn prettier --write ${filenames.join(" ")}`,
   ],
