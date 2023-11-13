@@ -26,7 +26,7 @@ export default function RootLayout({
         className={cn(inter.className, "min-h-screen bg-[#131315] antialiased")}
       >
         <SiteHeader />
-        {children}
+        <main className="relative top-[72px]">{children}</main>
         <TailwindIndicator />
       </body>
     </html>
