@@ -2,9 +2,11 @@ import {
   ArrowRight,
   ArrowUpRight,
   File,
+  FileCheck2,
   Import,
   LineChart,
   Link,
+  ListEnd,
   LucideProps,
   Milestone,
   Send,
@@ -21,4 +23,6 @@ export const Icons = {
   helpful: Milestone,
   excellence: Verified,
   arrowUpRight: ArrowUpRight,
+  fileCheckc2: FileCheck2,
+  listEnd: ListEnd,
 };
