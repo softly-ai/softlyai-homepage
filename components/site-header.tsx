@@ -14,10 +14,10 @@ import { Icons } from "@/components/ui/icons";
 export default function SiteHeader() {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
   return (
-    <div className="w-full bg-black">
+    <div className="sticky top-0 z-50 w-full bg-black">
       <div
         className={cn(
-          "container sticky top-0 z-50 flex items-center justify-between px-6 py-4 desktop:gap-10",
+          "container flex items-center justify-between px-6 py-4 desktop:gap-10",
         )}
       >
         <Link href="/">
