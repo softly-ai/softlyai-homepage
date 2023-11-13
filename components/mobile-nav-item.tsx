@@ -11,32 +11,29 @@ import {
 
 export default function MobileNavigationItem({ title, href, items }: NavItem) {
   if (!items) {
-    return MobileNavigationLink(title, href);
+    return NavigationLink({ title, href });
   }
 
   return (
-    <Accordion className="w-full" type="single" collapsible>
-      <AccordionItem className="border-b-[#323232] p-4" value="item-1">
-        <AccordionTrigger className="py-0 text-base font-medium">
-          {title}
-        </AccordionTrigger>
-        <AccordionContent className="pb-0 pt-2">
-          {items.map((navSubItem, index) => (
-            <NavigationItem key={index} {...navSubItem} />
-          ))}
-        </AccordionContent>
-      </AccordionItem>
-    </Accordion>
+    <AccordionItem className="border-b-[#323232] p-4" value={title}>
+      <AccordionTrigger className="py-0 text-base font-medium hover:no-underline">
+        {title}
+      </AccordionTrigger>
+      <AccordionContent className="pb-0 pt-2">
+        {items.map((navSubItem, index) => (
+          <NavigationItem key={index} {...navSubItem} />
+        ))}
+      </AccordionContent>
+    </AccordionItem>
   );
 }
 
-function MobileNavigationLink(title: string, href: string) {
+function NavigationLink({ title, href }: { title: string; href: string }) {
   return (
-    <Link
-      href={href}
-      className="w-full items-start border-b-[1px] border-b-[#323232] p-4 text-base font-medium"
-    >
-      {title}
-    </Link>
+    <AccordionItem className="border-b-[#323232] p-4" value={title}>
+      <Link href={href} className="items-start text-base font-medium">
+        {title}
+      </Link>
+    </AccordionItem>
   );
 }
