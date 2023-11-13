@@ -1,15 +1,9 @@
 import Link from "next/link";
 import { NavItem } from "@/types";
 
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 
-import MobileNavigationItem from "./mobile-nav-item";
+import MobileNavigationItem from "@/components/mobile-nav-item";
 
 type MainNavProps = {
   items: NavItem[];
