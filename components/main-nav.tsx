@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { NavItem } from "@/types";
 
+import { ctaConfig } from "@/config/site";
+
 import MainNavigationItem from "@/components/main-nav-item";
 import MobileNav from "@/components/mobile-nav";
 import { Button } from "@/components/ui/button";
@@ -37,8 +39,12 @@ export function MainNav({ items }: MainNavProps) {
           ))}
         </nav>
         <Button>
-          <Link href="#" className="text-base font-semibold">
-            도입 문의하기
+          <Link
+            href={ctaConfig.homepage.url}
+            target="_blank"
+            className="text-base font-semibold"
+          >
+            Start free trial
           </Link>
         </Button>
       </div>

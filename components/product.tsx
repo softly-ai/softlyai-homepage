@@ -8,13 +8,22 @@ interface ProductProps extends HTMLAttributes<HTMLDivElement> {
   title: string;
   comingSoon?: boolean;
   description: string;
+  url: string;
+  external?: boolean;
 }
 
-export function Product({ title, description, comingSoon }: ProductProps) {
+export function Product({
+  title,
+  description,
+  comingSoon,
+  url,
+  external,
+}: ProductProps) {
   return (
     <Link
       className="relative h-[400px] w-full rounded-[20px] border-[3px] border-[#828282]/80"
-      href="#"
+      href={url}
+      target={external ? "_blank" : "_self"}
     >
       <div
         className={cn(

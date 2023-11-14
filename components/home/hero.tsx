@@ -1,3 +1,7 @@
+import Link from "next/link";
+
+import { ctaConfig } from "@/config/site";
+
 import { FadeIn } from "@/components/animated/fade-in";
 import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
@@ -35,13 +39,29 @@ export function HomepageHero(props: HomepageHeroProps) {
             className="button-box flex flex-col items-center justify-center gap-3 tablet:flex-row"
             delay={0.5}
           >
-            <Button className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg">
-              For Investors{" "}
-              <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
+            <Button
+              asChild
+              className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+            >
+              <Link
+                href={ctaConfig.forInvestor.url}
+                target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
+              >
+                For Investors{" "}
+                <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
+              </Link>
             </Button>
-            <Button className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg">
-              For CRM Specialists{" "}
-              <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
+            <Button
+              asChild
+              className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+            >
+              <Link
+                href={ctaConfig.forCRM.url}
+                target={ctaConfig.forCRM.external ? "_blank" : "_self"}
+              >
+                For CRM Specialists{" "}
+                <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
+              </Link>
             </Button>
           </FadeIn>
         </div>
