@@ -75,6 +75,11 @@ module.exports = {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
+      backgroundImage: {
+        "homepage-hero": "url('/images/homepage-hero.png')",
+        ailookup: "url('/images/ailookup.png')",
+        aichat: "url('/images/aichat.png')",
+      },
     },
   },
   plugins: [require("tailwindcss-animate")],

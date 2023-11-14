@@ -1,6 +1,10 @@
+/* eslint-disable tailwindcss/classnames-order */
+import { HTMLAttributes } from "react";
 import Link from "next/link";
 
-interface ProductProps {
+import { cn } from "@/lib/utils";
+
+interface ProductProps extends HTMLAttributes<HTMLDivElement> {
   title: string;
   comingSoon?: boolean;
   description: string;
@@ -12,17 +16,31 @@ export function Product({ title, description, comingSoon }: ProductProps) {
       className="relative h-[400px] w-full rounded-[20px] border-[3px] border-[#828282]/80"
       href="#"
     >
-      <div className="relative z-30 flex h-full w-full overflow-hidden bg-contain bg-no-repeat p-6 desktop:p-9">
+      <div
+        className={cn(
+          "relative z-30 flex h-full w-full flex-col overflow-hidden rounded-[19px] bg-contain bg-no-repeat p-6 desktop:p-9 ",
+        )}
+      >
+        <div
+          className={`absolute left-0 top-0 -z-10 h-full w-full rounded-[16px] bg-contain bg-center bg-no-repeat ${
+            title === "AI.LookUp"
+              ? "bg-[#C9C9C9]  bg-ailookup"
+              : "bg-[#151518] bg-aichat"
+          }`}
+        />
         <div className="mt-auto space-y-1">
-          <p className="text-sm font-medium text-zinc-400">{description}</p>
-          <div className="flex items-center gap-2.5">
-            <p className="text-3xl font-semibold text-white">{title}</p>
+          <p className="z-50 text-sm font-medium text-zinc-400 desktop:text-lg ">
+            {description}
+          </p>
+          <div className="z-50 flex items-center gap-2.5 ">
+            <p className="z-50 text-3xl font-semibold text-white">{title}</p>
             {comingSoon && (
-              <span className="inline-flex rounded-lg border border-zinc-400 bg-zinc-700 px-2 py-1.5 text-xs font-medium leading-3">
+              <span className="z-50 inline-flex rounded-lg border border-zinc-400 bg-zinc-700 px-2 py-1.5 text-xs font-medium leading-3">
                 출시예정
               </span>
             )}
           </div>
+          <div className="absolute bottom-0 left-0 z-10 h-40 w-full rounded-b-[16px] bg-gradient-to-b from-[rgba(0,0,0,0)] to-[#252525]"></div>
         </div>
       </div>
     </Link>

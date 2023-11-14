@@ -30,7 +30,7 @@ export default function RootLayout({
         )}
       >
         <SiteHeader />
-        <main className="mt-[62px] flex-1 desktop:mt-[72px]">{children}</main>
+        <main className="flex-1">{children}</main>
         <SiteFooter />
         <TailwindIndicator />
       </body>

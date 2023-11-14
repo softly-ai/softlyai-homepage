@@ -6,7 +6,7 @@ interface HomepageHeroProps {}
 
 export function HomepageHero(props: HomepageHeroProps) {
   return (
-    <section className="bg-black">
+    <section className="bg-homepage-hero bg-cover bg-center">
       <FadeIn noVertical>
         <div className="container space-y-11 py-40 text-center desktop:space-y-14 desktop:py-[280px]">
           <FadeIn
