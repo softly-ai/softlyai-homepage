@@ -18,7 +18,7 @@ export default function FooterNavigationItem({
   }
   return (
     <div className="flex flex-col items-start">
-      <p className="px-4 py-2 text-base font-semibold">{title}</p>
+      <p className="px-4 py-2 text-base font-semibold uppercase">{title}</p>
       {items.map((navItem, index) => (
         <Link
           key={index}
