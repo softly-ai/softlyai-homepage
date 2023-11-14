@@ -17,7 +17,10 @@ export function TechnicalFeatures(props: TechnicalFeaturesProps) {
       </FadeIn>
       <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2 desktop:grid-cols-3">
         {technicalFeatures.map((feature, index) => (
-          <FadeIn delay={0.05 * index} key={index}>
+          <FadeIn
+            delay={0.05 * index}
+            key={feature.value.replace(/\s+/g, "-").toLowerCase()}
+          >
             <FeatureCard
               className={cn(
                 "",
