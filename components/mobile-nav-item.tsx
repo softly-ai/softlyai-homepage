@@ -8,9 +8,18 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-export default function MobileNavigationItem({ title, href, items }: NavItem) {
+type MobileNavigationItemProps = NavItem & {
+  onClick: () => void;
+};
+
+export default function MobileNavigationItem({
+  title,
+  href,
+  items,
+  onClick,
+}: MobileNavigationItemProps) {
   if (!items) {
-    return NavigationLink({ title, href });
+    return NavigationLink({ onClick, title, href });
   }
 
   return (
@@ -20,17 +29,23 @@ export default function MobileNavigationItem({ title, href, items }: NavItem) {
       </AccordionTrigger>
       <AccordionContent className="pb-0 pt-2">
         {items.map((navSubItem, index) => (
-          <NavigationItem key={index} {...navSubItem} />
+          <NavigationItem onClick={onClick} key={index} {...navSubItem} />
         ))}
       </AccordionContent>
     </AccordionItem>
   );
 }
 
-function NavigationLink({ title, href }: { title: string; href: string }) {
+type NavigationLinkProps = {
+  title: string;
+  href: string;
+  onClick: () => void;
+};
+function NavigationLink({ title, href, onClick }: NavigationLinkProps) {
   return (
     <AccordionItem className="border-b-[#323232] p-4" value={title}>
       <Link
+        onClick={onClick}
         href={href}
         className="inline-flex w-full text-base font-medium hover:underline active:underline"
       >
