@@ -16,7 +16,7 @@ export default function SiteHeader() {
         )}
       >
         <Link href="/">
-          <Icons.logo className="h-[26px] w-[127px]" viewBox="0 0 127 26" />
+          <Icons.logo className="h-[25px] w-[127px]"/>
         </Link>
         <MainNav items={siteConfig.mainNav} />
       </div>
