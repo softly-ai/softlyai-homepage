@@ -1,4 +1,5 @@
 import { FadeIn } from "@/components/animated/fade-in";
+import { TypeWriter } from "@/components/type-writer";
 import { Icons } from "@/components/ui/icons";
 
 interface UseCasesProps {}
@@ -28,11 +29,13 @@ export function UseCases(props: UseCasesProps) {
               </div>
               <div className="rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6 tablet:basis-2/3">
                 <p className="text-sm text-zinc-400">Answer / 답변</p>
-                <p className="mt-2.5 text-sm leading-6 desktop:text-base">
-                  네, 챗봇은 고객의 컨텐츠 마케팅을 위한 블로그 컨텐츠 및 다양한
-                  문서의 내용을 참조해서 답변하기 때문에 내 제품의 가치를 잘
-                  이해하고 그걸 기반으로 고객 문의에 답변할 수 있습니다.
-                </p>
+                <TypeWriter
+                  className="mt-2.5 text-sm leading-6 desktop:text-base"
+                  text="네, 챗봇은 고객의 컨텐츠 마케팅을 위한 블로그 컨텐츠 및 다양한
+                문서의 내용을 참조해서 답변하기 때문에 내 제품의 가치를 잘
+                이해하고 그걸 기반으로 고객 문의에 답변할 수 있습니다."
+                />
+
                 <div className="mt-6 flex flex-col items-start gap-3 bg-zinc-900 p-3 text-xs font-medium leading-5 text-zinc-300">
                   <div className="inline-flex items-center gap-1.5 rounded-[2px] bg-zinc-800 px-1.5 py-0.5">
                     <Icons.link className="h-3 w-3" /> SoftlyAI 블로그
@@ -66,11 +69,13 @@ export function UseCases(props: UseCasesProps) {
               </div>
               <div className="rounded-t-[20px] rounded-bl-[20px] border border-zinc-800 bg-black p-6 tablet:basis-2/3">
                 <p className="text-sm text-zinc-400">Answer / 답변</p>
-                <p className="mt-2.5 text-sm leading-6 desktop:text-base">
-                  챗봇의 수, 문서 수, 쿼리 수에 비례하여 산정됩니다. 자세한
+                <TypeWriter
+                  text="챗봇의 수, 문서 수, 쿼리 수에 비례하여 산정됩니다. 자세한
                   내용은 별도 문의 부탁드려요. 문의를 주시면, 제가 세일즈 팀에게
-                  전달하고 미팅을 잡아드릴게요. 가능하신 일정은 여기 있어요
-                </p>
+                  전달하고 미팅을 잡아드릴게요. 가능하신 일정은 여기 있어요"
+                  className="mt-2.5 text-sm leading-6 desktop:text-base"
+                />
+
                 <div className="mt-2 inline-flex items-center gap-2 rounded border-[0.5px] border-zinc-600 bg-zinc-900 px-2.5 py-[5px] text-xs font-medium leading-5 text-white">
                   일정 예약 바로가기
                   <Icons.arrowRight className="h-4 w-4 text-zinc-400" />
