@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { NavItem } from "@/types";
 
@@ -15,6 +15,16 @@ interface MainNavProps {
 
 export function MainNav({ items }: MainNavProps) {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
+
+  useEffect(() => {
+    const isLocked = document.body.classList.contains("locked");
+
+    if (showMobileMenu && !isLocked) {
+      document.body.classList.add("locked");
+    }
+
+    return () => document.body.classList.remove("locked");
+  }, [showMobileMenu]);
 
   return (
     <div className="desktop:w-full">
