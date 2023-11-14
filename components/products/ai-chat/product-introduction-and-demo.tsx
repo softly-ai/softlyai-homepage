@@ -1,3 +1,4 @@
+/* eslint-disable tailwindcss/classnames-order */
 "use client";
 
 import { useState } from "react";
@@ -293,7 +294,7 @@ export function ProductionIntroductionAndDemo(
             <div className="inline-flex items-center gap-1.5 rounded-[2px] bg-zinc-800 px-1.5 py-0.5">
               <Icons.link className="h-3 w-3" /> SoftlyAI API Docs
             </div>
-            <div className="mt-3 w-full bg-red-300 pt-[200px]"></div>
+            <div className="mt-3 w-full bg-use-case-demo bg-contain bg-center bg-no-repeat pt-[200px]"></div>
           </div>
         </div>
       </div>
