@@ -2,11 +2,16 @@ import { cn } from "@/lib/utils";
 
 import { Icons } from "@/components/ui/icons";
 
-interface FeatureCardProps extends React.HTMLAttributes<HTMLDivElement> {
+export interface Feature {
   icon: keyof typeof Icons;
   value: string;
   description: string;
 }
+
+interface FeatureCardProps
+  extends React.HTMLAttributes<HTMLDivElement>,
+    Feature {}
+
 export function FeatureCard({
   icon,
   value,
@@ -23,7 +28,7 @@ export function FeatureCard({
       )}
     >
       <header className="flex flex-col items-start gap-3">
-        <div className="inline-flex items-center justify-center rounded-full border border-zinc-800 bg-black/50 p-[18px]">
+        <div className="inline-flex items-center justify-center rounded-full border-[1.5px] border-zinc-800 bg-black/50 p-[18px]">
           <Icon className="h-6 w-6" />
         </div>
         <h2 className="text-2xl font-semibold text-white">{value}</h2>
