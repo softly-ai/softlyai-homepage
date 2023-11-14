@@ -8,7 +8,7 @@ export function PublicationOrNewsCard({
   title,
 }: PublicationOrNewsCardProps) {
   return (
-    <article className="flex min-h-[212px] flex-col gap-4 rounded-md bg-black/50 p-6 desktop:p-9">
+    <article className="flex h-full min-h-[212px] flex-col gap-4 rounded-md bg-black/50 p-6 desktop:p-9">
       <header>
         <span className="text-sm text-zinc-300">{meta}</span>
       </header>
