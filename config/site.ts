@@ -23,6 +23,7 @@ export const siteConfig: SiteConfig = {
     {
       title: "Careers",
       href: "https://careers.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=careers",
+      external: true,
     },
     {
       title: "Company",
@@ -34,6 +35,7 @@ export const siteConfig: SiteConfig = {
         {
           title: "Blog",
           href: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
+          external: true,
         },
         {
           title: "Publication",
