@@ -37,7 +37,7 @@ export const siteConfig: SiteConfig = {
         },
         {
           title: "Publication",
-          href: "/publication",
+          href: "/publications",
         },
         {
           title: "News",
