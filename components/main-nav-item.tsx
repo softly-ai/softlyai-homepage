@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { NavItem } from "@/types";
 
@@ -14,13 +14,21 @@ import {
 } from "@/components/ui/popover";
 
 export default function MainNavigationItem({ title, href, items }: NavItem) {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const handleTogglePopover = () => setIsOpen((prev) => !prev);
+
   if (!items) {
     return NavigationLink({ title, href });
   }
 
   return (
-    <Popover>
-      <Button className="hover:bg-zinc-800 hover:text-white" variant={"ghost"} asChild>
+    <Popover open={isOpen} onOpenChange={setIsOpen}>
+      <Button
+        className="hover:bg-zinc-800 hover:text-white"
+        variant={"ghost"}
+        asChild
+      >
         <PopoverTrigger className="px-4 py-2">
           <p className="text-base font-medium">{title}</p>
           <Icons.chevronDown className="ml-2 h-4 w-4" />
@@ -34,7 +42,11 @@ export default function MainNavigationItem({ title, href, items }: NavItem) {
         )}
       >
         {items.map((navSubItem, index) => (
-          <NavigationItem key={index} {...navSubItem} />
+          <NavigationItem
+            onClick={handleTogglePopover}
+            key={index}
+            {...navSubItem}
+          />
         ))}
       </PopoverContent>
     </Popover>
@@ -43,8 +55,12 @@ export default function MainNavigationItem({ title, href, items }: NavItem) {
 
 function NavigationLink({ title, href }: { title: string; href: string }) {
   return (
-    <Button className="w-full hover:bg-zinc-800 hover:text-white" variant={"ghost"} asChild>
-      <Link href={href} className="px-4">
+    <Button
+      className="w-full hover:bg-zinc-800 hover:text-white"
+      variant="ghost"
+      asChild
+    >
+      <Link href={href} className="px-4" target="_blank">
         <p className="text-base font-medium">{title}</p>
       </Link>
     </Button>

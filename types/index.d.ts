@@ -8,6 +8,7 @@ type NavItemsWithDetail = {
   description?: string;
   comingSoon?: boolean;
   disabled?: boolean;
+  external?: boolean;
 };
 
 export type NavItem = {
@@ -15,6 +16,7 @@ export type NavItem = {
 } & (
   | {
       href: string;
+      external?: boolean;
       items?: never;
     }
   | {

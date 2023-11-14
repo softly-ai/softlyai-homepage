@@ -45,6 +45,7 @@ function NavigationLink({ title, href, onClick }: NavigationLinkProps) {
   return (
     <AccordionItem className="border-b-[#323232] p-4" value={title}>
       <Link
+        target="_blank"
         onClick={onClick}
         href={href}
         className="inline-flex w-full text-base font-medium hover:underline active:underline"

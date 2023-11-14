@@ -5,18 +5,20 @@ import { cn } from "@/lib/utils";
 
 import { Badge } from "@/components/ui/badge";
 
-type NavigationItemProps = NavItemsWithDetail & { onClick: () => void };
+type NavigationItemProps = NavItemsWithDetail & { onClick?: () => void };
 export default function NavigationItem({
   title,
   href,
   disabled,
   comingSoon,
   description,
+  external,
   onClick,
 }: NavigationItemProps) {
   return (
     <Link
       href={href}
+      target={external ? "_blank" : "_self"}
       className={cn(
         "flex w-full flex-col rounded-md p-3 hover:bg-black",
         disabled && "pointer-events-none",
