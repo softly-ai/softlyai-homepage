@@ -1,11 +1,9 @@
 import Link from "next/link";
-import { FooterItem } from "@/types";
+import { NavItem } from "@/types";
 
-export default function FooterNavigationItem({
-  title,
-  href,
-  items,
-}: FooterItem) {
+import { cn } from "@/lib/utils";
+
+export default function FooterNavigationItem({ title, href, items }: NavItem) {
   if (!items) {
     return (
       <Link
@@ -23,7 +21,10 @@ export default function FooterNavigationItem({
         <Link
           key={index}
           href={navItem.href}
-          className="px-4 py-2 text-base font-normal hover:underline hover:underline-offset-2"
+          className={cn(
+            "px-4 py-2 text-base font-normal hover:underline hover:underline-offset-2",
+            navItem.disabled && "pointer-events-none",
+          )}
         >
           {navItem.title}
         </Link>
