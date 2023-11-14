@@ -24,10 +24,13 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <body
-        className={cn(inter.className, "min-h-screen bg-[#131315] antialiased")}
+        className={cn(
+          inter.className,
+          "flex min-h-screen flex-col bg-[#131315] antialiased",
+        )}
       >
         <SiteHeader />
-        <main>{children}</main>
+        <main className="mt-[62px] flex-1 desktop:mt-[72px]">{children}</main>
         <SiteFooter />
         <TailwindIndicator />
       </body>
