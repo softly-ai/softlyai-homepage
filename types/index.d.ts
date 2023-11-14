@@ -1,6 +1,5 @@
 export type SiteConfig = {
   mainNav: NavItem[];
-  footer: FooterItem[];
 };
 
 type NavItemsWithDetail = {
@@ -21,23 +20,5 @@ export type NavItem = {
   | {
       href?: string;
       items: NavItemsWithDetail[];
-    }
-);
-
-type FooterItemWithDetail = {
-  title: string;
-  href: string;
-};
-
-export type FooterItem = {
-  title: string;
-} & (
-  | {
-      href: string;
-      items?: never;
-    }
-  | {
-      href?: string;
-      items: FooterItemWithDetail[];
     }
 );
