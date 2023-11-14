@@ -3,7 +3,6 @@ import { NavItem } from "@/types";
 
 import NavigationItem from "@/components/nav-item";
 import {
-  Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
@@ -31,7 +30,10 @@ export default function MobileNavigationItem({ title, href, items }: NavItem) {
 function NavigationLink({ title, href }: { title: string; href: string }) {
   return (
     <AccordionItem className="border-b-[#323232] p-4" value={title}>
-      <Link href={href} className="items-start text-base font-medium">
+      <Link
+        href={href}
+        className="inline-flex w-full text-base font-medium hover:underline active:underline"
+      >
         {title}
       </Link>
     </AccordionItem>
