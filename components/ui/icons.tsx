@@ -11,6 +11,7 @@ import {
   LucideProps,
   Menu,
   Milestone,
+  Pin,
   Send,
   Verified,
   X,
@@ -26,11 +27,12 @@ export const Icons = {
   helpful: Milestone,
   excellence: Verified,
   arrowUpRight: ArrowUpRight,
-  fileCheckc2: FileCheck2,
+  fileCheck2: FileCheck2,
   listEnd: ListEnd,
   menu: Menu,
   chevronDown: ChevronDown,
   close: X,
+  pin: Pin,
   logo: (props: LucideProps) => (
     <svg
       width="135"
