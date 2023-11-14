@@ -79,6 +79,8 @@ module.exports = {
         "homepage-hero": "url('/images/homepage-hero.png')",
         ailookup: "url('/images/ailookup.png')",
         aichat: "url('/images/aichat.png')",
+        "use-case-crm": "url('/images/use-case-crm.png')",
+        "use-case-demo": "url('/images/use-case-demo.png')",
       },
     },
   },
