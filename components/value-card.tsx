@@ -2,11 +2,13 @@ import { cn } from "@/lib/utils";
 
 import { Icons } from "@/components/ui/icons";
 
-interface ValueCardProps extends React.HTMLAttributes<HTMLDivElement> {
+export interface Value {
   icon: keyof typeof Icons;
   value: string;
   description: string;
 }
+
+interface ValueCardProps extends React.HTMLAttributes<HTMLDivElement>, Value {}
 
 export function ValueCard({
   icon,
@@ -19,7 +21,7 @@ export function ValueCard({
   return (
     <article
       className={cn(
-        "flex flex-col gap-6 rounded-[20px] border border-zinc-700 p-6 desktop:p-9",
+        "flex h-full flex-col gap-6 rounded-[20px] border border-zinc-700 p-6 desktop:p-9",
         className,
       )}
     >
