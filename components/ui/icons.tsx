@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   ArrowUpRight,
+  Check,
   ChevronDown,
   File,
   FileCheck2,
@@ -8,6 +9,7 @@ import {
   LineChart,
   Link,
   ListEnd,
+  Loader,
   LucideProps,
   Menu,
   Milestone,
@@ -19,6 +21,8 @@ import {
 
 export const Icons = {
   link: Link,
+  check: Check,
+  spinner: Loader,
   arrowRight: ArrowRight,
   file: File,
   import: Import,
