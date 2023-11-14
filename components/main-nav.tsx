@@ -16,6 +16,8 @@ interface MainNavProps {
 export function MainNav({ items }: MainNavProps) {
   const [showMobileMenu, setShowMobileMenu] = useState(false);
 
+  const toggleMobileMenu = () => setShowMobileMenu((prev) => !prev);
+
   useEffect(() => {
     const isLocked = document.body.classList.contains("locked");
 
@@ -43,7 +45,7 @@ export function MainNav({ items }: MainNavProps) {
       <button onClick={() => setShowMobileMenu(!showMobileMenu)}>
         {showMobileMenu ? <Icons.close /> : <Icons.menu />}
       </button>
-      {showMobileMenu && <MobileNav items={items} />}
+      {showMobileMenu && <MobileNav onClick={toggleMobileMenu} items={items} />}
     </div>
   );
 }

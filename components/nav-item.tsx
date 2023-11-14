@@ -5,13 +5,15 @@ import { cn } from "@/lib/utils";
 
 import { Badge } from "@/components/ui/badge";
 
+type NavigationItemProps = NavItemsWithDetail & { onClick: () => void };
 export default function NavigationItem({
   title,
   href,
   disabled,
   comingSoon,
   description,
-}: NavItemsWithDetail) {
+  onClick,
+}: NavigationItemProps) {
   return (
     <Link
       href={href}
@@ -19,6 +21,7 @@ export default function NavigationItem({
         "flex w-full flex-col rounded-md p-3 hover:bg-black",
         disabled && "pointer-events-none",
       )}
+      onClick={onClick}
     >
       <div className="flex gap-1">
         <p
