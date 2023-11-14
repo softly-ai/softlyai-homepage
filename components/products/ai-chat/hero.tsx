@@ -1,4 +1,5 @@
 import { FadeIn } from "@/components/animated/fade-in";
+import { APIDemo } from "@/components/products/ai-chat/api-demo";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
@@ -9,7 +10,7 @@ export function AIChatHero(props: AIChatHeroProps) {
     <section className="bg-black">
       <FadeIn
         noVertical
-        className="container flex flex-col gap-20 py-[140px] tablet:flex-row tablet:items-center tablet:gap-[60px]"
+        className="container flex flex-col gap-20 py-[140px] tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-[60px]"
       >
         <div className="space-y-7">
           <FadeIn noVertical delay={0.05}>
@@ -33,8 +34,8 @@ export function AIChatHero(props: AIChatHeroProps) {
             <Button className="font-semibold">도입 문의하기</Button>
           </FadeIn>
         </div>
-        <FadeIn noVertical delay={0.3} className="basis-1/2">
-          <div className="image h-full w-full bg-red-300 pt-[300px] tablet:pt-[417px]"></div>
+        <FadeIn noVertical delay={0.3}>
+          <APIDemo />
         </FadeIn>
       </FadeIn>
     </section>
