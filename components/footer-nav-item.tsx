@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { FooterItem } from "@/types";
 
-import { Button } from "@/components/ui/button";
-
 export default function FooterNavigationItem({
   title,
   href,
@@ -12,7 +10,7 @@ export default function FooterNavigationItem({
     return (
       <Link
         href={href}
-        className="px-4 py-2 text-base font-normal text-white hover:underline hover:underline-offset-2"
+        className="self-start px-4 py-2 text-base font-normal text-white hover:underline hover:underline-offset-2"
       >
         {title}
       </Link>
