@@ -27,7 +27,7 @@ export function MainNav({ items }: MainNavProps) {
   }, [showMobileMenu]);
 
   return (
-    <div className="desktop:w-full">
+    <div className="relative desktop:w-full">
       <div className="hidden items-center desktop:flex desktop:justify-between">
         <nav className="flex items-center gap-2 font-medium">
           {items.map((navItem, index) => (
@@ -40,13 +40,9 @@ export function MainNav({ items }: MainNavProps) {
           </Link>
         </Button>
       </div>
-      <Button
-        variant="ghost"
-        className="tablet:block desktop:hidden"
-        onClick={() => setShowMobileMenu(!showMobileMenu)}
-      >
+      <button onClick={() => setShowMobileMenu(!showMobileMenu)}>
         {showMobileMenu ? <Icons.close /> : <Icons.menu />}
-      </Button>
+      </button>
       {showMobileMenu && <MobileNav items={items} />}
     </div>
   );
