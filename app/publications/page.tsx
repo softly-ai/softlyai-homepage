@@ -24,7 +24,7 @@ export default function Page() {
         </FadeIn>
       </section>
       <section className="container py-10 desktop:py-20">
-        {publications.map((publication, index) => (
+        {publications.map((publication) => (
           <FadeIn key={publication.title.replace(/\s+/g, "-").toLowerCase()}>
             <Publication {...publication} />
           </FadeIn>
