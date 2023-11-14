@@ -2,21 +2,15 @@ import Link from "next/link";
 
 import { siteConfig } from "@/config/site";
 
-import { cn } from "@/lib/utils";
-
 import { MainNav } from "@/components/main-nav";
 import { Icons } from "@/components/ui/icons";
 
 export default function SiteHeader() {
   return (
-    <div className={cn("fixed top-0 z-50 w-full bg-black")}>
-      <div
-        className={cn(
-          "container flex items-center justify-between px-6 py-4 desktop:gap-10",
-        )}
-      >
+    <div className="sticky top-0 z-50 w-full bg-black">
+      <div className="container flex items-center justify-between px-6 py-4 desktop:gap-10">
         <Link href="/">
-          <Icons.logo className="h-[25px] w-[127px]"/>
+          <Icons.logo className="h-[25px] w-[127px]" />
         </Link>
         <MainNav items={siteConfig.mainNav} />
       </div>

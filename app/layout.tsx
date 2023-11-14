@@ -5,9 +5,9 @@ import "@/app/globals.css";
 
 import { cn } from "@/lib/utils";
 
+import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
-import SiteFooter from "@/components/site-footer";
 
 const inter = Inter({ subsets: ["latin"] });
 
