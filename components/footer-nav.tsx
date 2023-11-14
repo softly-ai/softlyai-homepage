@@ -24,7 +24,7 @@ export function FooterNav({ items }: FooterNavProps) {
           </Link>
         </div>
       </div>
-      <div className="mt-[30px] flex gap-4 tablet:mt-0 ">
+      <div className="mt-[30px] flex flex-wrap gap-4 tablet:mt-0 ">
         {items.map((item, index) => (
           <FooterNavigationItem key={index} {...item} />
         ))}
