@@ -1,3 +1,7 @@
+import Link from "next/link";
+
+import { ctaConfig } from "@/config/site";
+
 import { FadeIn } from "@/components/animated/fade-in";
 import { APIDemo } from "@/components/products/ai-chat/api-demo";
 import { Badge } from "@/components/ui/badge";
@@ -31,7 +35,11 @@ export function AIChatHero(props: AIChatHeroProps) {
             </p>
           </FadeIn>
           <FadeIn noVertical delay={0.25}>
-            <Button className="font-semibold">도입 문의하기</Button>
+            <Button asChild className="font-semibold">
+              <Link href={ctaConfig.homepage.url} target="_blank">
+                Start free trial
+              </Link>
+            </Button>
           </FadeIn>
         </div>
         <FadeIn noVertical delay={0.3}>

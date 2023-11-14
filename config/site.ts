@@ -55,3 +55,26 @@ export const socialConfig = {
     "https://www.linkedin.com/company/softly-ai/?utm_source=homepage&utm_medium=banner&utm_campaign=linkedin",
   blog: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
 };
+
+export const ctaConfig = {
+  homepage: {
+    ctaText: "AI.Chat API가 우리 회사에 적용되었을 때 모습이 궁금하신가요?",
+    buttonText: "Start free trial",
+    url: "https://195cgp443hh.typeform.com/to/Gl4kaMrY",
+    external: true,
+  },
+  forInvestor: {
+    url: "https://forms.gle/hLsDG5Th2sQdJSrZA",
+    external: true,
+  },
+  forCRM: {
+    url: "/products/ai-chat",
+    external: false,
+  },
+  career: {
+    ctaText: "We are always looking for people to join our team",
+    buttonText: "View Careers",
+    url: "https://careers.softly.ai/",
+    external: true,
+  },
+};

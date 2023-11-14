@@ -1,5 +1,3 @@
-import { APIDemoChat } from "./api-demo-chat";
-
 interface APIDemoProps {}
 
 export function APIDemo(props: APIDemoProps) {
@@ -134,7 +132,6 @@ export function APIDemo(props: APIDemoProps) {
           <rect x="11" y="7" width="560" height="480" rx="16" fill="white" />
         </clipPath>
       </defs>
-      <APIDemoChat />
     </svg>
   );
 }
