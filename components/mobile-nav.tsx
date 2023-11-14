@@ -21,7 +21,7 @@ export default function MobileNav({ items, onClick }: MainNavProps) {
         </Accordion>
         <Button className="mt-6 text-base font-semibold">
           <Link href="#" className="font-semibold">
-            도입 문의하기
+            Start free trial
           </Link>
         </Button>
       </div>
