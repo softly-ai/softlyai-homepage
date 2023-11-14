@@ -46,4 +46,35 @@ export const siteConfig: SiteConfig = {
       ],
     },
   ],
+  footer: [
+    {
+      title: "PRODUCT",
+      items: [
+        { title: "AI.LookUp", href: "" },
+        { title: "AI.Chat API", href: "/products/ai-chat" },
+      ],
+    },
+    {
+      title: "Careers",
+      href: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
+    },
+    {
+      title: "COMPANY",
+      items: [
+        { title: "About", href: "/about" },
+        {
+          title: "Blog",
+          href: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
+        },
+        { title: "Publication", href: "/publication" },
+        { title: "News", href: "/news" },
+      ],
+    },
+  ],
+};
+
+export const socialConfig = {
+  linkedin:
+    "https://www.linkedin.com/company/softly-ai/?utm_source=homepage&utm_medium=banner&utm_campaign=linkedin",
+  blog: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
 };
