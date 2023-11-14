@@ -5,14 +5,25 @@ import { TypeAnimation } from "react-type-animation";
 
 interface TypeWriterProps extends React.HTMLAttributes<HTMLSpanElement> {
   text: string;
+  startOnScroll?: boolean; // New prop to control start on scroll behavior
+  onComplete?: () => void;
 }
 
-export function TypeWriter({ text, className }: TypeWriterProps) {
-  const [startAnimation, setStartAnimation] = useState(false);
+export function TypeWriter({
+  text,
+  className,
+  onComplete,
+  startOnScroll = true,
+}: TypeWriterProps) {
+  const [startAnimation, setStartAnimation] = useState(!startOnScroll); // Start animation immediately if not controlled by scroll
   const [hasAnimated, setHasAnimated] = useState(false);
   const sectionRef = React.useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    if (!startOnScroll) {
+      return; // If startOnScroll is false, don't add scroll listener
+    }
+
     const handleScroll = () => {
       if (sectionRef.current && !hasAnimated) {
         const { top, bottom } = sectionRef.current.getBoundingClientRect();
@@ -26,15 +37,15 @@ export function TypeWriter({ text, className }: TypeWriterProps) {
 
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
-  }, [hasAnimated]); // Depend on hasAnimated to prevent re-adding listener
+  }, [hasAnimated, startOnScroll]); // Depend on hasAnimated to prevent re-adding listener
 
   return (
     <div ref={sectionRef}>
       {startAnimation && (
         <TypeAnimation
           splitter={(str) => str.split(/(?= )/)}
-          sequence={[text]}
-          speed={{ type: "keyStrokeDelayInMs", value: 100 }}
+          sequence={[text, onComplete ? onComplete : text]}
+          speed={{ type: "keyStrokeDelayInMs", value: 40 }}
           wrapper="p"
           cursor={false}
           className={className}
