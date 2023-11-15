@@ -28,10 +28,6 @@ export const metadata: Metadata = {
     "Chatbot API",
     "AI Search API",
   ],
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "white" },
-    { media: "(prefers-color-scheme: dark)", color: "black" },
-  ],
   openGraph: {
     type: "website",
     locale: "ko_KR",
