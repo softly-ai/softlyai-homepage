@@ -3,12 +3,22 @@ import { cn } from "@/lib/utils";
 import { SystemChatBubble } from "@/components/system-chat-bubble";
 import { UserChatBubble } from "@/components/user-chat-bubble";
 
+import { BlogAndFAQReference } from "./blog-and-faq-reference";
+
 interface UseCaseItemProps {
   index: number;
   title: string;
 }
 
+const CHAT_STORY = {
+  1: BlogAndFAQReference,
+  2: BlogAndFAQReference,
+  3: BlogAndFAQReference,
+};
+
 export function UseCaseItem({ index, title }: UseCaseItemProps) {
+  const Story = CHAT_STORY[index as keyof typeof CHAT_STORY];
+
   return (
     <div className="flex flex-col gap-4 pb-[100px] desktop:pb-[140px]">
       <header>
@@ -23,10 +33,7 @@ export function UseCaseItem({ index, title }: UseCaseItemProps) {
         </h3>
       </header>
       <div className="space-y-4 rounded-lg border border-zinc-800 bg-black p-4">
-        <UserChatBubble isTyping />
-        <SystemChatBubble>
-          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
-        </SystemChatBubble>
+        <Story />
       </div>
     </div>
   );

@@ -13,7 +13,7 @@ export function TypeWriter({
   text,
   className,
   onComplete,
-  startOnScroll = true,
+  startOnScroll = false,
 }: TypeWriterProps) {
   const [startAnimation, setStartAnimation] = useState(!startOnScroll); // Start animation immediately if not controlled by scroll
   const [hasAnimated, setHasAnimated] = useState(false);
@@ -45,7 +45,7 @@ export function TypeWriter({
         <TypeAnimation
           splitter={(str) => str.split(/(?= )/)}
           sequence={[text, onComplete ? onComplete : text]}
-          speed={{ type: "keyStrokeDelayInMs", value: 40 }}
+          speed={{ type: "keyStrokeDelayInMs", value: 110 }}
           wrapper="p"
           cursor={false}
           className={className}
