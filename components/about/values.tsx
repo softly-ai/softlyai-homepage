@@ -20,14 +20,12 @@ export function Values(props: ValuesProps) {
           <FadeIn
             delay={0.05 * index}
             key={value.value.replace(/\s+/g, "-").toLowerCase()}
+            className={cn(
+              "",
+              index === 2 && "tablet:col-span-2 desktop:col-span-1",
+            )}
           >
-            <ValueCard
-              className={cn(
-                "",
-                index === 2 && "tablet:col-span-2 desktop:col-span-1",
-              )}
-              {...value}
-            />
+            <ValueCard {...value} />
           </FadeIn>
         ))}
       </div>

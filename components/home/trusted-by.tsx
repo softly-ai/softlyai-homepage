@@ -29,15 +29,11 @@ export function TrustedBy(props: TrustedByProps) {
         <div className="grid grid-cols-2 place-items-center gap-x-7 gap-y-6 pb-5 pt-10 tablet:grid-cols-4 desktop:mx-auto desktop:max-w-[800px] desktop:grid-cols-5">
           {logoNames.map((name, index) => (
             <FadeIn
+              className="relative h-[43px] w-[112px]"
               key={name.replace(/\s+/g, "-").toLowerCase()}
               delay={0.02 * index}
             >
-              <Image
-                src={`/logos/${name}.svg`}
-                alt={name}
-                width={112}
-                height={42.56}
-              />
+              <Image src={`/logos/${name}.svg`} alt={name} fill />
             </FadeIn>
           ))}
         </div>
