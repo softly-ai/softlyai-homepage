@@ -7,7 +7,7 @@ import { Icons } from "@/components/ui/icons";
 
 export default function SiteHeader() {
   return (
-    <div className="fixed top-0 z-50 w-full bg-black">
+    <div className="fixed top-0 z-50 flex h-[72px] w-full items-center bg-black">
       <div className="container flex items-center justify-between px-6 py-4 desktop:gap-10">
         <Link href="/">
           <Icons.logo className="h-[25px] w-[127px]" />
