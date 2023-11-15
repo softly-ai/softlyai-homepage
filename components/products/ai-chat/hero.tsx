@@ -14,11 +14,11 @@ export function AIChatHero(props: AIChatHeroProps) {
     <section className="bg-black">
       <FadeIn
         noVertical
-        className="container flex flex-col gap-20 py-[140px] tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-[60px]"
+        className="container flex flex-col gap-20 pb-20 pt-[140px] tablet:flex-row tablet:items-center tablet:justify-between tablet:gap-[60px] desktop:pb-[140px] desktop:pt-[200px]"
       >
         <div className="flex-1 space-y-7">
           <FadeIn noVertical delay={0.05}>
-            <Badge className="bg-[#1f1f21]/70 px-5 py-2.5 text-sm font-normal text-zinc-300 hover:bg-[#1f1f21]/70">
+            <Badge className="!bg-[#1f1f21]/70 px-5 py-2.5 text-sm font-normal text-zinc-300 hover:bg-[#1f1f21]/70">
               AI.Chat API
             </Badge>
           </FadeIn>
@@ -30,12 +30,12 @@ export function AIChatHero(props: AIChatHeroProps) {
           </FadeIn>
           <FadeIn noVertical delay={0.2}>
             <p className="break-keep text-sm leading-6 text-zinc-100">
-              잠재 고객 문의를 실시간으로 정확하게 대응하여 구매 고객으로
-              전환하는 일, 이제 AI가 도와드려요
+              24/7 딜레이없이 고객을 응대하는 AI 챗봇을 통해 더 많은 구매 고객을
+              확보하세요
             </p>
           </FadeIn>
           <FadeIn noVertical delay={0.25}>
-            <Button asChild className="font-semibold">
+            <Button asChild className="text-base font-semibold">
               <Link href={ctaConfig.homepage.url} target="_blank">
                 Start free trial
               </Link>

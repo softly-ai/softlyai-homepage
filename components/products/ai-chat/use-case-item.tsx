@@ -19,19 +19,19 @@ export function UseCaseItem({ index, title }: UseCaseItemProps) {
   const Story = CHAT_STORY[index as keyof typeof CHAT_STORY];
 
   return (
-    <div className="flex flex-col gap-4 pb-[100px] desktop:pb-[140px]">
-      <header>
+    <div className="flex flex-col gap-4 pb-[100px] desktop:flex-row desktop:gap-20 desktop:pb-[140px]">
+      <header className="flex-1 desktop:self-center">
         <h3
           data-index={`0${index}`}
           className={cn(
-            "translate-x-3 py-[14px] text-lg font-semibold text-zinc-300 desktop:text-[20px]",
-            "before:absolute before:translate-x-[-12px] before:translate-y-[-16px] before:text-xl before:font-bold before:tracking-tighter before:text-zinc-600 before:content-[attr(data-index)]",
+            "translate-x-3 py-[14px] text-lg font-semibold text-zinc-300 desktop:translate-x-5 desktop:text-2xl desktop:text-[20px]",
+            "before:absolute before:translate-x-[-12px] before:translate-y-[-16px] before:text-xl before:font-bold before:tracking-tighter before:text-zinc-600 before:content-[attr(data-index)] desktop:before:translate-x-[-15px] desktop:before:translate-y-[-26px] desktop:before:text-3xl",
           )}
         >
           {title}
         </h3>
       </header>
-      <div className="space-y-4 rounded-lg border border-zinc-800 bg-black p-4">
+      <div className="flex-1 space-y-4 rounded-lg border border-zinc-800 bg-black p-4 tablet:p-8 desktop:p-10">
         <Story />
       </div>
     </div>
