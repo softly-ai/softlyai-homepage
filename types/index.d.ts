@@ -21,6 +21,7 @@ export type NavItem = {
     }
   | {
       href?: string;
+      external?: boolean;
       items: NavItemsWithDetail[];
     }
 );
