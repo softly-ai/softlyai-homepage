@@ -1,6 +1,26 @@
 import { SiteConfig } from "@/types";
 
-export const siteConfig: SiteConfig = {
+const url =
+  process.env.NODE_ENV === "development"
+    ? "http://localhost:3000"
+    : process.env.NEXT_PUBLIC_VERCEL_URL
+    ? process.env.NEXT_PUBLIC_VERCEL_URL
+    : "https://softly.ai";
+
+export const siteConfig = {
+  name: "SoftlyAI",
+  description:
+    "Start an information-intensive and engaging conversation with your custom AI.",
+  url: url,
+  ogImage: `${url}/og.png`,
+  links: {
+    facebook: "https://www.facebook.com/SoftlyAI",
+    linkedin: "https://www.linkedin.com/company/softly-ai/",
+    blog: "https://blog.softly.ai/",
+  },
+};
+
+export const navConfig: SiteConfig = {
   mainNav: [
     {
       title: "Product",
