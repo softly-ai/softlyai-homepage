@@ -27,7 +27,7 @@ export default function MobileNavigationItem({
       className="border-b-[#323232] px-0 pt-4 data-[state=closed]:pb-4"
       value={title}
     >
-      <AccordionTrigger className="px-4 py-2 text-base font-medium hover:no-underline ">
+      <AccordionTrigger className="px-4 py-2 text-base font-medium hover:no-underline data-[state=open]:mb-3">
         {title}
       </AccordionTrigger>
       <AccordionContent className="px-2">
