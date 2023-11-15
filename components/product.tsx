@@ -38,10 +38,10 @@ export function Product({
           }`}
         />
         <div className="mt-auto space-y-1">
-          <p className="z-50 text-sm font-medium text-zinc-400 text-opacity-[unset] desktop:text-lg">
+          <p className="relative z-50 text-sm font-medium leading-[14px] text-zinc-400 desktop:text-lg">
             {description}
           </p>
-          <div className="z-50 flex items-center gap-2.5 ">
+          <div className="relative z-50 flex items-center gap-2.5">
             <p className="z-50 text-3xl font-semibold text-white">{title}</p>
             {comingSoon && (
               <span className="z-50 inline-flex rounded-lg border border-zinc-400 bg-zinc-700 px-2 py-1.5 text-xs font-medium leading-3">
@@ -49,7 +49,7 @@ export function Product({
               </span>
             )}
           </div>
-          <div className="absolute bottom-0 left-0 z-10 h-40 w-full rounded-b-[16px] bg-gradient-to-b from-[rgba(0,0,0,0)] to-[#252525]"></div>
+          <div className="absolute bottom-0 left-0 z-10 h-80 w-full rounded-b-[16px] bg-gradient-to-b from-[rgba(0,0,0,0)] to-[#252525]"></div>
         </div>
       </div>
     </Link>
