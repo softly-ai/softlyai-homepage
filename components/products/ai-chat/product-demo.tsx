@@ -186,7 +186,7 @@ export function ProductDemo(props: ProductDemoProps) {
       <div className="mt-2.5 flex w-full justify-end">
         <div
           className={cn(
-            "mt-2 flex w-full items-center justify-between gap-2 bg-[#1f1f21]/70 px-3 py-2 text-zinc-600 opacity-0 transition-all",
+            "flex w-3/4 items-center justify-between gap-2 bg-[#1f1f21]/70 px-3 py-2 text-zinc-600 opacity-0 transition-all",
             showInput && "opacity-100",
             inputLoading && "opacity-50",
             inputFocus && "ring-1 ring-yellow-300/50",
