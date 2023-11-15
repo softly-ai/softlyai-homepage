@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { siteConfig } from "@/config/site";
+import { navConfig } from "@/config/site";
 
 import { MainNav } from "@/components/main-nav";
 import { Icons } from "@/components/ui/icons";
@@ -12,7 +12,7 @@ export default function SiteHeader() {
         <Link href="/">
           <Icons.logo className="h-[25px] w-[127px]" />
         </Link>
-        <MainNav items={siteConfig.mainNav} />
+        <MainNav items={navConfig.mainNav} />
       </div>
     </div>
   );

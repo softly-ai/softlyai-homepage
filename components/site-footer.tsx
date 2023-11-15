@@ -1,4 +1,4 @@
-import { siteConfig } from "@/config/site";
+import { navConfig } from "@/config/site";
 
 import { FooterNav } from "./footer-nav";
 
@@ -6,7 +6,7 @@ export default function SiteFooter() {
   return (
     <footer className="w-full bg-black">
       <div className="container py-[100px]">
-        <FooterNav items={siteConfig.mainNav} />
+        <FooterNav items={navConfig.mainNav} />
         <div className="mb-6 h-[30px] border-b-[1px] border-b-zinc-600 tablet:h-[60px]" />
         <p className="text-sm font-normal text-zinc-300">
           회사명: (주)소프트리에이아이 | 대표자 | 사업자등록번호: 843-81-02613 |
