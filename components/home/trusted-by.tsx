@@ -20,7 +20,7 @@ interface TrustedByProps {}
 export function TrustedBy(props: TrustedByProps) {
   return (
     <FadeIn className="bg-black/50">
-      <div className="container py-[60px]">
+      <div className="container py-[80px]">
         <FadeIn>
           <h2 className="text-center text-lg font-semibold text-zinc-600">
             Trusted by
