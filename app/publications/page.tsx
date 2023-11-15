@@ -1,7 +1,14 @@
+import { Metadata } from "next";
 import publications from "@/fixtures/publication";
 
 import { FadeIn } from "@/components/animated/fade-in";
 import { Publication } from "@/components/publication";
+
+export const metadata: Metadata = {
+  title: "Publications",
+  description:
+    "SoftlyAI has cutting edge knowledge in NLP and has published numbers of publications in top tier venues.",
+};
 
 export default function Page() {
   return (

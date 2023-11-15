@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Metadata } from "next";
 
 import { ctaConfig } from "@/config/site";
 
@@ -7,6 +7,11 @@ import { News } from "@/components/about/news";
 import { Publications } from "@/components/about/publications";
 import { Values } from "@/components/about/values";
 import { CTA } from "@/components/cta";
+
+export const metadata: Metadata = {
+  title: "About",
+  description: "We help people focus on what matters the most.",
+};
 
 export default function Page() {
   return (
