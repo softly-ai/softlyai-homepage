@@ -1,5 +1,7 @@
 import { cn } from "@/lib/utils";
 
+import { UserChatBubble } from "@/components/user-chat-bubble";
+
 interface UseCaseItemProps {
   index: number;
   title: string;
@@ -19,7 +21,9 @@ export function UseCaseItem({ index, title }: UseCaseItemProps) {
           {title}
         </h3>
       </header>
-      <div></div>
+      <div className="space-y-4 rounded-lg border border-zinc-800 bg-black p-4">
+        <UserChatBubble isTyping />
+      </div>
     </div>
   );
 }
