@@ -23,11 +23,14 @@ export default function MobileNavigationItem({
   }
 
   return (
-    <AccordionItem className="border-b-[#323232] p-4" value={title}>
-      <AccordionTrigger className="py-0 text-base font-medium hover:no-underline">
+    <AccordionItem
+      className="border-b-[#323232] px-0 pt-4 data-[state=closed]:pb-4"
+      value={title}
+    >
+      <AccordionTrigger className="px-4 py-2 text-base font-medium hover:no-underline ">
         {title}
       </AccordionTrigger>
-      <AccordionContent className="pb-0 pt-2">
+      <AccordionContent className="px-2">
         {items.map((navSubItem, index) => (
           <NavigationItem onClick={onClick} key={index} {...navSubItem} />
         ))}
