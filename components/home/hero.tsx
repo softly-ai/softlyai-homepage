@@ -41,7 +41,7 @@ export function HomepageHero(props: HomepageHeroProps) {
           >
             <Button
               asChild
-              className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
                 href={ctaConfig.forInvestor.url}
@@ -53,7 +53,7 @@ export function HomepageHero(props: HomepageHeroProps) {
             </Button>
             <Button
               asChild
-              className="group w-[240px] bg-zinc-800 font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
                 href={ctaConfig.forCRM.url}
