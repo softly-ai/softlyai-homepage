@@ -3,11 +3,17 @@ import { NavItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
-export default function FooterNavigationItem({ title, href, items }: NavItem) {
+export default function FooterNavigationItem({
+  title,
+  href,
+  items,
+  external,
+}: NavItem) {
   if (!items) {
     return (
       <Link
         href={href}
+        target={external ? "_blank" : "_self"}
         className="self-start px-4 py-2 text-base font-normal text-white hover:underline hover:underline-offset-2"
       >
         {title}
@@ -21,6 +27,7 @@ export default function FooterNavigationItem({ title, href, items }: NavItem) {
         <Link
           key={index}
           href={navItem.href}
+          target={navItem.external ? "_blank" : "_self"}
           className={cn(
             "px-4 py-2 text-base font-normal hover:underline hover:underline-offset-2",
             navItem.disabled && "pointer-events-none",
