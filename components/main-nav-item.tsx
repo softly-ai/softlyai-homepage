@@ -37,7 +37,7 @@ export default function MainNavigationItem({ title, href, items }: NavItem) {
       <PopoverContent
         align="start"
         className={cn(
-          "flex flex-col border-[1px] border-zinc-800 bg-zinc-900 p-4 shadow-md",
+          "flex flex-col border-[1px] border-zinc-800 bg-zinc-900 p-2 shadow-md",
           title === "Product" ? "w-[283px]" : "w-[140px]",
         )}
       >
