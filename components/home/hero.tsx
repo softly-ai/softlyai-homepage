@@ -23,7 +23,7 @@ export function HomepageHero(props: HomepageHeroProps) {
             </p>
           </FadeIn>
           <FadeIn
-            className="text-box flex flex-col gap-7 desktop:gap-8"
+            className="text-box flex flex-col gap-6 desktop:gap-8"
             delay={0.3}
           >
             <h2 className="text-5xl font-bold text-white desktop:text-7xl">
