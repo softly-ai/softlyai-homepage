@@ -29,7 +29,7 @@ export default function concatNames(
     const isCoworker = coworkerSet.has(name.replace("*", ""));
 
     // Use a ternary operator to conditionally wrap the name in a span
-    return isCoworker ? `<span class="author">${name}</span>` : name;
+    return isCoworker ? `<span className="author">${name}</span>` : name;
   });
 
   // Return the final HTML string
