@@ -33,7 +33,7 @@ export function MainNav({ items }: MainNavProps) {
   return (
     <div className="relative desktop:w-full">
       <div className="hidden items-center desktop:flex desktop:justify-between">
-        <nav className="flex items-center gap-2 font-medium">
+        <nav className="flex items-center font-medium">
           {items.map((navItem, index) => (
             <MainNavigationItem key={index} {...navItem} />
           ))}
