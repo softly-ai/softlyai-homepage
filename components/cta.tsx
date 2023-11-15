@@ -17,7 +17,7 @@ export function CTA({ ctaText, buttonText, url, external }: CTAProps) {
         <h2 className="text-xl font-semibold text-white desktop:text-2xl">
           {ctaText}
         </h2>
-        <Button className="font-semibold" asChild>
+        <Button className="text-base font-semibold" asChild>
           <Link target={external ? "_blank" : "_self"} href={url}>
             {buttonText}
           </Link>
