@@ -1,0 +1,25 @@
+import { cn } from "@/lib/utils";
+
+interface UseCaseItemProps {
+  index: number;
+  title: string;
+}
+
+export function UseCaseItem({ index, title }: UseCaseItemProps) {
+  return (
+    <div className="flex flex-col gap-4 pb-[100px] desktop:pb-[140px]">
+      <header>
+        <h3
+          data-index={`0${index}`}
+          className={cn(
+            "translate-x-3 py-[14px] text-lg font-semibold text-zinc-300 desktop:text-[20px]",
+            "before:absolute before:translate-x-[-12px] before:translate-y-[-16px] before:text-xl before:font-bold before:tracking-tighter before:text-zinc-600 before:content-[attr(data-index)]",
+          )}
+        >
+          {title}
+        </h3>
+      </header>
+      <div></div>
+    </div>
+  );
+}
