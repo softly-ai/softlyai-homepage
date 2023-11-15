@@ -7,7 +7,7 @@ export default function SiteFooter() {
     <footer className="w-full bg-black">
       <div className="container py-[100px]">
         <FooterNav items={navConfig.mainNav} />
-        <div className="mb-6 h-[30px] border-b-[1px] border-b-zinc-600 tablet:h-[60px]" />
+        <div className="mb-6 h-[30px] border-b-[0.5px] border-b-zinc-600 tablet:h-[60px]" />
         <p className="text-sm font-normal text-zinc-300">
           회사명: (주)소프트리에이아이 | 대표자 | 사업자등록번호: 843-81-02613 |
           주소: 서울 강남구 영동대로 417, 구글 스타트업 캠퍼스 | 연락처:
