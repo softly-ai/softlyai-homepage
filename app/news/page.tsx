@@ -1,7 +1,13 @@
+import { Metadata } from "next";
 import news from "@/fixtures/news";
 
 import { FadeIn } from "@/components/animated/fade-in";
 import { News } from "@/components/news";
+
+export const metadata: Metadata = {
+  title: "News",
+  description: "미디어 속 SoftlyAI는 어떻게 비추어지는지 확인하세요.",
+};
 
 export default function Page() {
   return (
