@@ -38,7 +38,7 @@ export function Product({
           }`}
         />
         <div className="mt-auto space-y-1">
-          <p className="z-50 text-sm font-medium text-zinc-400 desktop:text-lg ">
+          <p className="z-50 text-sm font-medium text-zinc-400 text-opacity-[unset] desktop:text-lg">
             {description}
           </p>
           <div className="z-50 flex items-center gap-2.5 ">
