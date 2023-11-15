@@ -21,7 +21,7 @@ export function Product({
 }: ProductProps) {
   return (
     <Link
-      className="relative h-[400px] w-full rounded-[20px] border-[3px] border-[#828282]/80"
+      className="border-[#828282]/24 relative h-[400px] w-full rounded-[20px] border-[3px]"
       href={url}
       target={external ? "_blank" : "_self"}
     >
