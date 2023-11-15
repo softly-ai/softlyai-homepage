@@ -12,7 +12,7 @@ export function AboutHero(props: AboutHeroProps) {
               We help people focus on what matters the most
             </h2>
           </FadeIn>
-          <FadeIn noVertical delay={0.15}>
+          <FadeIn className="pt-1" noVertical delay={0.15}>
             <p className="text-sm leading-6 text-zinc-100 desktop:text-base">
               In an age of information overload, <br /> SoftlyAI is your compass
               - guiding you toward the information that matters most.
