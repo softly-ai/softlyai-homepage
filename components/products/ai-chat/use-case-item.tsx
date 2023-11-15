@@ -1,9 +1,8 @@
 import { cn } from "@/lib/utils";
 
-import { SystemChatBubble } from "@/components/system-chat-bubble";
-import { UserChatBubble } from "@/components/user-chat-bubble";
-
-import { BlogAndFAQReference } from "./blog-and-faq-reference";
+import { CRMMeetingArrangement } from "@/components/products/ai-chat//crm-metting-arrangement";
+import { ProductDemo } from "@/components/products/ai-chat//product-demo";
+import { BlogAndFAQReference } from "@/components/products/ai-chat/blog-and-faq-reference";
 
 interface UseCaseItemProps {
   index: number;
@@ -12,8 +11,8 @@ interface UseCaseItemProps {
 
 const CHAT_STORY = {
   1: BlogAndFAQReference,
-  2: BlogAndFAQReference,
-  3: BlogAndFAQReference,
+  2: CRMMeetingArrangement,
+  3: ProductDemo,
 };
 
 export function UseCaseItem({ index, title }: UseCaseItemProps) {

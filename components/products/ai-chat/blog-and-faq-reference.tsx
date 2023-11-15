@@ -24,7 +24,7 @@ export function BlogAndFAQReference(props: BlogAndFAQReferenceProps) {
   const onSystemFirstComplete = () => {
     setTimeout(() => {
       setShowReference((prev) => !prev);
-    }, 1200);
+    }, 500);
   };
 
   // When user scrolls and this component is in view,

@@ -1,6 +1,5 @@
 import { FadeIn } from "@/components/animated/fade-in";
-
-import { UseCaseItem } from "./use-case-item";
+import { UseCaseItem } from "@/components/products/ai-chat/use-case-item";
 
 interface UseCasesProps {}
 
