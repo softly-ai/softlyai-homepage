@@ -49,14 +49,10 @@ export function MainNav({ items }: MainNavProps) {
         </Button>
       </div>
       <button
-        className="items-center p-2 tablet:block desktop:hidden"
+        className="block p-2 desktop:hidden"
         onClick={() => setShowMobileMenu(!showMobileMenu)}
       >
-        {showMobileMenu ? (
-          <Icons.close className="h-6 w-6" />
-        ) : (
-          <Icons.menu className="h-6 w-6" />
-        )}
+        {showMobileMenu ? <Icons.close /> : <Icons.menu />}
       </button>
       {showMobileMenu && <MobileNav onClick={toggleMobileMenu} items={items} />}
     </div>
