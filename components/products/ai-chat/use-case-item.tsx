@@ -19,8 +19,8 @@ export function UseCaseItem({ index, title }: UseCaseItemProps) {
   const Story = CHAT_STORY[index as keyof typeof CHAT_STORY];
 
   return (
-    <div className="flex flex-col gap-4 pb-[100px] desktop:flex-row desktop:gap-20 desktop:pb-[140px]">
-      <header className="flex-1 desktop:self-center">
+    <div className="flex flex-col gap-4 pb-[100px] tablet:flex-row tablet:gap-20 desktop:pb-[140px]">
+      <header className="flex-1 tablet:self-center">
         <h3
           data-index={`0${index}`}
           className={cn(
