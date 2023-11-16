@@ -65,7 +65,7 @@ export function CRMMeetingArrangement(props: CRMMeetingArrangementProps) {
 
   // When user scrolls and this component is in view,
   return (
-    <>
+    <div className="min-h-[645px] space-y-4">
       <UserChatBubble>
         <TypeWriter
           text="안녕하세요, AI Chat API 가격이 어떻게 되나요?"
@@ -75,6 +75,7 @@ export function CRMMeetingArrangement(props: CRMMeetingArrangementProps) {
       {userFirstComplete && (
         <SystemChatBubble>
           <TypeWriter
+            role="SYSTEM"
             text="챗봇의 수, 문서 수, 쿼리 수에 비례하여 산정됩니다. 자세한
             내용은 별도 미팅을 통해 설명드리고 싶은데요! 아래 버튼을 눌러 가능하신 일정에 미팅 신청을 해주세요. "
             onComplete={onSystemFirstComplete}
@@ -102,6 +103,7 @@ export function CRMMeetingArrangement(props: CRMMeetingArrangementProps) {
       {showSecondSystemPrompt && (
         <SystemChatBubble>
           <TypeWriter
+            role="SYSTEM"
             text="미팅 신청 주셔서 감사합니다. 선택하신 날짜로 미팅 예약을 접수할게요. 다음 미팅때 뵙겠습니다!"
             onComplete={onSystemSecondComplete}
           />
@@ -121,6 +123,6 @@ export function CRMMeetingArrangement(props: CRMMeetingArrangementProps) {
           <div className="mt-3 w-full bg-use-case-crm bg-contain bg-center bg-no-repeat pt-[200px]" />
         </div>
       </div>
-    </>
+    </div>
   );
 }
