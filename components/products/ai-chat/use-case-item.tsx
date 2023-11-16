@@ -24,7 +24,7 @@ export function UseCaseItem({ index, title }: UseCaseItemProps) {
         <h3
           data-index={`0${index}`}
           className={cn(
-            "translate-x-3 py-[14px] text-lg font-semibold text-zinc-300 desktop:translate-x-5 desktop:text-2xl desktop:text-[20px]",
+            "translate-x-3 py-[14px] text-lg font-semibold text-zinc-300 desktop:translate-x-5 desktop:text-2xl ",
             "before:absolute before:translate-x-[-12px] before:translate-y-[-16px] before:text-xl before:font-bold before:tracking-tighter before:text-zinc-600 before:content-[attr(data-index)] desktop:before:translate-x-[-15px] desktop:before:translate-y-[-26px] desktop:before:text-3xl",
           )}
         >
