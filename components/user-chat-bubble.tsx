@@ -43,7 +43,7 @@ export function UserChatBubble({
     if (isVisible && isTyping) {
       timerId = setTimeout(() => {
         setIsTyping(false);
-      }, 2000);
+      }, 1200);
     }
   }, [isVisible, isTyping]);
 
@@ -51,7 +51,7 @@ export function UserChatBubble({
   const shouldRunAnimation = isVisible || animateOnRender;
 
   return (
-    <div ref={componentRef} className="w-3/4">
+    <div ref={componentRef} className="max-w-[400px]">
       {shouldRunAnimation && (
         <>
           <p className="text-sm font-medium text-zinc-200">User</p>
