@@ -92,7 +92,7 @@
 }
 
 .author {
-  @apply text-zinc-100 underline underline-offset-2;
+  @apply text-zinc-100 underline underline-offset-[5px];
 }
 
 .bg-feature-card {
