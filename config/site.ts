@@ -28,7 +28,7 @@ export const navConfig: SiteConfig = {
         {
           title: "AI.Chat API",
           description:
-            "회사 고유 자료를 참고해 의도에 알맞은 답변을 생성합니다.",
+            "24/7 딜레이없이 고객을 응대하는 AI 챗봇을 통해 더 많은 구매 고객을 확보하세요.",
           href: "/products/ai-chat",
         },
       ],
