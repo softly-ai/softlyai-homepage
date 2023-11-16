@@ -34,7 +34,7 @@ export function FeatureCard({
         <h2 className="text-2xl font-semibold text-white">{value}</h2>
       </header>
       <div>
-        <p className="break-keep text-sm leading-6 text-zinc-400">
+        <p className="min-h-[160px] break-keep text-sm leading-6 text-zinc-400">
           {description}
         </p>
       </div>
