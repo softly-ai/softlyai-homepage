@@ -24,8 +24,8 @@ export default [
       "Temporal Knowledge Graph Forecasting Without Knowledge Using In-Context Learning",
     link: "https://arxiv.org/abs/2305.10613",
     authors: [
-      "Dong-Ho Lee∗",
-      "Kian Ahrabian∗",
+      "Dong-Ho Lee*",
+      "Kian Ahrabian*",
       "Woojeong Jin",
       "Fred Morstatter",
       "Jay Pujara",
