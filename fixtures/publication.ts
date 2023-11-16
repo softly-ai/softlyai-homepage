@@ -1,6 +1,39 @@
 // eslint-disable-next-line import/no-anonymous-default-export
 export default [
   {
+    venue: "EMNLP 2023",
+    title: "Analyzing Norm Violations in Live-Stream Chat",
+    link: "https://arxiv.org/abs/2305.10731",
+    authors: [
+      "Jihyung Moon*",
+      "Dong-Ho Lee*",
+      "Hyundong Cho",
+      "Woojeong Jin",
+      "Chan Young Park",
+      "Minwoo Kim",
+      "Jonathan May",
+      "Jay Pujara",
+      "Sungjoon Park",
+    ],
+    abstract:
+      "Toxic language, such as hate speech, can deter users from participating in online communities and enjoying popular platforms. Previous approaches to detecting toxic language and norm violations have been primarily concerned with conversations from online forums and social media, such as Reddit and Twitter. These approaches are less effective when applied to conversations on live-streaming platforms, such as Twitch and YouTube Live, as each comment is only visible for a limited time and lacks a thread structure that establishes its relationship with other comments. In this work, we share the first NLP study dedicated to detecting norm violations in conversations on live-streaming platforms. We define norm violation categories in live-stream chats and annotate 4,583 moderated comments from Twitch. We articulate several facets of live-stream data that differ from other forums, and demonstrate that existing models perform poorly in this setting. By conducting a user study, we identify the informational context humans use in live-stream moderation, and train models leveraging context to identify norm violations. Our results show that appropriate contextual information can boost moderation performance by 35%.",
+  },
+  {
+    venue: "EMNLP 2023",
+    title:
+      "Temporal Knowledge Graph Forecasting Without Knowledge Using In-Context Learning",
+    link: "https://arxiv.org/abs/2305.10613",
+    authors: [
+      "Dong-Ho Lee∗",
+      "Kian Ahrabian∗",
+      "Woojeong Jin",
+      "Fred Morstatter",
+      "Jay Pujara",
+    ],
+    abstract:
+      "Temporal knowledge graph (TKG) forecasting benchmarks challenge models to predict future facts using knowledge of past facts. In this paper, we apply large language models (LLMs) to these benchmarks using in-context learning (ICL). We investigate whether and to what extent LLMs can be used for TKG forecasting, especially without any fine-tuning or explicit modules for capturing structural and temporal information. For our experiments, we present a framework that converts relevant historical facts into prompts and generates ranked predictions using token probabilities. Surprisingly, we observe that LLMs, out-of-the-box, perform on par with state-of-the-art TKG models carefully designed and trained for TKG forecasting. Our extensive evaluation presents performances across several models and datasets with different characteristics, compares alternative heuristics for preparing contextual information, and contrasts to prominent TKG methods and simple frequency and recency baselines. We also discover that using numerical indices instead of entity/relation names, i.e., hiding semantic information, does not significantly affect the performance (±0.4% Hit@1). This shows that prior semantic knowledge is unnecessary; instead, LLMs can leverage the existing patterns in the context to achieve such performance. Our analysis also reveals that ICL enables LLMs to learn irregular patterns from the historical context, going beyond simple predictions based on common or recent information.",
+  },
+  {
     venue: "ACL 2023",
     title:
       "Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation",
@@ -109,24 +142,6 @@ export default [
       "Recent directions for offensive language detection are hierarchical modeling, identifying the type and the target of offensive language, and interpretability with offensive span annotation and prediction. These improvements are focused on English and do not transfer well to other languages because of cultural and linguistic differences. In this paper, we present the Korean Offensive Language Dataset (KOLD) comprising 40,429 comments, which are annotated hierarchically with the type and the target of offensive language, accompanied by annotations of the corresponding text spans. We collect the comments from NAVER news and YouTube platform and provide the titles of the articles and videos as the context information for the annotation process. We use these annotated comments as training data for Korean BERT and RoBERTa models and find that they are effective at offensiveness detection, target classification, and target span detection while having room for improvement for target group classification and offensive span detection. We discover that the target group distribution differs drastically from the existing English datasets, and observe that providing the context information improves the model performance in offensiveness detection (+0.3), target classification (+1.5), and target group classification (+13.1). We publicly release the dataset and baseline models.",
     link: "https://aclanthology.org/2022.emnlp-main.744.pdf",
   },
-  {
-    venue: "EMNLP 2022 workshop",
-    title: "Analyzing Norm Violations in Real-Time Live-Streaming Chat",
-    link: "https://arxiv.org/abs/2305.10731",
-    authors: [
-      "Jihyung Moon*",
-      "Dong-Ho Lee*",
-      "Hyundong Cho",
-      "Woojeong Jin",
-      "Chan Young Park",
-      "Minwoo Kim",
-      "Jay Pujara",
-      "Sungjoon Park",
-    ],
-    abstract:
-      "Toxic language, such as hate speech, can deter users from participating in online communities and enjoying popular platforms. Previous approaches to detecting toxic language and norm violations have been primarily concerned with conversations from online forums and social media, such as Reddit and Twitter. These approaches are less effective when applied to conversations on live-streaming platforms, such as Twitch and YouTube Live, as each comment is only visible for a limited time and lacks a thread structure that establishes its relationship with other comments. In this work, we share the first NLP study dedicated to detecting norm violations in conversations on live-streaming platforms. We define norm violation categories in live-stream chats and annotate 4,583 moderated comments from Twitch. We articulate several facets of live-stream data that differ from other forums, and demonstrate that existing models perform poorly in this setting. By conducting a user study, we identify the informational context humans use in live-stream moderation, and train models leveraging context to identify norm violations. Our results show that appropriate contextual information can boost moderation performance by 35%.",
-  },
-
   {
     venue: "Big Bench",
     title:
