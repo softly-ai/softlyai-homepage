@@ -7,6 +7,7 @@ import { siteConfig } from "@/config/site";
 
 import { cn } from "@/lib/utils";
 
+import { Analytics } from "@/components/analytics";
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
@@ -27,6 +28,9 @@ export const metadata: Metadata = {
     "AI",
     "Chatbot API",
     "AI Search API",
+    "Finance GPT",
+    "AI LookUp",
+    "AI Chat API",
   ],
   openGraph: {
     type: "website",
@@ -54,6 +58,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
+      <head />
       <body
         className={cn(
           inter.className,
@@ -64,6 +69,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <TailwindIndicator />
+        <Analytics />
       </body>
     </html>
   );
