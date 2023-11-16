@@ -14,7 +14,7 @@ export function CTA({ ctaText, buttonText, url, external }: CTAProps) {
   return (
     <section className="bg-black">
       <FadeIn className="container flex flex-col items-center justify-center gap-8 py-20">
-        <h2 className="text-xl font-semibold text-white desktop:text-2xl">
+        <h2 className="text-center text-xl font-semibold text-white desktop:text-2xl">
           {ctaText}
         </h2>
         <Button className="text-base font-semibold" asChild>
