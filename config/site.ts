@@ -51,7 +51,7 @@ export const navConfig: SiteConfig = {
           external: true,
         },
         {
-          title: "Publication",
+          title: "Publications",
           href: "/publications",
         },
         {
