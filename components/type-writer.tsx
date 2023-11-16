@@ -46,11 +46,11 @@ export function TypeWriter({
     <div ref={sectionRef}>
       {startAnimation && (
         <TypeAnimation
-          splitter={role === "USER" ? undefined : (str) => str.split(/(?= )/)}
+          // splitter={role === "USER" ? undefined : (str) => str.split(/(?= )/)}
           sequence={[text, onComplete ? onComplete : text]}
           speed={{
             type: "keyStrokeDelayInMs",
-            value: role === "USER" ? 30 : 150,
+            value: role === "USER" ? 20 : 40,
           }}
           wrapper="p"
           cursor={false}
