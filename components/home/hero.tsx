@@ -18,8 +18,8 @@ export function HomepageHero(props: HomepageHeroProps) {
             delay={0.15}
           >
             <p className="text-sm leading-[14px] text-zinc-300">
-              1.5 better than <span className="text-yellow-300/90">OpenAI</span>{" "}
-              !
+              x 1.5 better than{" "}
+              <span className="text-yellow-300/90">OpenAI</span> !
             </p>
           </FadeIn>
           <FadeIn
