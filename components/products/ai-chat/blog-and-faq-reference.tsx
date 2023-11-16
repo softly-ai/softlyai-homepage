@@ -29,7 +29,7 @@ export function BlogAndFAQReference(props: BlogAndFAQReferenceProps) {
 
   // When user scrolls and this component is in view,
   return (
-    <>
+    <div className="min-h-[420px] space-y-4">
       <UserChatBubble>
         <TypeWriter
           text="AI 챗봇이 고객 문의에 대해 정확하게 답변을 만들 수 있나요?"
@@ -39,6 +39,7 @@ export function BlogAndFAQReference(props: BlogAndFAQReferenceProps) {
       {userFirstComplete && (
         <SystemChatBubble>
           <TypeWriter
+            role="SYSTEM"
             text="네, 챗봇은 고객의 컨텐츠 마케팅을 위한 블로그 컨텐츠 및 다양한
             문서의 내용을 참조해서 답변하기 때문에 내 제품의 가치를 잘 이해하고
             그걸 기반으로 고객 문의에 답변할 수 있습니다."
@@ -67,6 +68,6 @@ export function BlogAndFAQReference(props: BlogAndFAQReferenceProps) {
           </p>
         </div>
       </div>
-    </>
+    </div>
   );
 }

@@ -6,13 +6,16 @@ import { TypeAnimation } from "react-type-animation";
 interface TypeWriterProps extends React.HTMLAttributes<HTMLSpanElement> {
   text: string;
   startOnScroll?: boolean; // New prop to control start on scroll behavior
+  role?: Role;
   onComplete?: () => void;
 }
 
+export type Role = "USER" | "SYSTEM";
 export function TypeWriter({
   text,
   className,
   onComplete,
+  role = "USER",
   startOnScroll = false,
 }: TypeWriterProps) {
   const [startAnimation, setStartAnimation] = useState(!startOnScroll); // Start animation immediately if not controlled by scroll
@@ -43,9 +46,12 @@ export function TypeWriter({
     <div ref={sectionRef}>
       {startAnimation && (
         <TypeAnimation
-          splitter={(str) => str.split(/(?= )/)}
+          splitter={role === "USER" ? undefined : (str) => str.split(/(?= )/)}
           sequence={[text, onComplete ? onComplete : text]}
-          speed={{ type: "keyStrokeDelayInMs", value: 110 }}
+          speed={{
+            type: "keyStrokeDelayInMs",
+            value: role === "USER" ? 30 : 150,
+          }}
           wrapper="p"
           cursor={false}
           className={className}
