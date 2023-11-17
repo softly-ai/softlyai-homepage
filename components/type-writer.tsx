@@ -50,7 +50,7 @@ export function TypeWriter({
           sequence={[text, onComplete ? onComplete : text]}
           speed={{
             type: "keyStrokeDelayInMs",
-            value: role === "USER" ? 20 : 40,
+            value: role === "USER" ? 40 : 20,
           }}
           wrapper="p"
           cursor={false}
