@@ -76,7 +76,7 @@ export function ProductDemo(props: ProductDemoProps) {
   const onSystemSecondComplete = () => {
     setTimeout(() => {
       setShowThirdSystemPrompt(true);
-    }, 2200);
+    }, 1200);
   };
 
   const onSystemThirdComplete = () => {
