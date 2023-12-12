@@ -20,10 +20,10 @@ export const navConfig: SiteConfig = {
       items: [
         {
           title: "AI.LookUp",
-          description: "Done with ctrl+F. Just Ask.",
-          comingSoon: true,
-          href: "",
-          disabled: true,
+          description:
+            "기업 분석 및 시장 동향 정보를 간편하게 정리해주는 AI 어시스턴트, AI LookUp을 사용하여 DART, 재무제표, 뉴스, 산업 리포트 등 다양한 문서에서 필요한 정보를 검색하세요.",
+          href: "/products/ai-lookup",
+          external: true,
         },
         {
           title: "AI.Chat API",
