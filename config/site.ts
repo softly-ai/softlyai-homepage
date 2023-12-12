@@ -77,7 +77,7 @@ export const ctaConfig = {
     external: true,
   },
   forInvestor: {
-    url: "https://forms.gle/hLsDG5Th2sQdJSrZA",
+    url: "/products/ai-lookup",
     external: true,
   },
   forCRM: {

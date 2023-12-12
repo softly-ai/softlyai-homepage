@@ -15,7 +15,6 @@ export function FeaturesBento({ header }: { header: string }) {
         <Product
           title="AI.LookUp"
           description="For Investors"
-          comingSoon
           url={ctaConfig.forInvestor.url}
           external
         />
