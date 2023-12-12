@@ -3,7 +3,7 @@ const nextConfig = {
   async rewrites() {
     return [
       {
-        source: "/products/ai-lookup",
+        source: "/ai-lookup",
         destination: "https://ai-lookup-softlyai.webflow.io/",
       },
     ];
