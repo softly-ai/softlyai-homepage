@@ -1,10 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  async rewrites() {
+  async redirects() {
     return [
       {
         source: "/ai-lookup",
-        destination: "https://ai-lookup-softlyai.webflow.io/",
+        destination: "https://ai-lookup.softly.ai",
+        permanent: true,
       },
     ];
   },
