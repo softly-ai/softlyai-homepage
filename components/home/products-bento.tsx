@@ -13,13 +13,13 @@ export function FeaturesBento({ header }: { header: string }) {
       </FadeIn>
       <FadeIn delay={0.3} className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
         <Product
-          title="AILookUp"
+          title="AI LookUp"
           description="For Investors"
           url={ctaConfig.forInvestor.url}
           external
         />
         <Product
-          title="AI.Chat API"
+          title="AI Chat API"
           description="For CRM Specialists"
           url={ctaConfig.forCRM.url}
         />
