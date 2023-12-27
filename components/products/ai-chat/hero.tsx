@@ -19,7 +19,7 @@ export function AIChatHero(props: AIChatHeroProps) {
         <div className="flex-1 space-y-7">
           <FadeIn noVertical delay={0.05}>
             <Badge className="!bg-[#1f1f21]/70 px-5 py-2.5 text-sm font-normal text-zinc-300 hover:bg-[#1f1f21]/70">
-              AI.Chat API
+              AI Chat API
             </Badge>
           </FadeIn>
           <FadeIn noVertical delay={0.15}>

@@ -14,7 +14,7 @@ export default function FooterNavigationItem({
       <Link
         href={href}
         target={external ? "_blank" : "_self"}
-        className="self-start px-4 py-2 text-base font-normal text-white hover:underline hover:underline-offset-2"
+        className="self-start px-4 py-2 text-base font-semibold capitalize text-white hover:underline hover:underline-offset-2"
       >
         {title}
       </Link>
@@ -22,7 +22,7 @@ export default function FooterNavigationItem({
   }
   return (
     <div className="flex flex-col items-start">
-      <p className="px-4 py-2 text-base font-semibold uppercase">{title}</p>
+      <p className="px-4 py-2 text-base font-semibold capitalize">{title}</p>
       {items.map((navItem, index) => (
         <Link
           key={index}

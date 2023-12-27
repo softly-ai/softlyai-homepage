@@ -117,7 +117,7 @@ export function CRMMeetingArrangement(props: CRMMeetingArrangementProps) {
           )}
         >
           <div className="inline-flex items-center gap-1.5 rounded-[2px] bg-zinc-800 px-1.5 py-0.5">
-            <Icons.file className="h-3 w-3" /> [SoftlyAI] AI.Chat API
+            <Icons.file className="h-3 w-3" /> [SoftlyAI] AI Chat API
             제품소개서.pdf
           </div>
           <div className="mt-3 w-full bg-use-case-crm bg-contain bg-center bg-no-repeat pt-[200px]" />
