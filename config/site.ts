@@ -1,5 +1,7 @@
 import { SiteConfig } from "@/types";
 
+import { objToQueryString } from "@/lib/utils";
+
 export const siteConfig = {
   name: "SoftlyAI",
   description:
@@ -10,6 +12,24 @@ export const siteConfig = {
     facebook: "https://www.facebook.com/SoftlyAI",
     linkedin: "https://www.linkedin.com/company/softly-ai/",
     blog: "https://blog.softly.ai/",
+  },
+};
+
+export const utmConfig = {
+  nav: {
+    utm_source: "homepage",
+    utm_medium: "nav",
+    utm_campaign: "ai-lookup",
+  },
+  hero: {
+    utm_source: "homepage",
+    utm_medium: "hero",
+    utm_campaign: "ai-lookup",
+  },
+  productBento: {
+    utm_source: "homepage",
+    utm_medium: "product",
+    utm_campaign: "ai-lookup",
   },
 };
 
