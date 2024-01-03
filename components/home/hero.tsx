@@ -44,7 +44,7 @@ export function HomepageHero(props: HomepageHeroProps) {
               className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
-                href={ctaConfig.forInvestor.url}
+                href={`${ctaConfig.forInvestor.url}?utm_source=homepage&utm_medium=hero&utm_campaign=ai-lookup`}
                 target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
               >
                 For Investors{" "}
