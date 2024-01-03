@@ -31,6 +31,21 @@ export const utmConfig = {
     utm_medium: "product",
     utm_campaign: "ai-lookup",
   },
+  careers: {
+    utm_source: "homepage",
+    utm_medium: "banner",
+    utm_campaign: "careers",
+  },
+  blog: {
+    utm_source: "homepage",
+    utm_medium: "banner",
+    utm_campaign: "blog",
+  },
+  linkedIn: {
+    utm_source: "homepage",
+    utm_medium: "banner",
+    utm_campaign: "linkedin",
+  },
 };
 
 export const navConfig: SiteConfig = {
@@ -57,7 +72,7 @@ export const navConfig: SiteConfig = {
     },
     {
       title: "Careers",
-      href: "https://careers.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=careers",
+      href: "https://careers.softly.ai/" + objToQueryString(utmConfig.careers),
       external: true,
     },
     {
@@ -69,7 +84,7 @@ export const navConfig: SiteConfig = {
         },
         {
           title: "Blog",
-          href: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
+          href: "https://blog.softly.ai/" + objToQueryString(utmConfig.blog),
           external: true,
         },
         {
@@ -87,8 +102,9 @@ export const navConfig: SiteConfig = {
 
 export const socialConfig = {
   linkedin:
-    "https://www.linkedin.com/company/softly-ai/?utm_source=homepage&utm_medium=banner&utm_campaign=linkedin",
-  blog: "https://blog.softly.ai/?utm_source=homepage&utm_medium=banner&utm_campaign=blog",
+    "https://www.linkedin.com/company/softly-ai/" +
+    objToQueryString(utmConfig.linkedIn),
+  blog: "https://blog.softly.ai/" + objToQueryString(utmConfig.blog),
 };
 
 export const ctaConfig = {
