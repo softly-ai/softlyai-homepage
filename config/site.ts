@@ -42,7 +42,9 @@ export const navConfig: SiteConfig = {
           title: "AI LookUp",
           description:
             "기업 분석 및 시장 동향 정보를 간편하게 정리해주는 AI 어시스턴트, AI LookUp을 사용하여 DART, 재무제표, 뉴스, 산업 리포트 등 다양한 문서에서 필요한 정보를 검색하세요.",
-          href: "/ai-lookup",
+          href:
+            "https://ai-lookup.softly.ai/" +
+            objToQueryString(utmConfig.productBento),
           external: true,
         },
         {
