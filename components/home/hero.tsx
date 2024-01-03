@@ -47,7 +47,8 @@ export function HomepageHero(props: HomepageHeroProps) {
             >
               <Link
                 href={
-                  ctaConfig.forInvestor.url + objToQueryString(utmConfig.hero)
+                  ctaConfig.forInvestor.url +
+                  objToQueryString(utmConfig.aiLookup.hero)
                 }
                 target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
               >

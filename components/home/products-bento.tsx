@@ -18,7 +18,8 @@ export function FeaturesBento({ header }: { header: string }) {
           title="AI LookUp"
           description="For Investors"
           url={
-            ctaConfig.forInvestor.url + objToQueryString(utmConfig.productBento)
+            ctaConfig.forInvestor.url +
+            objToQueryString(utmConfig.aiLookup.productBento)
           }
           external
         />
