@@ -37,14 +37,7 @@ export default function concatNames(
 }
 
 export function objToQueryString(obj: { [key: string]: string }): string {
-  const qsItems = [];
+  const query = new URLSearchParams(obj);
 
-  for (const key in obj) {
-    if (obj.hasOwnProperty(key)) {
-      qsItems.push(
-        encodeURIComponent(key) + "=" + encodeURIComponent(obj[key]),
-      );
-    }
-  }
-  return "?" + qsItems.join("&");
+  return "?" + query.toString();
 }
