@@ -35,3 +35,16 @@ export default function concatNames(
   // Return the final HTML string
   return namesArr;
 }
+
+export function objToQueryString(obj: { [key: string]: string }): string {
+  const qsItems = [];
+
+  for (const key in obj) {
+    if (obj.hasOwnProperty(key)) {
+      qsItems.push(
+        encodeURIComponent(key) + "=" + encodeURIComponent(obj[key]),
+      );
+    }
+  }
+  return "?" + qsItems.join("&");
+}
