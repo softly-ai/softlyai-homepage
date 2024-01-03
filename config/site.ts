@@ -99,7 +99,7 @@ export const ctaConfig = {
     external: true,
   },
   forInvestor: {
-    url: "/ai-lookup",
+    url: "https://ai-lookup.softly.ai/",
     external: true,
   },
   forCRM: {

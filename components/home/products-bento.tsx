@@ -1,4 +1,6 @@
-import { ctaConfig } from "@/config/site";
+import { ctaConfig, utmConfig } from "@/config/site";
+
+import { objToQueryString } from "@/lib/utils";
 
 import { FadeIn } from "../animated/fade-in";
 import { Product } from "../product";
@@ -15,7 +17,9 @@ export function FeaturesBento({ header }: { header: string }) {
         <Product
           title="AI LookUp"
           description="For Investors"
-          url={ctaConfig.forInvestor.url}
+          url={
+            ctaConfig.forInvestor.url + objToQueryString(utmConfig.productBento)
+          }
           external
         />
         <Product

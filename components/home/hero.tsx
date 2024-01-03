@@ -1,6 +1,8 @@
 import Link from "next/link";
 
-import { ctaConfig } from "@/config/site";
+import { ctaConfig, utmConfig } from "@/config/site";
+
+import { objToQueryString } from "@/lib/utils";
 
 import { FadeIn } from "@/components/animated/fade-in";
 import { Button } from "@/components/ui/button";
@@ -44,7 +46,9 @@ export function HomepageHero(props: HomepageHeroProps) {
               className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
-                href={ctaConfig.forInvestor.url}
+                href={
+                  ctaConfig.forInvestor.url + objToQueryString(utmConfig.hero)
+                }
                 target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
               >
                 For Investors{" "}
