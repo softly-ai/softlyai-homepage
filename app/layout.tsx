@@ -17,6 +17,9 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   alternates: { canonical: "/" },
+  verification: {
+    google: siteConfig.verifications.google,
+  },
   title: {
     default: siteConfig.name,
     template: `%s - ${siteConfig.name}`,
