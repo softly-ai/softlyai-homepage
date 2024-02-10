@@ -11,6 +11,7 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/company/softly-ai/",
     blog: "https://blog.softly.ai/",
   },
+  verifications: { google: "7kPohPfODRH3_ioFrKzJTz0xM-qeERHFJ2XvtxWQj84" },
 };
 
 export const navConfig: SiteConfig = {
