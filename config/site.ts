@@ -71,9 +71,10 @@ export const socialConfig = {
 
 export const ctaConfig = {
   homepage: {
-    ctaText: "AI Chat API가 우리 회사에 적용되었을 때 모습이 궁금하신가요?",
+    ctaText:
+      "Clinic Coordinator API가 우리 회사에 적용되었을 때 모습이 궁금하신가요?",
     buttonText: "Start free trial",
-    url: "https://195cgp443hh.typeform.com/to/Gl4kaMrY",
+    url: "https://calendly.com/softly-ai/clinic-coordinator-api",
     external: true,
   },
   forInvestor: {
