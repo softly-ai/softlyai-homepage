@@ -15,6 +15,7 @@ import {
   Milestone,
   Pin,
   Send,
+  ShieldPlus,
   Verified,
   X,
 } from "lucide-react";
@@ -37,6 +38,7 @@ export const Icons = {
   chevronDown: ChevronDown,
   close: X,
   pin: Pin,
+  shield: ShieldPlus,
   logo: (props: LucideProps) => (
     <svg
       width="135"

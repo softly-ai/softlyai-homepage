@@ -23,20 +23,23 @@ export function FeatureCard({
   return (
     <article
       className={cn(
-        "bg-feature-card flex flex-col gap-6 rounded-[20px] border border-zinc-700 p-6 desktop:p-9",
+        "bg-feature-card flex items-start rounded-[20px] border border-zinc-700 p-6 desktop:p-9",
+        "flex flex-col space-x-0 space-y-8 md:flex-row md:space-x-8 md:space-y-0",
         className,
       )}
     >
-      <header className="flex flex-col items-start gap-3">
-        <div className="inline-flex items-center justify-center rounded-full border-[1.5px] border-zinc-800 bg-black/50 p-[18px]">
+      <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-b from-[#51504f] to-[#51504f]/[0.1]">
+        <div className=" relative flex  h-12 w-12 items-center justify-center overflow-hidden  rounded-[10px] bg-[#d9b2261f] shadow-inner ">
           <Icon className="h-6 w-6" />
         </div>
-        <h2 className="text-2xl font-semibold text-white">{value}</h2>
-      </header>
+      </div>
       <div>
-        <p className="min-h-[160px] break-keep text-sm leading-6 text-zinc-400">
-          {description}
-        </p>
+        <h2 className="mb-4 text-2xl font-semibold text-white">{value}</h2>
+        <div>
+          <p className="break-keep text-base leading-6 text-white/60 tablet:min-h-[100px] ">
+            {description}
+          </p>
+        </div>
       </div>
     </article>
   );
