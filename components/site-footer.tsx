@@ -10,8 +10,8 @@ export default function SiteFooter() {
         <div className="mb-6 h-[30px] border-b-[0.5px] border-b-zinc-600 tablet:h-[60px]" />
         <p className="text-sm font-normal text-zinc-300">
           회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
-          843-81-02613 | 주소: 서울 강남구 영동대로 417, 구글 스타트업 캠퍼스 |
-          연락처: contact@softly.ai
+          843-81-02613 | 주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운,
+          5층 C | 연락처: contact@softly.ai
         </p>
         <p className="text-sm font-normal text-zinc-300">
           2023 © SoftlyAI. All Rights Reserved
