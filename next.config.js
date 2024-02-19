@@ -7,6 +7,16 @@ const nextConfig = {
         destination: "/clinic-coordinator-api",
         permanent: true,
       },
+      {
+        source: "/solutions",
+        destination: "/clinic-coordinator-api",
+        permanent: true,
+      },
+      {
+        source: "/press",
+        destination: "/news",
+        permanent: true,
+      },
     ];
   },
 };
