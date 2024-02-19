@@ -56,8 +56,10 @@ export function HomepageHero(props: HomepageHeroProps) {
               className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
-                href={ctaConfig.forCRM.url}
-                target={ctaConfig.forCRM.external ? "_blank" : "_self"}
+                href={ctaConfig.clinicalCoordinator.url}
+                target={
+                  ctaConfig.clinicalCoordinator.external ? "_blank" : "_self"
+                }
               >
                 For CRM Specialists{" "}
                 <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
