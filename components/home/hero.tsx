@@ -53,7 +53,7 @@ export function HomepageHero(props: HomepageHeroProps) {
             </Button>
             <Button
               asChild
-              className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group min-w-[240px] gap-2  bg-zinc-800 text-base font-medium text-zinc-200 hover:gap-3 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
                 href={ctaConfig.clinicalCoordinator.url}
@@ -61,8 +61,8 @@ export function HomepageHero(props: HomepageHeroProps) {
                   ctaConfig.clinicalCoordinator.external ? "_blank" : "_self"
                 }
               >
-                For CRM Specialists{" "}
-                <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
+                For Healthcare Service Providers{" "}
+                <Icons.arrowRight className="h-4 w-4 text-zinc-400 transition-transform" />
               </Link>
             </Button>
           </FadeIn>
