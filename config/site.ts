@@ -80,8 +80,8 @@ export const ctaConfig = {
     url: "https://ai-lookup.softly.ai/",
     external: true,
   },
-  forCRM: {
-    url: "/ai-chat",
+  clinicalCoordinator: {
+    url: "/clinic-coordinator-api",
     external: false,
   },
   career: {

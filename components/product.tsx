@@ -33,7 +33,7 @@ export function Product({
         >
           <div
             className={`absolute left-0 top-0 -z-10 h-full w-full rounded-[20px] bg-contain bg-center bg-no-repeat ${
-              title === "AI LookUp"
+              title === "AILookUp"
                 ? "bg-[#C9C9C9]  bg-ailookup"
                 : "bg-[#151518] bg-aichat"
             }`}
