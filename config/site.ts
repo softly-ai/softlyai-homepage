@@ -20,17 +20,16 @@ export const navConfig: SiteConfig = {
       title: "Product",
       items: [
         {
-          title: "AI LookUp",
+          title: "AILookUp",
           description:
             "기업 분석 및 시장 동향 정보를 간편하게 정리해주는 AI 어시스턴트, AI LookUp을 사용하여 DART, 재무제표, 뉴스, 산업 리포트 등 다양한 문서에서 필요한 정보를 검색하세요.",
           href: "https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup",
           external: true,
         },
         {
-          title: "AI Chat API",
-          description:
-            "24/7 딜레이없이 고객을 응대하는 AI 챗봇을 통해 더 많은 구매 고객을 확보하세요.",
-          href: "/ai-chat",
+          title: "Clinic Coordinator API",
+          description: "온라인 의료 서비스를 위한 AI 코디네이터.",
+          href: "/clinic-coordinator-api",
         },
       ],
     },
