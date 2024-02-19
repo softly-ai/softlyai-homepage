@@ -41,13 +41,15 @@ export function HomepageHero(props: HomepageHeroProps) {
           >
             <Button
               asChild
-              className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group bg-zinc-800 px-8 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
-                href={`${ctaConfig.forInvestor.url}?utm_source=homepage&utm_medium=hero&utm_campaign=ai-lookup`}
-                target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
+                href={ctaConfig.clinicalCoordinator.url}
+                target={
+                  ctaConfig.clinicalCoordinator.external ? "_blank" : "_self"
+                }
               >
-                For Investors{" "}
+                For Healthcare Service Providers{" "}
                 <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
               </Link>
             </Button>
@@ -56,12 +58,10 @@ export function HomepageHero(props: HomepageHeroProps) {
               className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
             >
               <Link
-                href={ctaConfig.clinicalCoordinator.url}
-                target={
-                  ctaConfig.clinicalCoordinator.external ? "_blank" : "_self"
-                }
+                href={`${ctaConfig.forInvestor.url}?utm_source=homepage&utm_medium=hero&utm_campaign=ai-lookup`}
+                target={ctaConfig.forInvestor.external ? "_blank" : "_self"}
               >
-                For CRM Specialists{" "}
+                For Investors{" "}
                 <Icons.arrowRight className="h-4 w-4 translate-x-2  text-zinc-400 transition-transform group-hover:translate-x-3 group-active:translate-x-2.5" />
               </Link>
             </Button>
