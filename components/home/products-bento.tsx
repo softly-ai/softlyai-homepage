@@ -13,15 +13,15 @@ export function FeaturesBento({ header }: { header: string }) {
       </FadeIn>
       <FadeIn delay={0.3} className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
         <Product
+          title="Clinic Coordinator API"
+          description="For Healthcare Service Providers"
+          url={ctaConfig.clinicalCoordinator.url}
+        />
+        <Product
           title="AILookUp"
           description="For Investors"
           url={`${ctaConfig.forInvestor.url}?utm_source=homepage&utm_medium=product&utm_campaign=ai-lookup`}
           external
-        />
-        <Product
-          title="Clinic Coordinator API"
-          description="For Healthcare Service Providers"
-          url={ctaConfig.clinicalCoordinator.url}
         />
       </FadeIn>
     </>
