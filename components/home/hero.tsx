@@ -36,12 +36,12 @@ export function HomepageHero(props: HomepageHeroProps) {
             </p>
           </FadeIn>
           <FadeIn
-            className="button-box flex flex-col items-center justify-center gap-3 tablet:flex-row"
+            className="button-box flex flex-col items-center justify-center gap-3 "
             delay={0.5}
           >
             <Button
               asChild
-              className="group bg-zinc-800 px-8 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group w-full bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 sm:w-[380px] desktop:text-lg"
             >
               <Link
                 href={ctaConfig.clinicalCoordinator.url}
@@ -55,7 +55,7 @@ export function HomepageHero(props: HomepageHeroProps) {
             </Button>
             <Button
               asChild
-              className="group w-[240px] bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 desktop:text-lg"
+              className="group w-full bg-zinc-800 text-base font-medium text-zinc-200 hover:bg-zinc-800/80 sm:w-[380px] desktop:text-lg"
             >
               <Link
                 href={`${ctaConfig.forInvestor.url}?utm_source=homepage&utm_medium=hero&utm_campaign=ai-lookup`}

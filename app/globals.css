@@ -98,8 +98,8 @@
 .bg-feature-card {
   background: radial-gradient(
       86.29% 44.87% at 50% 99.88%,
-      rgba(217, 178, 38, 0.12) 0%,
-      rgba(81, 80, 79, 0) 100%
+      #d9b2261f 0%,
+      #51504f00 100%
     ),
     rgba(0, 0, 0, 0.5);
 }
