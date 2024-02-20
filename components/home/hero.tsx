@@ -12,7 +12,7 @@ export function HomepageHero(props: HomepageHeroProps) {
   return (
     <section className="bg-homepage-hero bg-cover bg-center">
       <FadeIn noVertical>
-        <div className="container space-y-11 py-40 text-center desktop:space-y-14 desktop:py-[245px]">
+        <div className="container space-y-11 py-40 text-center desktop:space-y-14 desktop:py-[140px]">
           <FadeIn
             className="inline-flex rounded-full border border-zinc-800/50 bg-zinc-900/70 px-5 py-2.5 "
             delay={0.15}

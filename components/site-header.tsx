@@ -7,10 +7,10 @@ import { Icons } from "@/components/ui/icons";
 
 export default function SiteHeader() {
   return (
-    <div className="fixed top-0 z-50 w-full bg-black">
-      <div className="container flex items-center justify-between px-6 py-4 desktop:gap-10">
+    <div className="absolute top-0 z-50 h-[72px] w-full bg-black">
+      <div className="container flex h-full items-center justify-between px-6 desktop:gap-10">
         <Link href="/">
-          <Icons.logo className="h-[25px] w-[127px]" />
+          <Icons.logo className="w-[127px]" />
         </Link>
         <MainNav items={navConfig.mainNav} />
       </div>

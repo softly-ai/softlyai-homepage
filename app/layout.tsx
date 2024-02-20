@@ -65,11 +65,11 @@ export default function RootLayout({
       <body
         className={cn(
           inter.className,
-          "flex min-h-screen flex-col bg-[#131315] antialiased",
+          "relative flex min-h-screen flex-col bg-[#131315] antialiased",
         )}
       >
         <SiteHeader />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 pt-[72px]">{children}</main>
         <SiteFooter />
         <TailwindIndicator />
         <Analytics />
