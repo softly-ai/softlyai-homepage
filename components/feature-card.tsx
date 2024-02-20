@@ -28,8 +28,8 @@ export function FeatureCard({
         className,
       )}
     >
-      <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-b from-[#51504f] to-[#51504f]/[0.1]">
-        <div className=" relative flex  h-12 w-12 items-center justify-center overflow-hidden  rounded-[10px] bg-[#d9b2261f] shadow-inner ">
+      <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-b from-[#51504f] to-[#242424]/[0.1]">
+        <div className=" relative flex  h-12 w-12 items-center justify-center overflow-hidden  rounded-[10px] bg-[#2525251f] shadow-inner ">
           <Icon className="h-6 w-6" />
         </div>
       </div>
