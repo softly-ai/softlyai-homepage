@@ -73,7 +73,7 @@ export const ctaConfig = {
   homepage: {
     ctaText:
       "Clinic Coordinator API가 우리 회사에 적용되었을 때 모습이 궁금하신가요?",
-    buttonText: "Start free trial",
+    buttonText: "Request a demo",
     url: "https://calendly.com/softly-ai/clinic-coordinator-api",
     external: true,
   },

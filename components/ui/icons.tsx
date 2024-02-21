@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   ArrowUpRight,
+  Brain,
   Check,
   ChevronDown,
   File,
@@ -13,6 +14,7 @@ import {
   LucideProps,
   Menu,
   Milestone,
+  PawPrint,
   Pin,
   Send,
   ShieldPlus,
@@ -22,7 +24,10 @@ import {
 
 export const Icons = {
   link: Link,
+  brain: Brain,
+  paw: PawPrint,
   check: Check,
+  chart: LineChart,
   spinner: Loader,
   arrowRight: ArrowRight,
   file: File,

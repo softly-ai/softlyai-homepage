@@ -56,6 +56,7 @@ module.exports = {
           foreground: "hsl(var(--card-foreground))",
         },
       },
+      aspectRatio: { "1": "1" },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
