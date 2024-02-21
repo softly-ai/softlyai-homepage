@@ -221,3 +221,28 @@
   position: absolute;
   width: 95%;
 }
+
+.techbenefit-icon-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    45deg,
+    hsla(0, 0%, 100%, 0.2) -6.28%,
+    hsla(0, 0%, 100%, 0.4) 9.84%,
+    #fff 38.59%,
+    hsla(0, 0%, 100%, 0.4) 66.93%,
+    hsla(0, 0%, 100%, 0) 122.67%
+  );
+  -webkit-mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  mask:
+    linear-gradient(#000, #000) content-box,
+    linear-gradient(#000, #000);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.5;
+}
