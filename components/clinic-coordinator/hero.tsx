@@ -27,7 +27,7 @@ export function ClinicCoordinatorHero(props: ClinicCoordinatorHeroProps) {
             디지털 헬스케어 서비스를 위한 AI 병원코디네이터
           </p>
         </div>
-        <div className="button-group z-50 mt-[60px] text-center">
+        <div className="button-group z-30 mt-[60px] text-center">
           <Button
             size="lg"
             className="h-auto rounded-full px-7 py-4 text-xl font-semibold"
@@ -37,6 +37,40 @@ export function ClinicCoordinatorHero(props: ClinicCoordinatorHeroProps) {
               {ctaConfigV2.homepage.label}
             </Link>
           </Button>
+        </div>
+      </div>
+      <div className="container mt-20 grid w-full tablet:grid-cols-11">
+        <div className="col-span-3 hidden text-right tablet:flex tablet:flex-col tablet:justify-center tablet:gap-[120px]">
+          <div className="feature border-t border-t-[#e7e5e4]">
+            <p className="py-4 text-[28px] font-bold tracking-tight text-muted-foreground">
+              진단서 작성
+            </p>
+          </div>
+          <div className="feature border-t border-t-[#e7e5e4]">
+            <p className="py-4 text-[28px] font-bold tracking-tight text-muted-foreground">
+              가장 적합한 의료 서비스 연결
+            </p>
+          </div>
+          <div className="feature border-t border-t-[#e7e5e4]">
+            <p className="py-4 text-[28px] font-bold tracking-tight text-muted-foreground">
+              의료 서비스 문의 응대 및 상담
+            </p>
+          </div>
+        </div>
+        <div className="col-span-full tablet:col-span-5">
+          <div className="mx-auto h-[600px] w-[340px] bg-red-300"></div>
+        </div>
+        <div className="col-span-3 hidden text-left tablet:flex tablet:flex-col tablet:justify-center tablet:gap-[120px]">
+          <div className="feature border-t border-t-[#e7e5e4]">
+            <p className="py-4 text-[28px] font-bold tracking-tight text-muted-foreground">
+              진료예약
+            </p>
+          </div>
+          <div className="feature border-t border-t-[#e7e5e4]">
+            <p className="py-4 text-[28px] font-bold tracking-tight text-muted-foreground">
+              24/7 상시 대응
+            </p>
+          </div>
         </div>
       </div>
     </section>
