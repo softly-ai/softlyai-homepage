@@ -24,7 +24,7 @@ export default function SiteFooter() {
               </Link>
             </div>
           </div>
-          <div className="flex flex-wrap gap-6">
+          <div className="grid grid-cols-2 gap-6 tablet:grid-cols-3">
             {navConfig.mainNav.map((nav) =>
               nav.href ? (
                 <Link

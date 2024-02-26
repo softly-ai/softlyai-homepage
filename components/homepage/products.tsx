@@ -13,7 +13,7 @@ export function Products(props: ProductsProps) {
             Meet Our Products
           </h2>
         </header>
-        <ul className="grid w-full grid-cols-1 gap-6 tablet:grid-cols-2">
+        <ul className="my-12 grid w-full grid-cols-1 gap-6 tablet:grid-cols-2">
           <li>
             <ProductBento
               {...ctaConfigV2.products.aiClinicCoordinator}

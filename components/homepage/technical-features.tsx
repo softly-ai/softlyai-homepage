@@ -13,7 +13,7 @@ export function TechnicalFeatures(props: TechnicalFeaturesProps) {
             Technical Features
           </h2>
         </header>
-        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
+        <div className="my-12 grid grid-cols-1 gap-6 tablet:grid-cols-2">
           {features.map((feature, index) => (
             <Feature key={feature.value} {...feature} />
           ))}
