@@ -9,13 +9,13 @@ interface ValuesProps {}
 
 export function Values(props: ValuesProps) {
   return (
-    <FadeIn className="container space-y-12 py-[100px] desktop:space-y-20 desktop:py-[140px]">
+    <FadeIn className="container space-y-12 border-t py-[100px] desktop:space-y-20 desktop:py-[140px]">
       <FadeIn>
-        <h2 className="text-center text-3xl font-semibold text-zinc-300 desktop:text-[40px]">
+        <h2 className="my-12 text-center text-3xl font-bold desktop:text-[52px]">
           Our Values
         </h2>
       </FadeIn>
-      <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2 desktop:grid-cols-3">
+      <div className="grid grid-cols-1 gap-6 py-12 tablet:grid-cols-2 desktop:grid-cols-3">
         {value.map((value, index) => (
           <FadeIn
             delay={0.05 * index}
