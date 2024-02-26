@@ -43,7 +43,6 @@ export default [
       "Gyuwan Kim",
       "Junhee Cho",
       "Kihyo Park",
-      "Gyutae Kim",
       "Minjoon Seo",
       "Alice Oh",
     ],
