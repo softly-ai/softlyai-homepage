@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   ArrowUpRight,
+  Award,
   Brain,
   Check,
   ChevronDown,
@@ -23,6 +24,7 @@ import {
 } from "lucide-react";
 
 export const Icons = {
+  award: Award,
   link: Link,
   brain: Brain,
   paw: PawPrint,

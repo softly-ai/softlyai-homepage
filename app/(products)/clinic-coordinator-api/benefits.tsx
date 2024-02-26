@@ -3,7 +3,6 @@ import { cn } from "@/lib/utils";
 import { FadeIn } from "@/components/animated/fade-in";
 import { Spacer } from "@/components/spacer";
 
-import { Benefit } from "./benefit";
 import { BentoCard } from "./bento-card";
 import { Section } from "./section";
 

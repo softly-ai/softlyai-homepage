@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
 
-import { Button } from "../ui/button";
+import { Button } from "@/components/ui/button";
 
 interface ClinicCoordinatorHeroProps {}
 
