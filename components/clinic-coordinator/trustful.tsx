@@ -19,7 +19,7 @@ const fixtures = [
 
 export function Trustful(props: TrustfulProps) {
   return (
-    <section className="bg-[rgba(250,250,250,0.98)] py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
+    <section className="py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
       <div className="container flex flex-col items-center">
         <header>
           <h2 className="my-12 text-3xl font-bold tracking-tighter tablet:text-5xl">
