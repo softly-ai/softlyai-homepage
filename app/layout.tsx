@@ -65,12 +65,12 @@ export default function RootLayout({
         className={cn(
           GeistSans.variable,
           GeistMono.variable,
-          "font-sans antialiased",
+          "bg-white font-sans antialiased",
         )}
       >
         <SiteHeader />
-        <main className="flex-1 pt-[72px]">{children}</main>
-        <SiteFooter />
+        {/* <main className="flex-1">{children}</main> */}
+        {/* <SiteFooter /> */}
         <TailwindIndicator />
         <Analytics />
       </body>

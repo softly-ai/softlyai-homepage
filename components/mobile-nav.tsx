@@ -61,7 +61,7 @@ export function MobileNav({ items }: MobileNavProps) {
         ></div>
       </button>
       {isOpen && (
-        <nav className="container absolute left-0 top-16  min-h-[calc(100dvh_-_64px)] w-full space-y-2 bg-gradient-to-b from-[#fafafa] to-white py-4">
+        <nav className="container absolute left-0 top-16  min-h-[calc(100dvh_-_64px)] w-full space-y-2 bg-gradient-to-b from-white to-[#fafafa] py-4">
           <Button size="lg" asChild className="w-full font-bold">
             <Link href="#">Request a demo</Link>
           </Button>
