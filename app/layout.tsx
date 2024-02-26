@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     "Chatbot API",
     "AI Search API",
     "Finance GPT",
-    "AI LookUp",
-    "AI Chat API",
+    "AILookUp",
+    "AI Clinic Coordinator",
   ],
   openGraph: {
     type: "website",
