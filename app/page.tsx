@@ -6,10 +6,10 @@ import { TrustedBy } from "@/components/home/trusted-by";
 export default function Home() {
   return (
     <>
-      <HomepageHero />
+      {/* <HomepageHero />
       <SoftlyProducts />
       <TrustedBy />
-      <TechnicalFeatures />
+      <TechnicalFeatures /> */}
     </>
   );
 }

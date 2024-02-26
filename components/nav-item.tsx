@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 
 type NavigationItemProps = NavItemsWithDetail & { onClick?: () => void };
+
 export default function NavigationItem({
   title,
   href,
@@ -20,29 +21,23 @@ export default function NavigationItem({
       href={href}
       target={external ? "_blank" : "_self"}
       className={cn(
-        "flex w-full flex-col rounded-md p-3 hover:bg-black",
+        "flex w-full flex-col gap-2 rounded-md border bg-secondary p-4 [&:not(:first-child)]:mt-2",
         disabled && "pointer-events-none",
       )}
       onClick={onClick}
     >
-      <div className="flex gap-1">
-        <p
-          className={cn(
-            "text-sm font-medium",
-            disabled ? "text-zinc-500" : "text-white",
-          )}
-        >
-          {title}
-        </p>
+      <div className="flex items-center gap-4">
+        <p className="text-base font-medium">{title}</p>
         {comingSoon && (
-          <Badge className="rounded-[6px] border-[1px] border-zinc-600 bg-zinc-800 px-2 text-zinc-400">
-            출시예정
+          <Badge
+            variant="outline"
+            className="rounded-sm bg-muted text-xs text-muted-foreground"
+          >
+            BETA
           </Badge>
         )}
       </div>
-      {description && (
-        <p className="mt-1 text-sm text-zinc-500">{description}</p>
-      )}
+      {description && <p className="text-balance text-xs">{description}</p>}
     </Link>
   );
 }
