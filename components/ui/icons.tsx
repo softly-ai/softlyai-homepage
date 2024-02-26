@@ -17,7 +17,7 @@ import {
   PawPrint,
   Pin,
   Send,
-  ShieldPlus,
+  ShieldCheck,
   Verified,
   X,
 } from "lucide-react";
@@ -43,7 +43,7 @@ export const Icons = {
   chevronDown: ChevronDown,
   close: X,
   pin: Pin,
-  shield: ShieldPlus,
+  shield: ShieldCheck,
   logo: (props: LucideProps) => (
     <svg
       {...props}

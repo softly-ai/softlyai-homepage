@@ -6,7 +6,7 @@ interface ProductsProps {}
 
 export function Products(props: ProductsProps) {
   return (
-    <section className="py-12 tablet:py-20">
+    <section className="py-12 pb-[120px] tablet:py-20 tablet:pb-[140px]">
       <div className="container flex flex-col items-center">
         <header>
           <h2 className="my-12 text-3xl font-bold tracking-tighter tablet:text-5xl">
