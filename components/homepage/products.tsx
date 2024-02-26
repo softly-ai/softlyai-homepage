@@ -43,7 +43,7 @@ interface BentoProps {
 function ProductBento({ imgSrc, label, forWhom, href, external }: BentoProps) {
   return (
     <Link href={href} target={external ? "_blank" : "_parent"}>
-      <div className="relative flex max-h-[280px] w-full flex-col overflow-hidden rounded-xl border transition hover:shadow-[0_0_60px_-15px_hsla(219,91%,60%,0.2)] tablet:max-h-[400px] tablet:rounded-3xl">
+      <div className="relative flex max-h-[280px] w-full flex-col overflow-hidden rounded-xl border transition tablet:max-h-[400px] tablet:rounded-3xl">
         {imgSrc && (
           <div className="relative aspect-1 h-full w-full">
             <div
