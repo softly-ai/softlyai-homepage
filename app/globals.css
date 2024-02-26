@@ -201,3 +201,17 @@
   mask-composite: exclude;
   opacity: 0.6;
 }
+
+.gradients_glowConic {
+  background: conic-gradient(
+    from 180deg at 50% 50%,
+    #2a8af6 0deg,
+    #a853ba 180deg,
+    #e92a67 1turn
+  );
+}
+.gradients_glow {
+  mix-blend-mode: normal;
+  filter: blur(75px);
+  will-change: filter;
+}
