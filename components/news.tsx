@@ -11,20 +11,20 @@ interface NewsProps {
 export function News({ publishedAt, title, link }: NewsProps) {
   return (
     <article className="space-y-4 py-6">
-      <span className="text-sm leading-6 text-zinc-300 desktop:text-base">
+      <span className="text-sm leading-6 text-muted-foreground desktop:text-base">
         {publishedAt}
       </span>
-      <h2 className="break-keep text-lg font-semibold text-white desktop:text-2xl">
+      <h2 className="break-keep text-lg font-semibold text-card-foreground desktop:text-[22px]">
         {title}
       </h2>
       <Link
         href={link}
         rel="noreferrer"
         target="_blank"
-        className="group inline-flex py-2 text-sm text-yellow-200 hover:underline desktop:text-base"
+        className="group inline-flex py-2 text-sm text-primary-foreground hover:underline desktop:text-base"
       >
         더보기{" "}
-        <Icons.arrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+        <Icons.arrowUpRight className="h-4 w-4 text-primary-foreground transition-transform group-hover:translate-x-1" />
       </Link>
     </article>
   );

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-black text-white ">
+      <section>
         <FadeIn
           noVertical
           className="container space-y-4 pb-[80px] pt-[120px] desktop:pb-[120px] desktop:pt-[160px]"
@@ -23,21 +23,23 @@ export default function Page() {
             </h2>
           </FadeIn>
           <FadeIn noVertical delay={0.04}>
-            <p className="text-sm leading-6 text-zinc-100 desktop:text-base">
+            <p className="text-sm leading-6 desktop:text-base">
               SoftlyAI의 최신 소식을 확인해보세요.
             </p>
           </FadeIn>
         </FadeIn>
       </section>
-      <section className="container grid grid-cols-1 gap-y-6 py-10 tablet:grid-cols-2 tablet:gap-x-20 desktop:grid-cols-3 desktop:gap-x-20 desktop:gap-y-12 desktop:py-20">
-        {news.map((newsItem, index) => (
-          <FadeIn
-            delay={(index + 1) * 0.05}
-            key={newsItem.title.replace(/\s+/g, "-").toLowerCase()}
-          >
-            <News {...newsItem} />
-          </FadeIn>
-        ))}
+      <section className="border-t  py-10  desktop:py-20">
+        <div className="container grid grid-cols-1 gap-y-6 tablet:grid-cols-2 tablet:gap-x-20 desktop:grid-cols-3 desktop:gap-x-20 desktop:gap-y-12">
+          {news.map((newsItem, index) => (
+            <FadeIn
+              delay={(index + 1) * 0.05}
+              key={newsItem.title.replace(/\s+/g, "-").toLowerCase()}
+            >
+              <News {...newsItem} />
+            </FadeIn>
+          ))}
+        </div>
       </section>
     </>
   );
