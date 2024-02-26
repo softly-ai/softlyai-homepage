@@ -1,7 +1,7 @@
 import { ctaConfig, siteConfig } from "@/config/site";
 
 import { FadeIn } from "../animated/fade-in";
-import { Product } from "../product";
+import { Product } from "../homepage/product";
 
 export function FeaturesBento({ header }: { header: string }) {
   return (

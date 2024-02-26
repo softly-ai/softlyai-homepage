@@ -23,10 +23,10 @@ export function HomepageHero(props: HomepageHeroProps) {
             custom AI
           </p>
         </div>
-        <div className="button-group mt-[60px] space-y-2 text-center tablet:space-x-2">
+        <div className="button-group mt-[60px] grid gap-2 text-center tablet:grid-cols-2">
           <Link
             href="/ai-clinic-coordinator"
-            className="group inline-flex items-center rounded-md border border-input bg-background px-5 py-2 text-sm font-medium text-card-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground tablet:text-base"
+            className="group inline-flex items-center self-start rounded-md border border-input bg-background px-5 py-2 text-sm font-medium text-card-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground tablet:text-base"
           >
             For Healthcare Providers
             <Icons.arrowRight className="h-3 w-3 translate-x-2 text-[#666666] transition-transform group-hover:translate-x-3 tablet:h-4 tablet:w-4" />
@@ -34,7 +34,7 @@ export function HomepageHero(props: HomepageHeroProps) {
           <Link
             href="https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup"
             target="_blank"
-            className="group inline-flex items-center rounded-md border border-input bg-background px-5 py-2 text-sm font-medium text-card-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground tablet:text-base"
+            className="group inline-flex items-center self-start rounded-md border border-input bg-background px-5 py-2 text-sm font-medium text-card-foreground shadow-sm transition-colors hover:bg-accent hover:text-accent-foreground tablet:text-base"
           >
             For Finance Professionals
             <Icons.arrowRight className="h-3 w-3 translate-x-2 text-[#666666] transition-transform group-hover:translate-x-3 tablet:h-4 tablet:w-4" />
