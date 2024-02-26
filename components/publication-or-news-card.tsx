@@ -8,12 +8,14 @@ export function PublicationOrNewsCard({
   title,
 }: PublicationOrNewsCardProps) {
   return (
-    <article className="flex h-full min-h-[212px] flex-col gap-4 rounded-md bg-black/50 p-6 desktop:p-9">
+    <article className="flex h-full min-h-[212px] flex-col gap-4 rounded-md bg-white p-6 desktop:p-9">
       <header>
-        <span className="text-sm text-zinc-300">{meta}</span>
+        <span className="text-sm text-muted-foreground">{meta}</span>
       </header>
       <div>
-        <h2 className="break-keep text-lg font-semibold text-white">{title}</h2>
+        <h2 className="text-balance break-keep text-lg font-semibold text-card-foreground">
+          {title}
+        </h2>
       </div>
     </article>
   );

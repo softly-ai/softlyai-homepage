@@ -73,6 +73,12 @@ export const ctaConfigV2 = {
       external: true,
     },
   },
+  career: {
+    ctaText: "We are always looking for people to join our team",
+    buttonText: "View Careers",
+    href: "https://careers.softly.ai/",
+    external: true,
+  },
 };
 
 export const socialConfig = {

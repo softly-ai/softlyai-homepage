@@ -21,18 +21,18 @@ export function ValueCard({
   return (
     <article
       className={cn(
-        "flex h-full flex-col gap-6 rounded-[20px] border border-zinc-700 p-6 desktop:p-9",
+        "flex h-full flex-col gap-6 rounded-[20px] border-2 p-6 desktop:p-9",
         className,
       )}
     >
       <header className="flex flex-col items-start gap-3">
-        <div className="inline-flex items-center justify-center rounded-full bg-black/50 p-[18px]">
+        <div className="inline-flex items-center justify-center rounded-xl border-2 bg-white p-3.5">
           <Icon className="h-6 w-6" />
         </div>
-        <h2 className="text-2xl font-semibold text-white">{value}</h2>
+        <h2 className="text-3xl font-semibold text-card-foreground">{value}</h2>
       </header>
       <div>
-        <p className="break-keep text-sm text-zinc-100 desktop:text-base">
+        <p className="text-pretty break-keep text-sm text-card-foreground desktop:text-base">
           {description}
         </p>
       </div>
