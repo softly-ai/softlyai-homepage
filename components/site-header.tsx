@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useMotionValueEvent, useScroll } from "framer-motion";
 
-import { ctaConfigV2, navConfigV2 } from "@/config/site";
+import { ctaConfigV2, navConfig } from "@/config/site";
 
 import { cn } from "@/lib/utils";
 
@@ -33,11 +33,8 @@ export default function SiteHeader() {
       )}
     >
       <div className="container flex items-center justify-between">
-        <MainNav className="flex-1" items={navConfigV2.mainNav} />
-        <MobileNav
-          className="block tablet:hidden"
-          items={navConfigV2.mainNav}
-        />
+        <MainNav className="flex-1" items={navConfig.mainNav} />
+        <MobileNav className="block tablet:hidden" items={navConfig.mainNav} />
         <Button
           className="hidden rounded-full px-5 py-2.5 font-semibold tablet:block"
           asChild
