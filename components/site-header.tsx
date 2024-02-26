@@ -4,12 +4,13 @@ import { useState } from "react";
 import Link from "next/link";
 import { useMotionValueEvent, useScroll } from "framer-motion";
 
-import { navConfig, navConfigV2 } from "@/config/site";
+import { ctaConfigV2, navConfigV2 } from "@/config/site";
 
 import { cn } from "@/lib/utils";
 
-import { Icons } from "@/components/ui/icons";
+import { Button } from "@/components/ui/button";
 
+import { MainNav } from "./main-nav";
 import { MobileNav } from "./mobile-nav";
 
 export default function SiteHeader() {
@@ -32,31 +33,20 @@ export default function SiteHeader() {
       )}
     >
       <div className="container flex items-center justify-between">
-        <Link href="/">
-          <Icons.logo className="w-[124px]" />
-        </Link>
-        <MobileNav items={navConfigV2.mainNav} />
+        <MainNav className="flex-1" items={navConfigV2.mainNav} />
+        <MobileNav
+          className="block tablet:hidden"
+          items={navConfigV2.mainNav}
+        />
+        <Button
+          className="hidden rounded-full px-5 py-2.5 font-semibold tablet:block"
+          asChild
+        >
+          <Link target="_blank" href={ctaConfigV2.homepage.href}>
+            {ctaConfigV2.homepage.label}
+          </Link>
+        </Button>
       </div>
     </div>
   );
 }
-
-// import Link from "next/link";
-
-// import { navConfig } from "@/config/site";
-
-// import { MainNav } from "@/components/main-nav";
-// import { Icons } from "@/components/ui/icons";
-
-// export default function SiteHeader() {
-//   return (
-//     <div className="absolute top-0 z-50 h-[72px] w-full bg-black">
-//       <div className="container flex h-full items-center justify-between px-6 desktop:gap-10">
-//         <Link href="/">
-//           <Icons.logo className="w-[127px]" />
-//         </Link>
-//         <MainNav items={navConfig.mainNav} />
-//       </div>
-//     </div>
-//   );
-// }

@@ -13,22 +13,14 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
-import { Badge } from "./ui/badge";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "./ui/card";
-
-interface MobileNavProps {
+interface MobileNavProps extends React.HTMLAttributes<HTMLDivElement> {
   items: NavigationItem[];
 }
 
-export function MobileNav({ items }: MobileNavProps) {
+export function MobileNav({ items, className }: MobileNavProps) {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
 
@@ -41,7 +33,7 @@ export function MobileNav({ items }: MobileNavProps) {
   }, [pathname]);
 
   return (
-    <>
+    <div className={cn(className)}>
       <button
         onClick={handleHamburgerClick}
         aria-label={isOpen ? "Open menu" : "Close menu"}
@@ -74,7 +66,7 @@ export function MobileNav({ items }: MobileNavProps) {
           </ul>
         </nav>
       )}
-    </>
+    </div>
   );
 }
 

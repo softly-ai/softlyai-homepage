@@ -1,4 +1,4 @@
-import { SiteConfig } from "@/types";
+import { NavConfig, SiteConfig } from "@/types";
 
 export const siteConfig = {
   name: "SoftlyAI",
@@ -18,7 +18,7 @@ export const navConfig: SiteConfig = {
   mainNav: [
     {
       title: "Product",
-      items: [
+      products: [
         {
           title: "Clinic Coordinator API",
           description: "온라인 의료 서비스를 위한 AI 코디네이터.",
@@ -30,13 +30,9 @@ export const navConfig: SiteConfig = {
             "기업 분석 및 시장 동향 정보를 간편하게 정리해주는 AI 어시스턴트, AI LookUp을 사용하여 DART, 재무제표, 뉴스, 산업 리포트 등 다양한 문서에서 필요한 정보를 검색하세요.",
           href: "https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup",
           external: true,
+          comingSoon: true,
         },
       ],
-    },
-    {
-      title: "Careers",
-      href: "https://careers.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=careers",
-      external: true,
     },
     {
       title: "Company",
@@ -60,7 +56,59 @@ export const navConfig: SiteConfig = {
         },
       ],
     },
+    {
+      title: "Careers",
+      href: "https://careers.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=careers",
+      external: true,
+    },
   ],
+};
+
+export const navConfigV2: NavConfig = {
+  mainNav: [
+    {
+      label: "Products",
+      products: [
+        {
+          title: "AI Clinic Coordinator",
+          description: "온라인 의료 서비스를 위한 AI 병원코디네이터",
+          version: "production",
+          href: "/ai-clinic-coordinator",
+        },
+        {
+          title: "AILookUp",
+          description: "기업 분석을 위한 당신만의 RA",
+          version: "beta",
+          href: "https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup",
+        },
+      ],
+    },
+    {
+      label: "Company",
+      links: [
+        { label: "About", href: "/about" },
+        {
+          label: "Blog",
+          href: "https://blog.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=blog",
+          external: true,
+        },
+        { label: "Publications", href: "/publications" },
+        { label: "News", href: "/news" },
+      ],
+    },
+    {
+      label: "Careers",
+      external: true,
+      href: "https://careers.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=careers",
+    },
+  ],
+};
+
+export const ctaConfigV2 = {
+  homepage: {
+    label: "Request a demo",
+    href: "https://calendly.com/softly-ai/clinic-coordinator-api",
+  },
 };
 
 export const socialConfig = {
