@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import { navConfig, socialConfig } from "@/config/site";
@@ -88,7 +87,7 @@ export default function SiteFooter() {
               2024 © SoftlyAI. All Rights Reserved
             </p>
           </div>
-          <div className="logo-box order-first grid grid-cols-3 tablet:order-last">
+          <div className="logo-box grid grid-cols-3 tablet:order-last">
             <div className="flex max-w-[120px] flex-1 flex-col items-center justify-between gap-4 p-1 pt-0">
               <div className="relative aspect-1 h-14 w-14 flex-1">
                 <div

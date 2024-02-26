@@ -1,15 +1,15 @@
-import { HomepageHero } from "@/components/home/hero";
-import { SoftlyProducts } from "@/components/home/softly-products";
-import { TechnicalFeatures } from "@/components/home/technical-features";
-import { TrustedBy } from "@/components/home/trusted-by";
+import { HomepageHero } from "@/components/homepage/hero";
+import { Products } from "@/components/homepage/products";
+import { TechnicalFeatures } from "@/components/homepage/technical-features";
+import { TrustedBy } from "@/components/homepage/trusted-by";
 
 export default function Home() {
   return (
     <>
-      {/* <HomepageHero />
-      <SoftlyProducts />
+      <HomepageHero />
+      <Products />
       <TrustedBy />
-      <TechnicalFeatures /> */}
+      <TechnicalFeatures />
     </>
   );
 }

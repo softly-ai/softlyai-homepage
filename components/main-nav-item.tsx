@@ -55,7 +55,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
         {navItem.links &&
           navItem.links.map((link) => (
             <Link
-              className="inline-flex rounded p-3 transition-colors hover:bg-accent hover:text-accent-foreground"
+              className="inline-flex rounded p-3 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground"
               target={link.external ? "_blank" : "_self"}
               onClick={handleTogglePopover}
               key={link.label}

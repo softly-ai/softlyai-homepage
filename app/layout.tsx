@@ -69,7 +69,7 @@ export default function RootLayout({
         )}
       >
         <SiteHeader />
-        {/* <main className="flex-1">{children}</main> */}
+        <main>{children}</main>
         <SiteFooter />
         <TailwindIndicator />
         <Analytics />

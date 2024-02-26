@@ -59,6 +59,20 @@ export const ctaConfigV2 = {
     label: "Request a demo",
     href: "https://calendly.com/softly-ai/clinic-coordinator-api",
   },
+  products: {
+    aiClinicCoordinator: {
+      label: "AI Clinic Coordinator",
+      forWhom: "For Healthcare Providers",
+      href: "/ai-clinic-coordinator",
+      external: false,
+    },
+    aiLookUp: {
+      label: "AILookUp",
+      forWhom: "For Finance Professionals",
+      href: "https://ai-lookup.softly.ai/",
+      external: true,
+    },
+  },
 };
 
 export const socialConfig = {
