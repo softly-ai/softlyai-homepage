@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-black text-white ">
+      <section>
         <FadeIn
           noVertical
           className="container space-y-4 pb-[80px] pt-[120px] desktop:pb-[120px] desktop:pt-[160px]"
@@ -24,18 +24,20 @@ export default function Page() {
             </h2>
           </FadeIn>
           <FadeIn noVertical delay={0.04}>
-            <p className="text-sm leading-6 text-zinc-100 desktop:text-base">
+            <p className="text-sm leading-6 desktop:text-[18px]">
               SoftlyAI의 최신 연구들을 탐색해보세요.
             </p>
           </FadeIn>
         </FadeIn>
       </section>
-      <section className="container space-y-6 py-10 desktop:py-20">
-        {publications.map((publication) => (
-          <FadeIn key={publication.title.replace(/\s+/g, "-").toLowerCase()}>
-            <Publication {...publication} />
-          </FadeIn>
-        ))}
+      <section className="border-t py-10 desktop:py-20">
+        <div className="container space-y-6 ">
+          {publications.map((publication) => (
+            <FadeIn key={publication.title.replace(/\s+/g, "-").toLowerCase()}>
+              <Publication {...publication} />
+            </FadeIn>
+          ))}
+        </div>
       </section>
     </>
   );
