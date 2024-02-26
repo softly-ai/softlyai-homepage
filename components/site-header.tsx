@@ -33,7 +33,7 @@ export default function SiteHeader() {
     >
       <div className="container flex items-center justify-between">
         <Link href="/">
-          <Icons.logo className="w-[120px]" />
+          <Icons.logo className="w-[124px]" />
         </Link>
         <MobileNav items={navConfigV2.mainNav} />
       </div>
