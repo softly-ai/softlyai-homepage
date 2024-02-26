@@ -176,3 +176,28 @@
   mask-composite: exclude;
   opacity: 0.5;
 }
+
+.hero-badge::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(
+    45deg,
+    hsla(0, 0%, 0%, 0.2) -6.28%,
+    hsla(0, 0%, 0%, 0.4) 9.84%,
+    #000000 38.59%,
+    hsla(0, 0%, 0%, 0.4) 66.93%,
+    hsla(0, 0%, 0%, 0) 122.67%
+  );
+  -webkit-mask:
+    linear-gradient(#fff, #fff) content-box,
+    linear-gradient(#fff, #fff);
+  mask:
+    linear-gradient(#fff, #fff) content-box,
+    linear-gradient(#fff, #fff);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0.6;
+}
