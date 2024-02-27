@@ -27,7 +27,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
   if (navItem.external && navItem.href) {
     return (
       <Link
-        className="inline-flex w-full rounded px-4 py-2 text-base font-medium hover:bg-accent hover:text-accent-foreground"
+        className="inline-flex w-full rounded px-4 py-2 text-[15px] font-medium hover:bg-accent hover:text-accent-foreground"
         target="_blank"
         href={navItem.href}
       >
@@ -40,7 +40,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
     <Popover open={isOpen} onOpenChange={setIsOpen}>
       <Button variant="ghost" asChild>
         <PopoverTrigger className="px-4 py-2">
-          <p className="text-base font-medium">{navItem.label}</p>
+          <p className="text-[15px] font-medium">{navItem.label}</p>
           <Icons.chevronDown className="ml-1.5 h-4 w-4 text-muted-foreground" />
         </PopoverTrigger>
       </Button>

@@ -36,7 +36,7 @@ export default function SiteHeader() {
         <MainNav className="flex-1" items={navConfig.mainNav} />
         <MobileNav className="block tablet:hidden" items={navConfig.mainNav} />
         <Button
-          className="hidden rounded-full px-5 py-2.5 font-semibold tablet:block"
+          className="hidden h-auto rounded-full px-6 py-3 text-[15px] font-semibold tablet:block"
           asChild
         >
           <Link target="_blank" href={ctaConfigV2.homepage.href}>
