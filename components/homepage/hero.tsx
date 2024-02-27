@@ -8,12 +8,6 @@ export function HomepageHero(props: HomepageHeroProps) {
   return (
     <section className="py-12 tablet:py-20">
       <div className="container flex flex-col items-center">
-        <div className="hero-badge relative w-fit rounded-full bg-[#e0e0e0]/20 px-4 py-2 text-xs leading-3 text-card-foreground tablet:px-5 tablet:py-2.5 tablet:text-sm">
-          &times; 1.5 better than &nbsp;
-          <span className="bg-gradient-to-r from-[#0C0A09] to-[#282828]/85 bg-clip-text font-bold text-transparent">
-            OpenAI
-          </span>
-        </div>
         <div className="text-group mt-10">
           <h2 className="text-balance text-center text-4xl font-extrabold tablet:max-w-2xl tablet:text-7xl">
             AI Associates for Professionals
