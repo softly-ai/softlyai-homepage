@@ -11,7 +11,12 @@ export default function AIClinicCoordinatorPage() {
       <Revolutionize />
       <Trustful />
       <FAQ />
-      <CTA />
+      <CTA
+        text={<h2>CTA text</h2>}
+        buttonText={"btn text"}
+        href={""}
+        external={false}
+      />
     </>
   );
 }
