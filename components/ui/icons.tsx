@@ -4,9 +4,11 @@ import {
   Award,
   Brain,
   Check,
+  CheckCheck,
   ChevronDown,
   File,
   FileCheck2,
+  FolderSearch,
   Import,
   LineChart,
   Link,
@@ -20,6 +22,7 @@ import {
   Send,
   ShieldCheck,
   Verified,
+  Workflow,
   X,
 } from "lucide-react";
 
@@ -27,6 +30,7 @@ export const Icons = {
   award: Award,
   link: Link,
   brain: Brain,
+  folderSearch: FolderSearch,
   paw: PawPrint,
   check: Check,
   chart: LineChart,
@@ -40,11 +44,11 @@ export const Icons = {
   excellence: Verified,
   arrowUpRight: ArrowUpRight,
   fileCheck2: FileCheck2,
-  listEnd: ListEnd,
+  workflow: Workflow,
   menu: Menu,
   chevronDown: ChevronDown,
   close: X,
-  pin: Pin,
+  doubleCheck: CheckCheck,
   shield: ShieldCheck,
   logo: (props: LucideProps) => (
     <svg

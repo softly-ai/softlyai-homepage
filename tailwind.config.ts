@@ -13,7 +13,7 @@ module.exports = {
       padding: "1.5rem",
       screens: {
         tablet: "100%",
-        desktop: "1280px",
+        desktop: "1040px",
       },
     },
     extend: {
