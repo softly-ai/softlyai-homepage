@@ -24,7 +24,7 @@ export function HomepageHero(props: HomepageHeroProps) {
           </span>
         </div> */}
         <div className="text-group mt-10 tablet:mt-10">
-          <h2 className="text-balance text-center text-4xl font-extrabold tracking-[-1.4px] tablet:max-w-2xl tablet:text-6xl">
+          <h2 className="text-balance text-center text-4xl font-extrabold tracking-tight tablet:max-w-2xl tablet:text-6xl">
             AI Associates for Professionals
           </h2>
           <p className="mx-auto mt-5 text-balance text-center font-light tablet:mt-8 tablet:text-sm">
