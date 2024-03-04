@@ -69,7 +69,7 @@ module.exports = {
       keyframes: {
         "infinite-x-scroll": {
           from: { transform: "translateX(0)" },
-          to: { transform: "translateX(-100%)" },
+          to: { transform: "translateX(calc(-112px*100))" },
         },
         "accordion-down": {
           from: { height: 0 },
@@ -81,7 +81,7 @@ module.exports = {
         },
       },
       animation: {
-        "infinite-x-scroll": "infinite-x-scroll 25s linear infinite",
+        "infinite-x-scroll": "infinite-x-scroll 240s linear infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
