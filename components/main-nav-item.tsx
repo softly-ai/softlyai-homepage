@@ -6,14 +6,13 @@ import { NavigationItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
+import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
-
-import { Button } from "./ui/button";
 
 interface MainNavItemProps {
   navItem: NavigationItem;
