@@ -4,7 +4,6 @@ import { LogoRails } from "@/components/homepage/logo-rails";
 import { Products } from "@/components/homepage/products";
 import { TechnicalFeatures } from "@/components/homepage/technical-features";
 import { TechnicalSafety } from "@/components/homepage/technical-safety";
-import { TrustedBy } from "@/components/homepage/trusted-by";
 
 export default function Home() {
   return (
@@ -12,7 +11,6 @@ export default function Home() {
       <HomepageHero />
       <LogoRails />
       <Products />
-      {/* <TrustedBy /> */}
       <TechnicalFeatures />
       <TechnicalSafety />
       <CTA
