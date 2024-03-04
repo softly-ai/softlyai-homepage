@@ -1,20 +1,43 @@
+import Image from "next/image";
+
+import { Section } from "@/components/section";
+
 interface TechnicalSafetyProps {}
 
 export function TechnicalSafety(props: TechnicalSafetyProps) {
   return (
-    <section className="pb-20">
-      <div className="container mb-16 mt-20 flex flex-col items-center">
-        <div className="flex w-full flex-col justify-between gap-6 rounded-3xl bg-[#f2f2f2] px-32 py-20">
-          <h2 className="max-w-sm text-pretty text-3xl font-bold">
-            Enterprise-ready compliance
+    <Section>
+      <div className="container flex items-center justify-between gap-6 rounded-3xl bg-secondary px-[120px] py-20">
+        <div className="flex max-w-[429px] flex-col gap-6">
+          <h2 className="text-headline3 font-extrabold text-card-foreground">
+            Enterprise-ready
+            <br />
+            comliance
           </h2>
-          <p className="max-w-md">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque, cum
-            consequuntur! Molestias vel at commodi doloribus aspernatur ab vero
-            temporibus laboriosam alias? Aut sunt possimus temporibus impedit
+          <p className="text-sm font-light tracking-[0.05px] text-secondary-foreground">
+            SoftlyAI는 IOS 27001, SOC2, HIPAA를 준수합니다. AWS 클라우드 보안
+            기술을 적용하여 고객의 데이터를 안전하게 보호하며, 어떤 경우에도 제
+            3자와 데이터가 공유되지 않습니다.
           </p>
         </div>
+        <div className="flex gap-2">
+          <div className="p-1">
+            <div className="relative h-[53px] w-[68px]">
+              <Image alt="iso" src="/images/iso.svg" fill />
+            </div>
+          </div>
+          <div className="p-1">
+            <div className="relative h-[53px] w-[68px]">
+              <Image alt="aicpa" src="/images/aicpa.svg" fill />
+            </div>
+          </div>
+          <div className="p-1">
+            <div className="relative h-[53px] w-[68px]">
+              <Image alt="hippa" src="/images/hippa.svg" fill />
+            </div>
+          </div>
+        </div>
       </div>
-    </section>
+    </Section>
   );
 }
