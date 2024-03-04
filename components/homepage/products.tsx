@@ -12,11 +12,11 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-headline2 font-extrabold text-foreground">
+          <h2 className="text-headline3 font-extrabold text-foreground tablet:text-headline2">
             Meet our products
           </h2>
         </header>
-        <div className="mt-[72px] flex max-w-4xl flex-col gap-6">
+        <div className="mt-12 flex max-w-4xl flex-col gap-6 tablet:mt-[72px]">
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
@@ -72,26 +72,26 @@ function ProductBento({
               <p className="text-xs font-medium text-muted-foreground">
                 {forWhom}
               </p>
-              <h2 className="text-pretty text-headline3 font-extrabold">
+              <h2 className="text-pretty text-xl font-extrabold tablet:text-headline3">
                 {label}
               </h2>
             </div>
             <ul className="ml-4 space-y-2">
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
+              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
+              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
+              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
             </ul>
           </div>
-          <div>
+          <div className="mt-6 tablet:mt-0">
             <Button asChild size="sm" className="font-semibold">
               <Link target={external ? "_blank" : "_self"} href={href}>
                 {ctaText}

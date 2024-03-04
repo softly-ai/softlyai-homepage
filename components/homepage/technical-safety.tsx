@@ -6,8 +6,8 @@ interface TechnicalSafetyProps {}
 
 export function TechnicalSafety(props: TechnicalSafetyProps) {
   return (
-    <Section>
-      <div className="container flex items-center justify-between gap-6 rounded-3xl bg-secondary px-[120px] py-20">
+    <Section className="container">
+      <div className="flex flex-col items-start justify-between gap-8 rounded-3xl bg-secondary p-8 tablet:flex-row tablet:items-center tablet:gap-6 tablet:px-[120px] tablet:py-20">
         <div className="flex max-w-[429px] flex-col gap-6">
           <h2 className="text-headline3 font-extrabold text-card-foreground">
             Enterprise-ready

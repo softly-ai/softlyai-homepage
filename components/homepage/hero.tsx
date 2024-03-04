@@ -1,13 +1,12 @@
 import Link from "next/link";
 
-import { Badge } from "../ui/badge";
-import { Button } from "../ui/button";
+import { Button } from "@/components/ui/button";
 
 interface HomepageHeroProps {}
 
 export function HomepageHero(props: HomepageHeroProps) {
   return (
-    <section className="pb-20 pt-[140px]">
+    <section className="py-20 tablet:pb-20 tablet:pt-[140px]">
       <div className="container flex flex-col items-center">
         <div className="inline-flex gap-1.5 rounded-sm bg-muted px-3 py-1.5 text-xs font-normal">
           <span className="bg-gradient-to-r from-[#282828] to-[#0C0A09]/85 bg-clip-text font-bold text-transparent">
@@ -16,7 +15,7 @@ export function HomepageHero(props: HomepageHeroProps) {
           ChatGPT
         </div>
         <div className="text-group mt-10">
-          <h2 className=" max-w-2xl text-balance text-center text-[60px] font-extrabold leading-none tracking-[-1.5px]">
+          <h2 className="max-w-2xl text-balance text-center text-4xl font-extrabold leading-none tracking-[-1.5px] tablet:text-[60px]">
             AI Associates for Professionals
           </h2>
           <p className="mt-8 text-balance text-center text-sm font-light text-foreground">
@@ -24,7 +23,7 @@ export function HomepageHero(props: HomepageHeroProps) {
             with your custom AI
           </p>
         </div>
-        <div className="mt-[60px] flex gap-4">
+        <div className=" mt-10 flex flex-col gap-2 tablet:mt-[60px] tablet:flex-row tablet:gap-4">
           <Button size="sm" asChild variant="dark">
             <Link href="/ai-clinic-coordinator">For Healthcare Providers</Link>
           </Button>

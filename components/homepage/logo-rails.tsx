@@ -233,7 +233,7 @@ export function LogoRails(props: LogoRailsProps) {
   const containerRef = useRef<HTMLUListElement>(null);
 
   return (
-    <section className="relative my-20 overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
+    <section className="relative my-8 overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)] tablet:my-20">
       <ul
         ref={containerRef}
         className="relative flex animate-infinite-x-scroll justify-between gap-16 "

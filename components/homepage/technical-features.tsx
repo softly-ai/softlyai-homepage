@@ -10,11 +10,11 @@ export function TechnicalFeatures(props: TechnicalFeaturesProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-headline2 font-extrabold">
+          <h2 className="text-headline3 font-extrabold text-foreground tablet:text-headline2">
             Skills and Competencies
           </h2>
         </header>
-        <div className="mt-[72px] grid grid-cols-1 gap-6 tablet:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 tablet:mt-[72px] tablet:grid-cols-3">
           {features.map((feature, index) => (
             <Feature key={feature.value} {...feature} />
           ))}
@@ -34,10 +34,10 @@ function Feature({ icon, value, description, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
-    <div className="flex flex-col gap-4">
-      <header className="flex flex-col gap-4">
-        <Icon className="h-8 w-8 stroke-[1.2px] text-secondary-foreground" />
-        <h2 className="text-headline3 font-bold text-card-foreground">
+    <div className="flex flex-col gap-2 tablet:gap-4">
+      <header className="flex flex-col gap-2 tablet:gap-4">
+        <Icon className="h-6 w-6 stroke-[1.2px] text-secondary-foreground tablet:h-8 tablet:w-8" />
+        <h2 className="text-lg font-bold text-card-foreground tablet:text-headline3">
           {value}
         </h2>
       </header>
