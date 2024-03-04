@@ -236,11 +236,11 @@ export function LogoRails(props: LogoRailsProps) {
     <section className="relative my-8 overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)] tablet:my-20">
       <ul
         ref={containerRef}
-        className="relative flex animate-infinite-x-scroll justify-between gap-16 "
+        className="relative flex animate-infinite-x-scroll justify-between gap-8 tablet:gap-16 "
       >
         {logoNames.map((logo, index) => (
           <div
-            className="relative z-0 h-12 min-w-[112px]"
+            className="relative z-0 h-12 min-w-[80px] tablet:min-w-[112px]"
             key={`${logo}_${index}`}
           >
             <Image fill src={`/images/logos/${logo}.svg`} alt={logo} />

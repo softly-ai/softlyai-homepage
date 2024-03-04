@@ -12,7 +12,7 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-headline3 font-extrabold text-foreground tablet:text-headline2">
+          <h2 className="text-headline2 font-extrabold text-foreground">
             Meet our products
           </h2>
         </header>
@@ -53,7 +53,7 @@ function ProductBento({
 }: BentoProps) {
   return (
     <div className="w-full rounded-xl">
-      <div className="grid h-full grid-cols-1 justify-between gap-0 px-8 tablet:grid-cols-2 tablet:gap-10">
+      <div className="grid h-full grid-cols-1 justify-between gap-0 tablet:grid-cols-2 tablet:gap-10 tablet:px-8">
         <div className="img-box flex-1">
           {imgSrc && (
             <div className="relative aspect-1 h-full w-full">
@@ -72,20 +72,20 @@ function ProductBento({
               <p className="text-xs font-medium text-muted-foreground">
                 {forWhom}
               </p>
-              <h2 className="text-pretty text-xl font-extrabold tablet:text-headline3">
+              <h2 className="text-pretty text-headline3 font-extrabold">
                 {label}
               </h2>
             </div>
             <ul className="ml-4 space-y-2">
-              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
+              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
-              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
+              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
-              <li className="list-outside list-disc text-pretty text-xs font-light text-secondary-foreground/90 tablet:text-sm">
+              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
                 Lorem ipsum dolor, sit amet consectetur adipisicing elit.
                 Repellendus neque ducimus iure?
               </li>
