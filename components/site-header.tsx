@@ -28,15 +28,16 @@ export default function SiteHeader() {
   return (
     <div
       className={cn(
-        "sticky top-0 z-50 flex min-h-16 w-full items-center justify-center bg-white shadow-none transition-shadow",
-        isScrolled && "shadow-[0_0.5px_0_0_rgba(0,0,0,.1)]",
+        "sticky top-0 z-50 flex h-16 w-full items-center justify-center bg-white shadow-none transition-shadow",
+        isScrolled && "shadow-[0_1px_4px_0_rgba(91,91,91,.1)]",
       )}
     >
       <div className="container flex items-center justify-between">
         <MainNav className="flex-1" items={navConfig.mainNav} />
         <MobileNav className="block tablet:hidden" items={navConfig.mainNav} />
         <Button
-          className="hidden h-auto rounded-full px-6 py-2 text-sm font-semibold leading-[23px] tablet:block"
+          size="sm"
+          className="hidden font-semibold tablet:inline-flex"
           asChild
         >
           <Link target="_blank" href={ctaConfigV2.homepage.href}>
