@@ -1,28 +1,15 @@
-import Link from "next/link";
-
-import { FadeIn } from "@/components/animated/fade-in";
-import { Button } from "@/components/ui/button";
-
 interface CTAProps {
-  ctaText: string;
-  buttonText: string;
-  url: string;
-  external: boolean;
+  mainText: React.ReactNode;
+  button: React.ReactNode;
 }
 
-export function CTA({ ctaText, buttonText, url, external }: CTAProps) {
+export function CTA({ mainText, button }: CTAProps) {
   return (
-    <section className="bg-black">
-      <FadeIn className="container flex flex-col items-center justify-center gap-8 py-20">
-        <h2 className="text-center text-xl font-semibold text-white desktop:text-2xl">
-          {ctaText}
-        </h2>
-        <Button className="text-base font-semibold" asChild>
-          <Link target={external ? "_blank" : "_self"} href={url}>
-            {buttonText}
-          </Link>
-        </Button>
-      </FadeIn>
-    </section>
+    <div className="container flex items-center justify-between rounded-3xl bg-black px-[120px] py-[88px]">
+      <h2 className="text-[28px] font-extrabold leading-[34px] tracking-[-1.5px] text-[rgba(241,241,241,1)]">
+        {mainText}
+      </h2>
+      {button}
+    </div>
   );
 }
