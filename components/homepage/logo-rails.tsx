@@ -1,8 +1,8 @@
+/* eslint-disable tailwindcss/classnames-order */
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { gsap } from "gsap";
 
 interface LogoRailsProps {}
 
@@ -26,45 +26,20 @@ const logoNames = [
   "stonebridge",
   "smilegate",
   "google",
-  "maru",
-  "trost",
-  "arooo",
-  "coocon",
-  "vetflux",
-  "ncp",
-  "schmidt",
-  "stonebridge",
-  "smilegate",
-  "google",
-  "maru",
-  "trost",
-  "arooo",
-  "coocon",
-  "vetflux",
-  "ncp",
-  "schmidt",
-  "stonebridge",
-  "smilegate",
-  "google",
-  "maru",
 ];
 
 export function LogoRails(props: LogoRailsProps) {
-  useEffect(() => {}, []);
-
   return (
-    <section className="relative my-20">
-      <div className="absolute top-1/2 z-10 h-[200px] w-[100px] -translate-y-1/2 " />
-      <div className="absolute right-0 top-1/2 z-10 h-[200px] w-[100px] -translate-y-1/2 " />
-      <div className="flex justify-between gap-20 overflow-hidden">
+    <section className="relative my-20 overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)]">
+      <ul className="relative flex animate-infinite-x-scroll justify-between gap-16 ">
         {logoNames.map((logo) => (
-          <div className="relative block h-[43px] w-[116px] max-w-[146px] shrink-0 overflow-hidden transition-all">
+          <div key={logo} className="relative z-0 h-12 min-w-[112px]">
             <picture>
-              <Image src={`/images/logos/${logo}.svg`} alt={logo} fill />
+              <Image fill src={`/images/logos/${logo}.svg`} alt={logo} />
             </picture>
           </div>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }
