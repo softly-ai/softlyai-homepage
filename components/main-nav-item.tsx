@@ -6,13 +6,14 @@ import { NavigationItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 import {
   Popover,
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+
+import { Button } from "./ui/button";
 
 interface MainNavItemProps {
   navItem: NavigationItem;
@@ -25,27 +26,27 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
 
   if (navItem.external && navItem.href) {
     return (
-      <Link
-        className="inline-flex h-auto w-full rounded p-2 text-[13px] font-normal hover:bg-accent hover:text-accent-foreground"
-        target="_blank"
-        href={navItem.href}
-      >
-        {navItem.label}
-      </Link>
+      <Button variant="ghost" size="sm" asChild>
+        <Link target="_blank" href={navItem.href}>
+          {navItem.label}
+        </Link>
+      </Button>
     );
   }
 
   return (
     <Popover open={isOpen} onOpenChange={setIsOpen}>
-      <PopoverTrigger className="inline-flex items-center p-2">
-        <p className="text-[13px] ">{navItem.label}</p>
-        <Icons.chevronDown
-          className={cn(
-            "ml-1.5 h-3.5 w-3.5 text-muted-foreground transition-all",
-            isOpen && "rotate-180",
-          )}
-        />
-      </PopoverTrigger>
+      <Button size="sm" variant="ghost" asChild>
+        <PopoverTrigger>
+          <p className="text-[13px] ">{navItem.label}</p>
+          <Icons.chevronDown
+            className={cn(
+              "h-3.5 w-3.5 text-muted-foreground transition-all",
+              isOpen && "rotate-180",
+            )}
+          />
+        </PopoverTrigger>
+      </Button>
       <PopoverContent
         align="start"
         className={cn(
