@@ -21,6 +21,11 @@ module.exports = {
         sans: ["var(--font-geist-sans)"],
         mono: ["var(--font-geist-mono)"],
       },
+      fontSize: {
+        headline1: ["60px", { lineHeight: "60px", letterSpacing: "-1.5px" }],
+        headline2: ["34px", { lineHeight: "34px", letterSpacing: "-0.85px" }],
+        headline3: ["24px", { lineHeight: "24px", letterSpacing: "-0.024px" }],
+      },
       screens: {
         tablet: "834px",
         desktop: "1280px",

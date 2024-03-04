@@ -1,7 +1,7 @@
 /* eslint-disable tailwindcss/classnames-order */
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import Image from "next/image";
 
 interface LogoRailsProps {}
