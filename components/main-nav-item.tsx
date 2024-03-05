@@ -46,41 +46,41 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
           />
         </PopoverTrigger>
       </Button>
+
       <PopoverContent
         align="start"
         className={cn(
-          "flex flex-col p-2 shadow-md",
-          navItem.links && "w-[218px]",
-          navItem.products && "w-[303px]",
+          "flex flex-col rounded-xl p-2 shadow-[0_4px_6px_0_rgba(0,0,0,0.09)]",
+          navItem.links && "w-[160px]",
+          navItem.products && "w-[280px]",
         )}
       >
         {navItem.links &&
           navItem.links.map((link) => (
-            <Link
-              className="inline-flex rounded p-3 text-[13px] transition-colors hover:bg-accent hover:text-accent-foreground"
-              target={link.external ? "_blank" : "_self"}
-              onClick={handleTogglePopover}
-              key={link.label}
-              href={link.href}
-            >
-              {link.label}
-            </Link>
+            <Button size="sm" variant="ghost" asChild className="justify-start">
+              <Link
+                target={link.external ? "_blank" : "_self"}
+                onClick={handleTogglePopover}
+                key={link.label}
+                href={link.href}
+              >
+                {link.label}
+              </Link>
+            </Button>
           ))}
         {navItem.products &&
           navItem.products.map((product) => (
             <Link
-              className="inline-flex rounded transition-colors hover:bg-accent hover:text-accent-foreground"
+              className="inline-flex h-16 items-center rounded-lg transition-colors hover:bg-accent hover:text-accent-foreground"
               target={product.external ? "_blank" : "_self"}
               onClick={handleTogglePopover}
               key={product.title}
               href={product.href}
             >
-              <div className="space-y-1 p-3">
-                <header className="flex items-center justify-start gap-2">
-                  <h2 className="text-[13px] font-medium leading-[14px] text-card-foreground">
-                    {product.title}
-                  </h2>
-                </header>
+              <div className="space-y-1.5 px-4">
+                <h2 className="text-[13px] font-medium leading-[18px]">
+                  {product.title}
+                </h2>
                 <p className="text-xs text-muted-foreground">
                   {product.description}
                 </p>
