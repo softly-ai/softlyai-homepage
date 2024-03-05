@@ -1,12 +1,13 @@
 import Link from "next/link";
 
+import { Section } from "@/components/section";
 import { Button } from "@/components/ui/button";
 
 interface HomepageHeroProps {}
 
 export function HomepageHero(props: HomepageHeroProps) {
   return (
-    <section className="py-20 tablet:pb-20 tablet:pt-[140px]">
+    <Section className="pb-20 pt-[140px]">
       <div className="container flex flex-col items-center">
         <div className="inline-flex gap-1.5 rounded-sm bg-muted px-3 py-1.5 text-xs font-normal">
           <span className="bg-gradient-to-r from-[#282828] to-[#0C0A09]/85 bg-clip-text font-bold text-transparent">
@@ -19,8 +20,8 @@ export function HomepageHero(props: HomepageHeroProps) {
             AI Associates for Professionals
           </h2>
           <p className="mt-8 text-balance text-center text-sm font-light text-foreground">
-            Start an information-intensive and engaging conversation <br />
-            with your custom AI
+            Start an information-intensive and engaging conversation
+            <span className="block">with your custom AI</span>
           </p>
         </div>
         <div className=" mt-10 flex flex-col gap-2 tablet:mt-[60px] tablet:flex-row tablet:gap-4">
@@ -37,6 +38,6 @@ export function HomepageHero(props: HomepageHeroProps) {
           </Button>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

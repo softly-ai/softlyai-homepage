@@ -19,6 +19,7 @@ module.exports = {
       fontFamily: {
         sans: ["var(--font-geist-sans)"],
         mono: ["var(--font-geist-mono)"],
+        kr: ["var(--font-kr)"],
       },
       fontSize: {
         headline1: ["60px", { lineHeight: "60px", letterSpacing: "-1.5px" }],
