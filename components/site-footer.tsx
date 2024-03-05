@@ -86,7 +86,7 @@ export default function SiteFooter() {
         </div>
         <div className="logo-box grid grid-cols-3 tablet:order-last">
           <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 pt-0">
-            <div className="relative aspect-1 h-14 w-14 flex-1">
+            <div className="relative aspect-square h-14 w-14 flex-1">
               <div
                 className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
                 style={{
@@ -102,7 +102,7 @@ export default function SiteFooter() {
             </header>
           </div>
           <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 opacity-60">
-            <div className="relative aspect-1 h-14 w-14 flex-1">
+            <div className="relative aspect-square h-14 w-14 flex-1">
               <div
                 className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
                 style={{
@@ -119,7 +119,7 @@ export default function SiteFooter() {
             </header>
           </div>
           <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 opacity-60">
-            <div className="relative aspect-1 h-14 w-14 flex-1">
+            <div className="relative aspect-square h-14 w-14 flex-1">
               <div
                 className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
                 style={{

@@ -91,7 +91,7 @@ function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
           </p>
         </div>
         {imgSrc && (
-          <div className="relative aspect-1 h-full w-full">
+          <div className="relative aspect-square h-full w-full">
             <div
               className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
               style={{

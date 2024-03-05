@@ -56,7 +56,7 @@ function ProductBento({
       <div className="grid h-full grid-cols-1 justify-between gap-0 tablet:grid-cols-2 tablet:gap-10 tablet:px-8">
         <div className="img-box flex-1">
           {imgSrc && (
-            <div className="relative aspect-1 h-full w-full">
+            <div className="relative aspect-square h-full w-full">
               <div
                 className="absolute left-0 top-0 aspect-[inherit] h-full w-full rounded-xl"
                 style={{

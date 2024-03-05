@@ -1,13 +1,12 @@
 import { Metadata } from "next";
 import Link from "next/link";
 
-import { ctaConfig, ctaConfigV2 } from "@/config/site";
+import { ctaConfigV2 } from "@/config/site";
 
 import { AboutHero } from "@/components/about/hero";
 import { News } from "@/components/about/news";
 import { Publications } from "@/components/about/publications";
 import { Values } from "@/components/about/values";
-import { CTA } from "@/components/cta";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
@@ -17,27 +16,33 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <>
-      <AboutHero />
-      <Values />
-      <Publications />
-      <News />
-      <section className="container py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px] ">
-        <div className="flex flex-col items-center justify-between gap-6 rounded-3xl bg-[#f2f2f2] px-20 py-14 tablet:flex-row tablet:gap-0 tablet:px-40 tablet:py-[108px]">
-          <h2 className="max-w-lg text-pretty text-2xl font-bold leading-10 tracking-tighter tablet:text-[32px]">
-            We are always looking for people to join our team
+    <section className="py-20 tablet:pb-20 tablet:pt-[140px]">
+      <div className="container flex flex-col items-center">
+        <div className="text-group">
+          <h2 className="max-w-4xl text-balance text-center text-4xl font-extrabold leading-none tracking-[-1.5px] tablet:text-[60px]">
+            We help people focus on what matters the most
           </h2>
-          <Button
-            size="lg"
-            className="h-auto rounded-full px-4 py-2 text-lg font-semibold tablet:px-7 tablet:py-4 tablet:text-xl"
-            asChild
-          >
-            <Link target="_blank" href={ctaConfigV2.career.href}>
-              {ctaConfigV2.career.buttonText}
+          <p className="mt-8 text-balance text-center text-sm font-light text-foreground">
+            In an age of information overload,
+            <br />
+            SoftlyAI is your compass - guiding you toward the information that
+            matters most.
+          </p>
+        </div>
+        <div className=" mt-10 flex flex-col gap-2 tablet:mt-[60px] tablet:flex-row tablet:gap-4">
+          <Button size="sm" asChild variant="dark">
+            <Link href="/ai-clinic-coordinator">For Healthcare Providers</Link>
+          </Button>
+          <Button size="sm" asChild variant="dark">
+            <Link
+              href="https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup"
+              target="_blank"
+            >
+              For Finance Professionals
             </Link>
           </Button>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }
