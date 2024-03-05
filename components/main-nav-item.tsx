@@ -46,7 +46,6 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
           />
         </PopoverTrigger>
       </Button>
-
       <PopoverContent
         align="start"
         className={cn(
@@ -57,11 +56,16 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
       >
         {navItem.links &&
           navItem.links.map((link) => (
-            <Button size="sm" variant="ghost" asChild className="justify-start">
+            <Button
+              key={link.label}
+              size="sm"
+              variant="ghost"
+              asChild
+              className="justify-start"
+            >
               <Link
                 target={link.external ? "_blank" : "_self"}
                 onClick={handleTogglePopover}
-                key={link.label}
                 href={link.href}
               >
                 {link.label}
