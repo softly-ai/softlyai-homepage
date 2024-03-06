@@ -1,3 +1,4 @@
+/* eslint-disable tailwindcss/no-contradicting-classname */
 import features from "@/fixtures/technical-features";
 
 import { Section } from "@/components/section";
@@ -10,7 +11,7 @@ export function TechnicalFeatures(props: TechnicalFeaturesProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-center text-headline2 font-extrabold text-foreground">
+          <h2 className="text-center text-headline2 font-extrabold tracking-[-1.5px] text-foreground">
             Skills and Competencies
           </h2>
         </header>
@@ -36,12 +37,12 @@ function Feature({ icon, value, description, className }: FeatureCardProps) {
   return (
     <div className="flex flex-col gap-2 tablet:gap-4">
       <header className="flex flex-col gap-2 tablet:gap-4">
-        <Icon className="h-8 w-8 stroke-[1.2px] text-secondary-foreground" />
-        <h2 className="text-xl font-bold text-card-foreground tablet:text-headline3">
+        <Icon className="h-8 w-8 stroke-[1.5px] text-secondary-foreground" />
+        <h2 className="text-xl font-bold tracking-[-0.8px] text-card-foreground">
           {value}
         </h2>
       </header>
-      <p className="text-pretty text-sm tracking-[0.1px] text-card-foreground/90">
+      <p className="text-pretty break-keep font-kr text-sm font-[350] tracking-[-0.05px] text-[rgba(12,10,9,0.9)]">
         {description}
       </p>
     </div>
