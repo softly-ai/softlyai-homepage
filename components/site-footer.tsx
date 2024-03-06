@@ -16,10 +16,10 @@ export default function SiteFooter() {
               target="_blank"
               href={socialConfig.linkedin}
             >
-              <Icons.linkedin className="text-muted-foreground" />
+              <Icons.linkedin className="h-[26px] w-[26px] text-muted-foreground" />
             </Link>
             <Link className="p-0.5" target="_blank" href={socialConfig.blog}>
-              <Icons.blog className="text-muted-foreground" />
+              <Icons.blog className="h-[26px] w-[26px] text-muted-foreground" />
             </Link>
           </div>
         </div>
@@ -27,18 +27,16 @@ export default function SiteFooter() {
           {navConfig.mainNav
             .filter((nav) => !nav.href)
             .map((nav) => (
-              <div key={nav.label}>
-                <label>
-                  <h2 className="my-3 text-[13px] font-semibold leading-[18px] text-foreground">
-                    {nav.label}
-                  </h2>
+              <div className="flex flex-col gap-3" key={nav.label}>
+                <label className="text-[13px] font-semibold leading-[18px]">
+                  {nav.label}
                 </label>
                 <ul className="space-y-2 text-[13px] leading-[18px] text-foreground">
                   {nav.products &&
                     nav.products.map((product) => (
                       <li key={product.title}>
                         <Link
-                          className="text-sm text-[#666666] transition-colors hover:text-black"
+                          className="text-[13px] leading-[18px] hover:underline"
                           target={product.external ? "_blank" : "_self"}
                           href={product.href}
                         >
@@ -57,7 +55,7 @@ export default function SiteFooter() {
                     ].map((link) => (
                       <li key={link.label}>
                         <Link
-                          className="text-sm text-[#666666] transition-colors hover:text-black"
+                          className="text-[13px] leading-[18px] hover:underline"
                           target={link.external ? "_blank" : "_self"}
                           href={link.href}
                         >
@@ -72,7 +70,7 @@ export default function SiteFooter() {
       </div>
       <hr className="my-10" />
       <div className="flex flex-col items-center justify-between gap-6 tablet:flex-row">
-        <div className="space-y-2.5 text-xs font-light tracking-[0.05px] text-secondary-foreground">
+        <div className="space-y-2.5 font-kr text-xs font-light text-secondary-foreground">
           <p className="w-full text-pretty">
             회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
             843-81-02613
@@ -80,7 +78,7 @@ export default function SiteFooter() {
             주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운, 5층 C |
             연락처: contact@softly.ai
           </p>
-          <p className="w-full text-pretty">
+          <p className="w-full text-pretty font-sans">
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>

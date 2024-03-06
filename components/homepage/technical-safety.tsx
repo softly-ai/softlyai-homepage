@@ -12,7 +12,7 @@ export function TechnicalSafety(props: TechnicalSafetyProps) {
             <span className="block"> comliance</span>
           </h2>
           {/* eslint-disable-next-line tailwindcss/no-contradicting-classname */}
-          <p className="font-kr text-sm font-[350] tracking-[-0.05px] text-secondary-foreground">
+          <p className="font-kr text-sm font-normal tracking-[-0.05px] text-secondary-foreground">
             SoftlyAI는 IOS 27001, SOC2, HIPAA를 준수합니다. AWS 클라우드 보안
             기술을 적용하여 고객의 데이터를 안전하게 보호하며, 어떤 경우에도 제
             3자와 데이터가 공유되지 않습니다.

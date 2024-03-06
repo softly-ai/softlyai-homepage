@@ -94,7 +94,7 @@ function ProductBento({
                 <li
                   key={i}
                   // eslint-disable-next-line tailwindcss/no-contradicting-classname
-                  className="list-outside list-disc text-pretty font-kr text-sm font-[350] tracking-[-0.05px] text-[rgba(12,10,9,0.9)]"
+                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px] text-[rgba(12,10,9,0.9)]"
                 >
                   {desc}
                 </li>

@@ -42,7 +42,7 @@ function Feature({ icon, value, description, className }: FeatureCardProps) {
           {value}
         </h2>
       </header>
-      <p className="text-pretty break-keep font-kr text-sm font-[350] tracking-[-0.05px] text-[rgba(12,10,9,0.9)]">
+      <p className="text-pretty break-keep font-kr text-sm font-normal tracking-[-0.05px] text-[rgba(12,10,9,0.9)]">
         {description}
       </p>
     </div>

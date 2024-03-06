@@ -1,69 +1,47 @@
 import { cn } from "@/lib/utils";
 
+import { Section } from "../section";
+
 interface RevolutionizeProps {}
 
-const fixture1 = [
+const fixtures = [
   {
-    title: "검증된 지식 기반의 개인별 맞춤형 상담 제공",
+    title: "검증된 지식 기반의 고객 상담 제공",
     description:
-      "의료 전문가가 검수한 의학 지식과 이전 상담 기록, 서비스 운영 정책 등을 바탕으로 고객 맞춤형 의료 상담을 진행합니다.",
-    imgSrc: "/images/clinic/rev-1.png",
+      "의학 전문 지식, 고객의 상담 기록, 서비스 운영 정책 등을 바탕으로 편리한 의료 상담을 제공하세요",
+    imgSrc: "/images/clinic/rev-1.svg",
   },
   {
-    title: "고객 만족도 향상",
+    title: "맞춤형 추천을 통한 서비스 전환율 향상",
     description:
-      "24/7 운영되며, 대기없는 양질의 맞춤형 의료 상담 서비스를 제공합니다.",
-    imgSrc: "/images/clinic/rev-2.png",
-  },
-];
-
-const fixture2 = [
-  {
-    title: "서비스 전환율 증가",
-    description:
-      "고객과의 상담 내용을 바탕으로 맞춤형 의료 전문가, 서비스 혹은 컨텐츠를 추천합니다.",
-    imgSrc: "/images/clinic/rev-3.png",
+      "AI 병원코디네이터와의 상담 내용을 바탕으로 의료진, 컨텐츠 등 고객 맞춤형 추천을 제공하세요",
+    imgSrc: "/images/clinic/rev-2.svg",
   },
   {
     title: "상담 로그를 활용한 서비스 개선",
     description:
-      "AI 병원코디네이터와의 상담 내용을 바탕으로 고객의 만족도를 높이기 위한 차별화된 서비스를 기획할 수 있습니다.",
-    imgSrc: "/images/clinic/rev-4.png",
+      "AI 병원코디네이터와의 상담 내용을 바탕으로 고객의 만족도를 높일 수 있는 서비스를 기획하세요",
+    imgSrc: "/images/clinic/rev-3.svg",
   },
 ];
+
 export function Revolutionize(props: RevolutionizeProps) {
   return (
-    <section className="bg-[rgba(250,250,250,0.98)] py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
+    <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="my-12 text-3xl font-bold tracking-tighter tablet:text-5xl">
+          {/* TODO: update tracking for headline if design is updated */}
+          <h2 className="font-kr text-[30px] font-extrabold leading-[30px] tracking-[-1.6px] text-foreground">
             헬스케어 서비스의 경험을 혁신하세요
           </h2>
         </header>
-        <div className="my-12 grid w-full grid-cols-11 gap-6">
-          {fixture1.map((rev, index) => (
-            <BentoCard
-              className={cn(
-                "col-span-full",
-                index % 2 === 0 ? "tablet:col-span-6" : "tablet:col-span-5",
-              )}
-              key={rev.title}
-              {...rev}
-            />
-          ))}
-          {fixture2.map((rev, index) => (
-            <BentoCard
-              className={cn(
-                "col-span-full",
-                index % 2 === 0 ? "tablet:col-span-5" : "tablet:col-span-6",
-              )}
-              key={rev.title}
-              {...rev}
-            />
+        <div className="mt-12 grid grid-cols-3 gap-6 tablet:mt-[72px]">
+          {fixtures.map((fixture) => (
+            <BentoCard key={fixture.title} {...fixture} />
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }
 
@@ -76,31 +54,25 @@ function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
   return (
     <div
       className={cn(
-        "relative flex max-h-[360px] w-full flex-col overflow-hidden rounded-xl border transition tablet:rounded-3xl",
+        "relative flex w-full flex-col gap-6 overflow-hidden rounded-xl",
         className,
       )}
     >
-      <div aria-hidden="true" className="resources_stroke"></div>
-      <div className="bg-card px-5 pt-4 tablet:px-9 tablet:pt-9">
-        <div className="relative z-10 mb-8 flex max-w-md flex-col gap-2 tablet:max-w-lg">
-          <h3 className="text-lg font-bold tracking-tight text-accent-foreground tablet:text-[28px]">
-            {title}
-          </h3>
-          <p className="max-w-sm text-pretty break-keep text-xs text-muted-foreground tablet:text-sm">
-            {description}
-          </p>
-        </div>
-        {imgSrc && (
-          <div className="relative aspect-square h-full w-full">
-            <div
-              className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-              style={{
-                background: `url(${imgSrc}) top center / contain no-repeat`,
-              }}
-            ></div>
-          </div>
-        )}
-        <div className="absolute bottom-0 left-0 z-20 h-4 w-full bg-gradient-to-b from-[rgba(0,0,0,0)] to-[#fffffffb]" />
+      <div className="relative aspect-square h-full max-h-[240px] w-full overflow-hidden">
+        <div
+          className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
+          style={{
+            background: `url(${imgSrc}) center center / contain no-repeat`,
+          }}
+        ></div>
+      </div>
+      <div className="flex flex-col gap-4">
+        <h3 className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
+          {title}
+        </h3>
+        <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+          {description}
+        </p>
       </div>
     </div>
   );

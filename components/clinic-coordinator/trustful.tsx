@@ -1,5 +1,7 @@
 import { Icons } from "@/components/ui/icons";
 
+import { Section } from "../section";
+
 interface TrustfulProps {}
 
 const fixtures = [
@@ -19,20 +21,21 @@ const fixtures = [
 
 export function Trustful(props: TrustfulProps) {
   return (
-    <section className="py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
+    <Section className="bg-[#f7f7f7]">
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="my-12 text-3xl font-bold tracking-tighter tablet:text-5xl">
+          {/* TODO: update tracking for headline if design is updated */}
+          <h2 className="font-kr text-[30px] font-extrabold leading-[30px] tracking-[-1.6px] text-foreground">
             믿을 수 있는 데이터 보안과 안정적인 서비스
           </h2>
         </header>
-        <div className="my-12 grid grid-cols-2 gap-6">
-          {fixtures.map((f) => (
-            <Feature key={f.title} {...f} />
+        <div className="mt-[72px] grid grid-cols-2 gap-10">
+          {fixtures.map((fixture) => (
+            <Feature key={fixture.title} {...fixture} />
           ))}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }
 
@@ -46,18 +49,16 @@ function Feature({ icon, title, description, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
-    <div className="flex gap-7 rounded-[20px] border-2 bg-[#f7f7f7] p-9">
-      <div className="hidden items-center justify-center self-start rounded-xl border-2 bg-white p-3.5 tablet:flex">
-        <Icon className="h-6 w-6" />
-      </div>
-      <div className="space-y-2">
-        <h2 className="text-[22px] font-semibold tracking-tight text-accent-foreground">
+    <div className="flex flex-col gap-4">
+      <header className="flex flex-col gap-4">
+        <Icon className="h-8 w-8 stroke-[1.5px]" />
+        <p className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
           {title}
-        </h2>
-        <p className="text-pretty text-sm text-accent-foreground">
-          {description}
         </p>
-      </div>
+      </header>
+      <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+        {description}
+      </p>
     </div>
   );
 }
