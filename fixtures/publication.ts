@@ -2,8 +2,10 @@
 export default [
   {
     venue: "EMNLP 2023",
+    venueTitle: "EMNLP",
     title: "Analyzing Norm Violations in Live-Stream Chat",
     link: "https://arxiv.org/abs/2305.10731",
+    year: "2023",
     authors: [
       "Jihyung Moon*",
       "Dong-Ho Lee*",
@@ -20,6 +22,8 @@ export default [
   },
   {
     venue: "EMNLP 2023",
+    venueTitle: "EMNLP",
+    year: "2023",
     title:
       "Temporal Knowledge Graph Forecasting Without Knowledge Using In-Context Learning",
     link: "https://arxiv.org/abs/2305.10613",
@@ -35,6 +39,8 @@ export default [
   },
   {
     venue: "ACL 2023",
+    venueTitle: "ACL",
+    year: "2023",
     title:
       "Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation",
     authors: [
@@ -52,6 +58,8 @@ export default [
   },
   {
     venue: "ACL 2023 demo",
+    venueTitle: "ACL",
+    year: "2023",
     title:
       "XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models",
     authors: [
@@ -73,6 +81,8 @@ export default [
   },
   {
     venue: "EACL 2023",
+    venueTitle: "EACL",
+    year: "2023",
     title:
       "AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction",
     abstract: `Deep neural models for low-resource named entity recognition (NER) have shown impressive results by leveraging distant super-vision or other meta-level information (e.g. explanation). However, the costs of acquiring such additional information are generally prohibitive, especially in domains where existing resources (e.g. databases to be used for distant supervision) may not exist. In this paper, we present a novel two-stage framework (AutoTriggER) to improve NER performance by automatically generating and leveraging "entity triggers" which are essentially human-readable clues in the text that can help guide the model to make better decisions. Thus, the framework is able to both create and leverage auxiliary supervision by itself. Through experiments on three well-studied NER datasets, we show that our automatically extracted triggers are well-matched to human triggers, and AutoTriggER improves performance over a RoBERTa-CRFarchitecture by nearly 0.5 F1 points on average and much more in a low resource setting.`,
@@ -92,6 +102,8 @@ export default [
   },
   {
     venue: "ACL 2022",
+    venueTitle: "ACL",
+    year: "2022",
     title:
       "Good Examples Make a Faster Learner: Simple Demonstration-based Learning for Low-resource NER",
     authors: [
@@ -112,6 +124,8 @@ export default [
   },
   {
     venue: "ACL 2022",
+    venueTitle: "ACL",
+    year: "2022",
     title:
       "Leveraging Visual Knowledge in Language Tasks: An Empirical Study on Intermediate Pre-training for Cross-Modal Knowledge Transfer",
     abstract:
@@ -127,6 +141,8 @@ export default [
   },
   {
     venue: "EMNLP 2022",
+    venueTitle: "EMNLP",
+    year: "2022",
     title: "KOLD: Korean Offensive Language Dataset",
     authors: [
       "Younghoon Jeong",
@@ -143,6 +159,8 @@ export default [
   },
   {
     venue: "Big Bench",
+    venueTitle: "Big Bench",
+    year: "2022",
     title:
       "Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",
     abstract: `Language models demonstrate both quantitative improvement and new qualitative capabilities with increasing scale. Despite their potentially transformative impact, these new capabilities are as yet poorly characterized. In order to inform future research, prepare for disruptive new model capabilities, and ameliorate socially harmful effects, it is vital that we understand the present and near-future capabilities and limitations of language models. To address this challenge, we introduce the Beyond the Imitation Game benchmark (BIG-bench). BIG-bench currently consists of 204 tasks, contributed by 442 authors across 132 institutions. Task topics are diverse, drawing problems from linguistics, childhood development, math, common-sense reasoning, biology, physics, social bias, software development, and beyond. BIG-bench focuses on tasks that are believed to be beyond the capabilities of current language models. We evaluate the behavior of OpenAI's GPT models, Google-internal dense transformer architectures, and Switch-style sparse transformers on BIG-bench, across model sizes spanning millions to hundreds of billions of parameters. In addition, a team of human expert raters performed all tasks in order to provide a strong baseline. Findings include: model performance and calibration both improve with scale, but are poor in absolute terms (and when compared with rater performance); performance is remarkably similar across model classes, though with benefits from sparsity; tasks that improve gradually and predictably commonly involve a large knowledge or memorization component, whereas tasks that exhibit "breakthrough" behavior at a critical scale often involve multiple steps or components, or brittle metrics; social bias typically increases with scale in settings with ambiguous context, but this can be improved with prompting.`,
@@ -158,6 +176,8 @@ export default [
   },
   {
     venue: "EMNLP 2021",
+    venueTitle: "EMNLP",
+    year: "2021",
     title: "Dimensional Emotion Detection from Categorical Emotion",
     link: "https://aclanthology.org/2021.emnlp-main.358",
     abstract:
@@ -173,6 +193,8 @@ export default [
   },
   {
     venue: "Neurips 2021 Dataset",
+    venueTitle: "Neurips",
+    year: "2021",
     title: "KLUE: Korean Language Understanding Evaluation",
     abstract:
       "We introduce Korean Language Understanding Evaluation (KLUE) benchmark. KLUE is a collection of eight Korean natural language understanding (NLU) tasks, including Topic Classification, Semantic Textual Similarity, Natural Language Inference, Named Entity Recognition, Relation Extraction, Dependency Parsing, Machine Reading Comprehension, and Dialogue State Tracking. We create all of the datasets from scratch in a principled way. We design the tasks to have diverse formats and each task to be built upon various source corpora that respect copyrights. Also, we propose suitable evaluation metrics and organize annotation protocols in a way to ensure quality. To prevent ethical risks in KLUE, we proactively remove examples reflecting social biases, containing toxic content or personally identifiable information (PII). Along with the benchmark datasets, we release pretrained language models (PLM) for Korean, KLUE-BERT and KLUERoBERTa, and find KLUE-RoBERTaLARGE outperforms other baselines including multilingual PLMs and existing open-source Korean PLMs. The fine-tuning recipes and the creation of similar resources for other languages. KLUE is available at https://klue-benchmark.com/.",
@@ -213,6 +235,7 @@ export default [
   },
   {
     venue: "ICLR 2021",
+    year: "2021",
     title:
       "Pre-training Text-to-Text Transformers for Concept-centric Common Sense",
     abstract:
@@ -229,6 +252,7 @@ export default [
   },
   {
     venue: "EMNLP 2020",
+    year: "2020",
     title: "Suicidal Risk Detection for Military Personnel",
     abstract:
       "We analyze social media for detecting the suicidal risk of military personnel, which is especially crucial for countries with compulsory military service such as the Republic of Korea. From a widely-used Korean social Q&A site, we collect posts containing military-relevant content written by active-duty military personnel. We then annotate the posts with two groups of experts: military experts and mental health experts. Our dataset includes 2,791 posts with 13,955 corresponding expert annotations of suicidal risk levels, and this dataset is available to researchers who consent to research ethics agreement. Using various fine-tuned state-of-the-art language models, we predict the level of suicide risk, reaching .88 F1 score for classifying the risks.",
@@ -237,6 +261,7 @@ export default [
   },
   {
     venue: "ACL 2020",
+    year: "2020",
     title:
       "TriggerNER: Learning with Entity Triggers as Explanations for Named Entity Recognition",
     abstract:
@@ -254,6 +279,7 @@ export default [
   },
   {
     venue: "ACL 2020 Demo",
+    year: "2020",
     title:
       "LEAN-LIFE: A Label-Efficient Annotation Framework Towards Learning from Explanation",
     abstract:
@@ -272,6 +298,7 @@ export default [
   },
   {
     venue: "ACL 2020 workshop",
+    year: "2020",
     title:
       "BEEP! Korean Corpus of Online News Comments for Toxic Speech Detection",
     link: "https://aclanthology.org/2020.socialnlp-1.4.pdf",
@@ -282,6 +309,7 @@ export default [
 
   {
     venue: "ACL 2019 Demo",
+    year: "2019",
     title:
       "AlpacaTag: An Active Learning-based Crowd Annotation Framework for Sequence Tagging",
     abstract:
@@ -297,6 +325,7 @@ export default [
   },
   {
     venue: "NAACL 2019",
+    year: "2019",
     title:
       "Conversation Model Fine-Tuning for Classifying Client Utterances in Counseling Dialogues",
     abstract:
@@ -307,6 +336,7 @@ export default [
   },
   {
     venue: "ACL 2018",
+    year: "2018",
     title: "Subword-level Word Vector Representations for Korean",
     abstract:
       "Research on distributed word representations is focused on widely-used languages such as English. Although the same methods can be used for other languages, language-specific knowledge can enhance the accuracy and richness of word vector representations. In this paper, we look at improving distributed word representations for Korean using knowledge about the unique linguistic structure of Korean. Specifically, we decompose Korean words into the jamo-level, beyond the character-level, allowing a systematic use of subword information. To evaluate the vectors, we develop Korean test sets for word similarity and analogy and make them publicly available. The results show that our simple method outperforms word2vec and character-level Skip-Grams on semantic and syntactic similarity and analogy tasks and contributes positively toward downstream NLP tasks such as sentiment analysis.",
@@ -322,6 +352,7 @@ export default [
   },
   {
     venue: "EMNLP 2017",
+    year: "2017",
     title: "Rotated Word Vector Representations and their Interpretability",
     abstract:
       "Vector representation of words improves performance in various NLP tasks, but the high dimensional word vectors are very difficult to interpret. We apply several rotation algorithms to the vector representation of words to improve the interpretability. Unlike previous approaches that induce sparsity, the rotated vectors are interpretable while preserving the expressive performance of the original vectors. Furthermore, any prebuilt word vector representation can be rotated for improved interpretability. We apply rotation to skipgrams and glove and compare the expressive power and interpretability with the original vectors and the sparse overcomplete vectors. The results show that the rotated vectors outperform the original and the sparse overcomplete vectors for interpretability and expressiveness tasks.",

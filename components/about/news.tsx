@@ -1,51 +1,87 @@
 import Link from "next/link";
 
-import { FadeIn } from "@/components/animated/fade-in";
-import { PublicationOrNewsCard } from "@/components/publication-or-news-card";
+import { Section } from "@/components/section";
+import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 
-interface NewsProps {}
+interface AboutNewsProps {}
 
-export function News(props: NewsProps) {
+const news = [
+  {
+    title: "소프트리에이아이, 'AI 병원코디' 출시…환자 맞춤형 응대 서비스 제공",
+    source: "머니투데이",
+    publishedAt: "2024년 2월 27일",
+    href: "https://news.mt.co.kr/mtview.php?no=2024022710183532148&type=1",
+  },
+  {
+    title: "소프트리AI, 휴마트컴퍼니와 멘탈케어용 AI챗봇 개발 MOU 체결",
+    source: "머니투데이",
+    publishedAt: "2023년 7월 18일",
+    href: "https://news.mt.co.kr/mtview.php?no=2023071808492546921&type=1",
+  },
+  {
+    title: "[쫌아는기자들] 아시아 10인의 여성 창업자, 그들의 이야기",
+    source: "조선일보",
+    publishedAt: "2022년 12월 9일",
+    href: "https://www.chosun.com/economy/smb-venture/2022/12/09/BYRKTQXLH5AOZMDD34TFWM5VMA/",
+  },
+  {
+    title: "인공지능 스타트업 ‘소프트리에이아이’, KISO 신규 가입",
+    source: "KISO 저널",
+    publishedAt: "2022년 9월 27일",
+    href: "https://journal.kiso.or.kr/?p=11827",
+  },
+  {
+    title: "소프트리에이아이, Google Founders Academy 선정",
+    source: "구글코리아 블로그",
+    publishedAt: "2022년 9월 6일",
+    href: "https://blog.google/intl/ko-kr/company-news/outreach-initiatives/2022_09_google-for-startups-founders-academy/",
+  },
+];
+
+export function AboutNews(props: AboutNewsProps) {
   return (
-    <FadeIn className="bg-[#fafafa] py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
+    <Section>
       <div className="container">
-        <header>
-          <FadeIn>
-            <h2 className="my-12 text-center text-3xl font-bold tracking-tighter tablet:text-5xl">
-              Our News
-            </h2>
-          </FadeIn>
-        </header>
-        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2 desktop:grid-cols-4">
-          <FadeIn delay={0.05}>
-            <PublicationOrNewsCard
-              meta="Jul 18, 2023"
-              title="소프트리AI, 휴마트컴퍼니와 멘탈케어용 AI챗봇 개발 MOU 체결"
-            />
-          </FadeIn>
-          <FadeIn delay={0.1}>
-            <PublicationOrNewsCard
-              meta="Dec 9, 2022"
-              title="[쫌아는기자들] 아시아 10인의 여성 창업자, 그들의 이야기"
-            />
-          </FadeIn>
-          <FadeIn delay={0.15}>
-            <PublicationOrNewsCard
-              meta="Sept 27, 2022"
-              title="인공지능 스타트업 ‘소프트리에이아이’, KISO 신규 가입"
-            />
-          </FadeIn>
-          <FadeIn delay={0.2} className="col-span-1 row-span-1">
-            <Link className="h-full w-full" href="/news">
-              <div className="group flex h-full min-h-[212px] items-center justify-center bg-[#e7e5e47f] p-6 py-0 text-base font-medium text-card-foreground desktop:p-9">
-                SoftlyAI 뉴스 더보기{" "}
-                <Icons.arrowRight className="h-6 w-6 translate-x-2 text-card-foreground transition-transform group-hover:translate-x-3" />
-              </div>
-            </Link>
-          </FadeIn>
+        <h2 className="text-center text-headline2 font-extrabold tracking-[-1.5px]">
+          News
+        </h2>
+        <div className="mx-auto mt-[72px] flex max-w-[896px] flex-col gap-12 px-8">
+          <ul>
+            {news.map((newsItem) => (
+              <li
+                className="flex items-center justify-between gap-4 py-1"
+                key={newsItem.title}
+              >
+                <Link
+                  className="flex-1 font-kr text-base font-medium leading-7 tracking-[-0.6px] text-foreground hover:underline"
+                  target="_blank"
+                  href={newsItem.href}
+                >
+                  {newsItem.title}
+                </Link>
+                <div className="flex items-center gap-1.5 font-kr text-xs text-muted-foreground">
+                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
+                    {newsItem.source}
+                  </p>
+                  <span>•</span>
+                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
+                    {newsItem.publishedAt}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <div className="flex justify-center">
+            <Button variant="link" asChild>
+              <Link href="/news">
+                뉴스 더보기
+                <Icons.arrowRight className="h-3.5 w-3.5 text-foreground" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
-    </FadeIn>
+    </Section>
   );
 }

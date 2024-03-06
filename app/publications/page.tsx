@@ -3,6 +3,7 @@ import publications from "@/fixtures/publication";
 
 import { FadeIn } from "@/components/animated/fade-in";
 import { Publication } from "@/components/publication";
+import { Section } from "@/components/section";
 
 export const metadata: Metadata = {
   title: "Publications",
@@ -13,32 +14,22 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section>
-        <FadeIn
-          noVertical
-          className="container space-y-4 pb-[80px] pt-[120px] desktop:pb-[120px] desktop:pt-[160px]"
-        >
-          <FadeIn noVertical delay={0.02}>
-            <h2 className="text-[32px] font-semibold tracking-tight desktop:text-5xl">
-              Publications
-            </h2>
-          </FadeIn>
-          <FadeIn noVertical delay={0.04}>
-            <p className="text-sm leading-6 desktop:text-[18px]">
-              SoftlyAI의 최신 연구들을 탐색해보세요.
-            </p>
-          </FadeIn>
-        </FadeIn>
+      <section className="bg-[#f7f7f7]">
+        <div className="container py-[88px]">
+          <h2 className="text-headline2 font-extrabold tracking-[-1.5px]">
+            Publications
+          </h2>
+        </div>
       </section>
-      <section className="border-t py-10 desktop:py-20">
-        <div className="container space-y-6 ">
+      <Section>
+        <div className="container space-y-12">
           {publications.map((publication) => (
             <FadeIn key={publication.title.replace(/\s+/g, "-").toLowerCase()}>
               <Publication {...publication} />
             </FadeIn>
           ))}
         </div>
-      </section>
+      </Section>
     </>
   );
 }

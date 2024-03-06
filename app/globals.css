@@ -99,7 +99,7 @@
 }
 
 .author {
-  @apply text-card-foreground underline decoration-primary underline-offset-[5px];
+  @apply font-medium text-foreground;
 }
 
 .bg-feature-card {
