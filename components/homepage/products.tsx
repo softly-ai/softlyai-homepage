@@ -12,7 +12,8 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-headline2 font-extrabold text-foreground">
+          {/* TODO: update tracking for headline if design is updated */}
+          <h2 className="text-headline2 font-extrabold tracking-[-1.5px] text-foreground">
             Meet our products
           </h2>
         </header>
@@ -20,13 +21,23 @@ export function Products(props: ProductsProps) {
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
-            imgSrc="/images/product-3.png"
+            imgSrc="/images/product-3.svg"
+            descriptions={[
+              "디지털 헬스케어 서비스 내에 AI 병원코디네이터를 구축할 수 있도록 API 형태로 제공합니다",
+              "의료 전문 지식, 서비스 운영 방침, 서비스 컨텐츠 등 주요 자료들을 바탕으로 고객 맞춤형 상담 환경을 구축합니다",
+              "고객의 단순 문의 사항 응대부터 의료 기관 및 전문가 추천, 일정 예약 등 다양한 역할을 제공할 수 있습니다",
+            ]}
           />
 
           <ProductBento
             {...ctaConfigV2.products.aiLookUp}
             ctaText="Try for free"
-            imgSrc="/images/product-4.png"
+            imgSrc="/images/product-4.svg"
+            descriptions={[
+              "상장 기업 투자자, 자산운용사 등 투자 전문가들의 기업 분석을 위한 AI 어시스턴트입니다",
+              "DART, EDGAR에 공시된 자료를 바탕으로 주석에 있는 정보까지 취득할 수 있습니다",
+              "엑셀에서 바로 활용할 수 있는 형태로 추출할 수 있습니다",
+            ]}
           />
         </div>
       </div>
@@ -41,6 +52,7 @@ interface BentoProps {
   href: string;
   ctaText: string;
   external: boolean;
+  descriptions: string[];
 }
 
 function ProductBento({
@@ -50,6 +62,7 @@ function ProductBento({
   href,
   external,
   ctaText,
+  descriptions,
 }: BentoProps) {
   return (
     <div className="w-full rounded-xl">
@@ -72,23 +85,20 @@ function ProductBento({
               <p className="text-xs font-medium text-muted-foreground">
                 {forWhom}
               </p>
-              <h2 className="text-pretty text-headline3 font-extrabold">
+              <h2 className="text-pretty text-headline3 font-extrabold tracking-[-0.15px] text-card-foreground">
                 {label}
               </h2>
             </div>
             <ul className="ml-4 space-y-2">
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Repellendus neque ducimus iure?
-              </li>
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Repellendus neque ducimus iure?
-              </li>
-              <li className="list-outside list-disc text-pretty text-sm font-light text-secondary-foreground/90">
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Repellendus neque ducimus iure?
-              </li>
+              {descriptions.map((desc, i) => (
+                <li
+                  key={i}
+                  // eslint-disable-next-line tailwindcss/no-contradicting-classname
+                  className="list-outside list-disc text-pretty font-kr text-sm font-[350] tracking-[-0.05px] text-[rgba(12,10,9,0.9)]"
+                >
+                  {desc}
+                </li>
+              ))}
             </ul>
           </div>
           <div className="mt-6 tablet:mt-0">
