@@ -352,7 +352,7 @@ export function LogoRails(props: LogoRailsProps) {
   return (
     <section
       ref={sectionRef}
-      className="container relative overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)0%,rgb(0,0,0)25%,rgb(0,0,0)75%,rgba(0,0,0,0)100%)] tablet:my-20"
+      className="container relative my-14 overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)0%,rgb(0,0,0)10%,rgb(0,0,0)90%,rgba(0,0,0,0)100%)] tablet:my-20"
     >
       <ul
         ref={containerRef}
@@ -360,7 +360,7 @@ export function LogoRails(props: LogoRailsProps) {
       >
         {logoNames.map((logo, index) => (
           <div
-            className="relative z-0 h-12 min-w-[80px] tablet:h-[42.56px] tablet:min-w-[112px]"
+            className="relative z-0 h-[32.45px] min-w-[112px] opacity-70 tablet:h-[42.56px]"
             key={`${logo}_${index}`}
           >
             <Image fill src={`/images/logos/${logo}.svg`} alt={logo} />
