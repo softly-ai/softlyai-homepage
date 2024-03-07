@@ -43,9 +43,7 @@ export function AboutNews(props: AboutNewsProps) {
   return (
     <Section>
       <div className="container">
-        <h2 className="text-center text-headline2 font-extrabold tracking-[-1.5px]">
-          News
-        </h2>
+        <h2 className="text-center text-headline2 font-extrabold">News</h2>
         <div className="mx-auto mt-[72px] flex max-w-[896px] flex-col gap-12 px-8">
           <ul>
             {news.map((newsItem) => (
@@ -54,20 +52,16 @@ export function AboutNews(props: AboutNewsProps) {
                 key={newsItem.title}
               >
                 <Link
-                  className="flex-1 font-kr text-base font-medium leading-7 tracking-[-0.6px] text-foreground hover:underline"
+                  className="flex-1 font-kr text-base font-medium leading-7 text-foreground hover:underline"
                   target="_blank"
                   href={newsItem.href}
                 >
                   {newsItem.title}
                 </Link>
-                <div className="flex items-center gap-1.5 font-kr text-xs text-muted-foreground">
-                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
-                    {newsItem.source}
-                  </p>
-                  <span>•</span>
-                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
-                    {newsItem.publishedAt}
-                  </p>
+                <div className="flex min-w-[180px] shrink-0 items-center justify-end gap-1.5 font-kr text-xs text-muted-foreground">
+                  <p>{newsItem.source}</p>
+                  <span className="font-sans">•</span>
+                  <p>{newsItem.publishedAt}</p>
                 </div>
               </li>
             ))}
@@ -76,7 +70,7 @@ export function AboutNews(props: AboutNewsProps) {
             <Button variant="link" asChild>
               <Link href="/news">
                 뉴스 더보기
-                <Icons.arrowRight className="h-3.5 w-3.5 text-foreground" />
+                <Icons.arrowRight className="h-3.5 w-3.5" />
               </Link>
             </Button>
           </div>

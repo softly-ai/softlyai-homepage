@@ -25,70 +25,62 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
 
   if (navItem.external && navItem.href) {
     return (
-      <Button variant="ghost" size="sm" asChild>
-        <Link target="_blank" href={navItem.href}>
-          {navItem.label}
-        </Link>
-      </Button>
+      <Link
+        className="inline-flex h-9 items-center gap-1.5 px-4 text-[13px] font-medium leading-[18px] text-foreground transition-all hover:opacity-60"
+        target="_blank"
+        href={navItem.href}
+      >
+        {navItem.label}
+      </Link>
     );
   }
 
   return (
     <Popover open={isOpen} onOpenChange={setIsOpen}>
-      <Button size="sm" variant="ghost" asChild>
-        <PopoverTrigger>
-          <p className="text-[13px] ">{navItem.label}</p>
-          <Icons.chevronDown
-            className={cn(
-              "h-3.5 w-3.5 text-muted-foreground transition-all",
-              isOpen && "rotate-180",
-            )}
-          />
-        </PopoverTrigger>
-      </Button>
+      <PopoverTrigger
+        className={cn(
+          "inline-flex h-9 items-center gap-1.5 px-4 text-[13px] font-medium leading-[18px] text-foreground transition-all hover:opacity-60",
+          isOpen && "opacity-60",
+        )}
+      >
+        <p>{navItem.label}</p>
+        <Icons.chevronDown
+          className={cn("h-3.5 w-3.5 transition-all", isOpen && "rotate-180")}
+        />
+      </PopoverTrigger>
       <PopoverContent
         align="start"
         className={cn(
-          "flex flex-col rounded-xl p-2 shadow-[0_4px_6px_0_rgba(0,0,0,0.09)]",
+          "flex flex-col rounded-xl border-[0.5px] p-2 shadow-[0_4px_6px_0_rgba(0,0,0,0.09)]",
           navItem.links && "w-[160px]",
           navItem.products && "w-[280px]",
         )}
       >
         {navItem.links &&
           navItem.links.map((link) => (
-            <Button
+            <Link
               key={link.label}
-              size="sm"
-              variant="ghost"
-              asChild
-              className="justify-start"
+              target={link.external ? "_blank" : "_self"}
+              className="inline-flex p-2 text-sm font-medium transition-opacity hover:opacity-60"
+              onClick={handleTogglePopover}
+              href={link.href}
             >
-              <Link
-                target={link.external ? "_blank" : "_self"}
-                onClick={handleTogglePopover}
-                href={link.href}
-              >
-                {link.label}
-              </Link>
-            </Button>
+              {link.label}
+            </Link>
           ))}
         {navItem.products &&
           navItem.products.map((product) => (
             <Link
-              className="inline-flex h-16 items-center rounded-lg transition-colors hover:bg-muted"
+              className="inline-flex flex-col p-2 transition-opacity hover:opacity-60"
               target={product.external ? "_blank" : "_self"}
               onClick={handleTogglePopover}
               key={product.title}
               href={product.href}
             >
-              <div className="space-y-1.5 px-4">
-                <h2 className="text-[13px] font-medium leading-[18px]">
-                  {product.title}
-                </h2>
-                <p className="text-xs text-muted-foreground">
-                  {product.description}
-                </p>
-              </div>
+              <h2 className="text-sm font-medium">{product.title}</h2>
+              <p className="font-kr text-2xs text-secondary-foreground">
+                {product.description}
+              </p>
             </Link>
           ))}
       </PopoverContent>

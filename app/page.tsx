@@ -20,7 +20,7 @@ export default function Home() {
       <TechnicalSafety />
       <CTA
         mainText={
-          <h2 className="text-[28px] font-extrabold leading-[34px] tracking-[-1.5px] text-[#f1f1f1]">
+          <h2 className="w-full max-w-[429px] text-[28px] font-extrabold leading-[34px] tracking-[-1.5px] text-[#f1f1f1]">
             Work with your
             <span className="block">AI associates today</span>
           </h2>

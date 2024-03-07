@@ -28,7 +28,7 @@ export default function SiteHeader() {
   return (
     <div
       className={cn(
-        "sticky top-0 z-50 flex h-16 w-full items-center justify-center bg-white shadow-none transition-shadow",
+        "sticky top-0 z-50 flex h-[var(--header-height)] w-full items-center justify-center bg-white shadow-none transition-shadow",
         isScrolled && "shadow-[0_1px_4px_0_rgba(91,91,91,.1)]",
       )}
     >

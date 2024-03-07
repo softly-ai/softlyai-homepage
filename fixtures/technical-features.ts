@@ -12,12 +12,12 @@ export default [
     icon: "folderSearch",
     value: "Advanced search",
     description:
-      "활용 도메인에서 ChatGPT보다 정확도가 1.5배 높은 답변을 생성하고, 주어진 질문에 대해 근거 정보를 잘 찾습니다.",
+      "텍스트, 숫자를 포함한 비정형 데이터에 대해 ChatGPT보다 1.5배 정확한 답변을 생성합니다.",
   },
   {
     icon: "doubleCheck",
     value: "Less Hallucination",
     description:
-      "고객이 제공한 양질의 정보를 기반으로 정확한 답변을 생성합니다. 정확한 답변을 생성하기에 근거가 충분하지 않다면, ‘모른다’는 답변을 생성할 수 있습니다.",
+      "검증된 정보를 기반으로 답변을 생성합니다. 정확한 답변을 생성하기에 근거가 충분하지 않다면, ‘모른다’는 답변을 생성할 수 있습니다.",
   },
 ] as Feature[];

@@ -7,7 +7,7 @@ interface HomepageHeroProps {}
 
 export function HomepageHero(props: HomepageHeroProps) {
   return (
-    <Section className="tablet:pb-20 tablet:pt-[140px]">
+    <Section className="pb-14 pt-[90px] tablet:pb-20 tablet:pt-[140px]">
       <div className="container flex flex-col items-center">
         <div className="inline-flex gap-1 rounded-sm bg-muted px-3 py-1.5 text-xs">
           <span className="font-bold text-card-foreground">
@@ -15,16 +15,18 @@ export function HomepageHero(props: HomepageHeroProps) {
           </span>
           ChatGPT
         </div>
-        <div className="text-group mt-10">
-          <h2 className="max-w-2xl text-balance text-center text-headline1 font-extrabold">
-            AI Associates for Professionals
+        <div className="text-group mt-9 tablet:mt-10">
+          <h2 className="text-balance text-center text-headline2 font-extrabold tracking-[-1.5px] tablet:text-headline1">
+            AI Associates <span className="block">for Professionals</span>
           </h2>
-          <p className="mt-8 text-balance text-center text-sm font-light">
-            Start an information-intensive and engaging conversation
-            <span className="block">with your custom AI</span>
+          <p className="mt-7 text-balance text-center text-sm font-light">
+            Start streamlining your workflows
+            <span className="block">
+              and focus on what matters the most with our AI associates
+            </span>
           </p>
         </div>
-        <div className="mt-[60px] flex gap-4">
+        <div className="mt-14 flex flex-col gap-2 tablet:mt-[60px] tablet:flex-row tablet:gap-4">
           <Button size="sm" variant="dark" asChild>
             <Link href="/ai-clinic-coordinator">For Healthcare Providers</Link>
           </Button>

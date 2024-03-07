@@ -12,7 +12,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
     <Section>
       <div className="container">
         <h2 className="text-center text-headline2 font-extrabold tracking-[-1.5px]">
-          News
+          Publications
         </h2>
         <div className="mx-auto mt-[72px] flex max-w-[896px] flex-col gap-12 px-8">
           <ul>
@@ -29,13 +29,9 @@ export function AboutPublications(props: AboutPublicationsProps) {
                   {publication.title}
                 </Link>
                 <div className="flex min-w-[100px] shrink-0 items-center justify-end gap-1.5 font-kr text-xs text-muted-foreground">
-                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
-                    {publication.venueTitle}
-                  </p>
-                  <span>•</span>
-                  <p className="font-kr text-sm font-light leading-5 tracking-[-0.05px] text-secondary-foreground">
-                    {publication.year}
-                  </p>
+                  <p>{publication.venueTitle}</p>
+                  <span className="font-sans">•</span>
+                  <p>{publication.year}</p>
                 </div>
               </li>
             ))}

@@ -1,7 +1,7 @@
 /* eslint-disable tailwindcss/classnames-order */
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 
 interface LogoRailsProps {}
@@ -283,16 +283,80 @@ const logoNames = [
   "shinwoo",
   "vision",
   "google",
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lk-partners",
+  "shinwoo",
+  "vision",
+  "google",
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lk-partners",
+  "shinwoo",
+  "vision",
+  "google",
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lk-partners",
+  "shinwoo",
+  "vision",
+  "google",
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lk-partners",
+  "shinwoo",
+  "vision",
+  "google",
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lk-partners",
+  "shinwoo",
+  "vision",
+  "google",
 ];
 
 export function LogoRails(props: LogoRailsProps) {
+  const sectionRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLUListElement>(null);
 
   return (
-    <section className="relative overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-200px),transparent_100%)] tablet:my-20">
+    <section
+      ref={sectionRef}
+      className="container relative overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)0%,rgb(0,0,0)25%,rgb(0,0,0)75%,rgba(0,0,0,0)100%)] tablet:my-20"
+    >
       <ul
         ref={containerRef}
-        className="relative flex animate-infinite-x-scroll justify-between gap-8 tablet:gap-16 "
+        className="relative flex animate-infinite-x-scroll justify-between gap-12"
       >
         {logoNames.map((logo, index) => (
           <div

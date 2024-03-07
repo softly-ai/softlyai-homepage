@@ -2,6 +2,8 @@ import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
 
+import { cn } from "@/lib/utils";
+
 import { Section } from "@/components/section";
 import { Button } from "@/components/ui/button";
 
@@ -12,12 +14,11 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          {/* TODO: update tracking for headline if design is updated */}
-          <h2 className="text-headline2 font-extrabold tracking-[-1.5px] text-foreground">
+          <h2 className="text-headline2 font-extrabold text-foreground">
             Meet our products
           </h2>
         </header>
-        <div className="mt-12 flex max-w-4xl flex-col gap-6 tablet:mt-[72px]">
+        <div className="flex max-w-4xl flex-col gap-6 tablet:mt-[72px]">
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
@@ -66,26 +67,28 @@ function ProductBento({
 }: BentoProps) {
   return (
     <div className="w-full rounded-xl">
-      <div className="grid h-full grid-cols-1 justify-between gap-0 tablet:grid-cols-2 tablet:gap-10 tablet:px-8">
+      <div className="grid h-full grid-cols-2 justify-between gap-10 px-8">
         <div className="img-box flex-1">
           {imgSrc && (
             <div className="relative aspect-square h-full w-full">
               <div
-                className="absolute left-0 top-0 aspect-[inherit] h-full w-full rounded-xl"
+                className={cn(
+                  "absolute left-0 top-0 aspect-[inherit] h-full w-full rounded-xl",
+                )}
                 style={{
-                  background: `url(${imgSrc}) center center / cover no-repeat`,
+                  background: `url(${imgSrc}) center center / contain no-repeat`,
                 }}
               ></div>
             </div>
           )}
         </div>
-        <div className="flex h-full flex-1 flex-col justify-between py-4 tablet:py-[52px]">
+        <div className="flex h-full flex-1 flex-col justify-between py-[52px]">
           <div className="flex shrink-0 flex-col gap-6">
             <div className="space-y-1">
               <p className="text-xs font-medium text-muted-foreground">
                 {forWhom}
               </p>
-              <h2 className="text-pretty text-headline3 font-extrabold tracking-[-0.15px] text-card-foreground">
+              <h2 className="text-pretty text-headline3 font-extrabold text-card-foreground">
                 {label}
               </h2>
             </div>
@@ -94,7 +97,7 @@ function ProductBento({
                 <li
                   key={i}
                   // eslint-disable-next-line tailwindcss/no-contradicting-classname
-                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px] text-[rgba(12,10,9,0.9)]"
+                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px] text-[rgba(12,10,9,0.9)] marker:text-xs"
                 >
                   {desc}
                 </li>
