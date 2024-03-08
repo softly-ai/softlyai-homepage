@@ -43,22 +43,24 @@ export function AboutNews(props: AboutNewsProps) {
   return (
     <Section>
       <div className="container">
-        <h2 className="text-center text-headline2 font-extrabold">News</h2>
-        <div className="mx-auto mt-[72px] flex max-w-[896px] flex-col gap-12 px-8">
-          <ul>
+        <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          News
+        </h2>
+        <div className="mt-12 space-y-12 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:px-8">
+          <ul className="space-y-4 tablet:space-y-0">
             {news.map((newsItem) => (
               <li
-                className="flex items-center justify-between gap-4 py-1"
+                className="flex flex-col gap-1 py-1 tablet:flex-row tablet:gap-4"
                 key={newsItem.title}
               >
                 <Link
-                  className="flex-1 font-kr text-base font-medium leading-7 text-foreground hover:underline"
+                  className="font-kr font-medium hover:underline tablet:flex-1"
                   target="_blank"
                   href={newsItem.href}
                 >
                   {newsItem.title}
                 </Link>
-                <div className="flex min-w-[180px] shrink-0 items-center justify-end gap-1.5 font-kr text-xs text-muted-foreground">
+                <div className="flex items-center gap-1.5 font-kr text-xs text-muted-foreground tablet:min-w-[100px]">
                   <p>{newsItem.source}</p>
                   <span className="font-sans">•</span>
                   <p>{newsItem.publishedAt}</p>

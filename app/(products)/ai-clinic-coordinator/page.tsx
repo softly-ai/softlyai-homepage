@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ctaConfigV2 } from "@/config/site";
 
 import { AIClinicCoordinatorHero } from "@/components/ai-clinic-coordinator/hero";
+import { MobileScrollAnimation } from "@/components/ai-clinic-coordinator/mobile-scroll-animation";
 import { FAQ } from "@/components/clinic-coordinator/faq";
 import { ProductDemo } from "@/components/clinic-coordinator/product-demo";
 import { Revolutionize } from "@/components/clinic-coordinator/revolutionize";
@@ -15,7 +16,7 @@ export default function AIClinicCoordinatorPage() {
     <>
       <AIClinicCoordinatorHero />
       <Revolutionize />
-      <ProductDemo />
+      <MobileScrollAnimation />
       <Trustful />
       <FAQ />
       <CTA
@@ -26,7 +27,11 @@ export default function AIClinicCoordinatorPage() {
           </h2>
         }
         button={
-          <Button size="sm" className="font-semibold" asChild>
+          <Button
+            size="sm"
+            className="place-self-start font-semibold tablet:place-self-auto"
+            asChild
+          >
             <Link href={ctaConfigV2.homepage.href} target="_blank">
               {ctaConfigV2.homepage.label}
             </Link>

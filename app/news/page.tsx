@@ -1,10 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import news from "@/fixtures/news";
 
-import { FadeIn } from "@/components/animated/fade-in";
-import { News } from "@/components/news";
 import { Section } from "@/components/section";
 
 export const metadata: Metadata = {
@@ -15,25 +14,25 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-[#f7f7f7]">
-        <div className="container py-[88px]">
-          <h2 className="text-headline2 font-extrabold tracking-[-1.5px]">
+      <section className="bg-[#f7f7f7] py-20 tablet:py-[120px]">
+        <div className="container">
+          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-[44px] tablet:leading-[48px]">
             News
-          </h2>
+          </h1>
         </div>
       </section>
       <Section>
-        <div className="container grid grid-cols-3 gap-x-6 gap-y-12">
+        <div className="container grid gap-x-6 gap-y-12 tablet:grid-cols-3">
           {news.map((news, index) => (
             <Link key={news.title} target="_blank" href={news.href}>
-              <div className="flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.25)]">
-                <div className="relative h-[240px] w-full">
-                  <div
-                    className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-                    style={{
-                      background: `url(${news.imgSrc}) center center / cover no-repeat`,
-                    }}
-                  ></div>
+              <div className="group flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
+                <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
+                  <Image
+                    fill
+                    className="!h-auto transition-transform group-hover:scale-110"
+                    src={news.imgSrc}
+                    alt={news.title}
+                  />
                 </div>
                 <div className="flex flex-col gap-4 p-4">
                   <h3 className="min-h-[56px] font-kr text-lg font-bold tracking-[-0.6px]">

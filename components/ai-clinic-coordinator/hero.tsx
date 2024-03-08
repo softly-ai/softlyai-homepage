@@ -2,23 +2,24 @@ import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
 
-import { Button } from "../ui/button";
+import { Section } from "@/components/section";
+import { Button } from "@/components/ui/button";
 
 interface AIClinicCoordinatorHeroProps {}
 
 export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
   return (
-    <section className="pb-20 pt-[120px]">
+    <Section className="pb-14 pt-20 tablet:pb-20 tablet:pt-[120px]">
       <div className="container flex flex-col items-center">
-        <div className="text-group mt-10">
-          <h2 className="max-w-2xl text-balance text-center text-headline1 font-extrabold">
-            Build in-app AI <span className="block">Clinic Coordinator</span>
+        <div className="text-group">
+          <h2 className="text-balance text-center text-headline2 font-extrabold tracking-[-1.5px] tablet:text-headline1">
+            Build in-app <span className="block">AI Clinic Coordinator</span>
           </h2>
-          <p className="mt-6 text-center font-kr text-base">
+          <p className="mt-5 text-balance text-center tablet:mt-6">
             디지털 헬스케어 서비스를 위한 AI 병원코디네이터
           </p>
         </div>
-        <div className="mt-10">
+        <div className="mt-9 tablet:mt-10">
           <Button size="sm" asChild className="font-bold">
             <Link href={ctaConfigV2.homepage.href}>
               {ctaConfigV2.homepage.label}
@@ -27,7 +28,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
         </div>
       </div>
       <div className="container mt-20 flex justify-between gap-[60px]">
-        <div className="flex flex-col items-end justify-around">
+        <div className="hidden flex-col items-end justify-around tablet:flex">
           <div className="w-[132px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
               접수지 작성
@@ -44,10 +45,10 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             </p>
           </div>
         </div>
-        <div className="flex flex-col">
+        <div className="flex flex-1 flex-col">
           <img src="/images/products/main-video.svg" alt="hero" />
         </div>
-        <div className="flex flex-col items-start justify-around">
+        <div className="hidden flex-col items-start justify-around tablet:flex">
           <div className="w-[172px] border-t-[1.5px]">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
               24/7 상시 대응
@@ -60,6 +61,6 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </div>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

@@ -32,24 +32,24 @@ export function AboutPosts(props: AboutPostsProps) {
   return (
     <Section>
       <div className="container">
-        <h2 className="text-center text-headline2 font-extrabold tracking-[-1.5px]">
+        <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
           Posts
         </h2>
-        <div className="mt-[72px] flex flex-col justify-center gap-12">
-          <div className="grid grid-cols-3 gap-6">
+        <div className="mt-12 space-y-12 tablet:mx-auto tablet:mt-[72px]">
+          <div className="grid grid-cols-1 gap-6 tablet:grid-cols-3">
             {posts.map((post, index) => (
               <Link key={post.title} target="_blank" href={post.link}>
-                <div className="group flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow ">
+                <div className="group flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
                   <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                     <Image
                       fill
-                      className="transition-transform group-hover:scale-110"
+                      className="!h-auto transition-transform group-hover:scale-110"
                       src={post.imgSrc}
                       alt={post.title}
                     />
                   </div>
                   <div className="flex flex-col gap-4 p-4">
-                    <h3 className="min-h-[56px] font-kr text-lg font-bold tracking-[-0.6px]">
+                    <h3 className="min-h-14 font-kr text-lg font-bold tracking-[-0.6px]">
                       {post.title}
                     </h3>
                     <p className="font-kr text-xs text-muted-foreground">

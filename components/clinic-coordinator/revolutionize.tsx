@@ -1,6 +1,8 @@
+import Image from "next/image";
+
 import { cn } from "@/lib/utils";
 
-import { Section } from "../section";
+import { Section } from "@/components/section";
 
 interface RevolutionizeProps {}
 
@@ -30,12 +32,11 @@ export function Revolutionize(props: RevolutionizeProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          {/* TODO: update tracking for headline if design is updated */}
-          <h2 className="font-kr text-[30px] font-extrabold leading-[30px] tracking-[-1.6px] text-foreground">
+          <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
             헬스케어 서비스의 경험을 혁신하세요
           </h2>
         </header>
-        <div className="mt-12 grid grid-cols-3 gap-6 tablet:mt-[72px]">
+        <div className="mt-12 grid gap-12 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">
           {fixtures.map((fixture) => (
             <BentoCard key={fixture.title} {...fixture} />
           ))}
@@ -52,19 +53,19 @@ interface BentoCardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
   return (
-    <div
-      className={cn(
-        "relative flex w-full flex-col gap-6 overflow-hidden rounded-xl",
-        className,
-      )}
-    >
-      <div className="relative aspect-square h-full max-h-[240px] w-full overflow-hidden">
-        <div
-          className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-          style={{
-            background: `url(${imgSrc}) center center / contain no-repeat`,
-          }}
-        ></div>
+    <div className={cn("relative flex w-full flex-col gap-4", className)}>
+      <div
+        style={{
+          boxShadow: "inset 0 0 2px 0 rgba(0,0,0,0.2)",
+        }}
+        className="relative aspect-square h-[240px] w-full overflow-hidden rounded-xl"
+      >
+        <Image
+          className="-z-10 transition-transform group-hover:scale-110"
+          src={imgSrc}
+          alt={title}
+          fill
+        />
       </div>
       <div className="flex flex-col gap-4">
         <h3 className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">

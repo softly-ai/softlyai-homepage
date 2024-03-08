@@ -24,12 +24,11 @@ export function Trustful(props: TrustfulProps) {
     <Section className="bg-[#f7f7f7]">
       <div className="container flex flex-col items-center">
         <header>
-          {/* TODO: update tracking for headline if design is updated */}
-          <h2 className="font-kr text-[30px] font-extrabold leading-[30px] tracking-[-1.6px] text-foreground">
+          <h2 className="text-pretty text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
             믿을 수 있는 데이터 보안과 안정적인 서비스
           </h2>
         </header>
-        <div className="mt-[72px] grid grid-cols-2 gap-10">
+        <div className="mt-12 grid gap-12 tablet:mt-[72px] tablet:grid-cols-2 tablet:gap-10">
           {fixtures.map((fixture) => (
             <Feature key={fixture.title} {...fixture} />
           ))}
@@ -50,8 +49,8 @@ function Feature({ icon, title, description, className }: FeatureCardProps) {
 
   return (
     <div className="flex flex-col gap-4">
-      <header className="flex flex-col gap-4">
-        <Icon className="h-8 w-8 stroke-[1.5px]" />
+      <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
+        <Icon className="h-7 w-7 stroke-[1.5px] tablet:h-8 tablet:w-8" />
         <p className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
           {title}
         </p>

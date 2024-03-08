@@ -42,12 +42,11 @@ export function FAQ(props: FAQProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          {/* TODO: update tracking for headline if design is updated */}
-          <h2 className="font-kr text-[30px] font-extrabold leading-[30px] tracking-[-1.6px] text-foreground">
+          <h2 className="text-pretty text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
             자주 묻는 질문
           </h2>
         </header>
-        <div className="mx-auto mt-[72px] w-full max-w-[752px]">
+        <div className="mx-auto mt-12 w-full max-w-[752px] tablet:mt-[72px]">
           <Accordion type="single" collapsible>
             {questionList.map((faq, index) => (
               <AccordionItem
@@ -55,7 +54,7 @@ export function FAQ(props: FAQProps) {
                 key={`faq_${index}`}
                 value={`faq_${index}`}
               >
-                <AccordionTrigger className="py-5 font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
+                <AccordionTrigger className="text-balance py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-pretty font-kr text-sm tracking-[-0.05px] text-muted-foreground">
@@ -67,32 +66,5 @@ export function FAQ(props: FAQProps) {
         </div>
       </div>
     </Section>
-    // <section className="py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
-    //   <div className="container flex flex-col items-center">
-    //     <header>
-    //       <h2 className="my-12 text-3xl font-bold tracking-tighter tablet:text-5xl">
-    //         자주 묻는 질문
-    //       </h2>
-    //     </header>
-    //     <div className="my-12 w-full max-w-4xl">
-    //       <Accordion type="single" collapsible>
-    //         {questionList.map((faq, index) => (
-    //           <AccordionItem
-    //             className="border-[#e7e5e4] "
-    //             key={`faq_${index}`}
-    //             value={`faq_${index}`}
-    //           >
-    //             <AccordionTrigger className="text-sm font-semibold tracking-tight text-card-foreground tablet:text-xl">
-    //               {faq.question}
-    //             </AccordionTrigger>
-    //             <AccordionContent className="text-sm text-muted-foreground tablet:text-base">
-    //               {faq.answer}
-    //             </AccordionContent>
-    //           </AccordionItem>
-    //         ))}
-    //       </Accordion>
-    //     </div>
-    //   </div>
-    // </section>
   );
 }

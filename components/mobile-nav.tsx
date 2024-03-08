@@ -54,9 +54,6 @@ export function MobileNav({ items, className }: MobileNavProps) {
       </button>
       {isOpen && (
         <nav className="container absolute left-0 top-16  min-h-[calc(100dvh_-_64px)] w-full space-y-2 bg-gradient-to-b from-white to-[#fafafa] py-4">
-          <Button asChild className="w-full font-bold">
-            <Link href="#">Request a demo</Link>
-          </Button>
           <ul className="mobile-nav">
             <Accordion className="w-full" type="single" collapsible>
               {items.map((navItem, index) => (
@@ -64,6 +61,11 @@ export function MobileNav({ items, className }: MobileNavProps) {
               ))}
             </Accordion>
           </ul>
+          <div className="py-[22px] text-center">
+            <Button asChild className="font-bold">
+              <Link href="#">Request a demo</Link>
+            </Button>
+          </div>
         </nav>
       )}
     </div>
@@ -119,14 +121,6 @@ function MobileProductNavItem({ product }: { product: ProductLink }) {
             <h2 className="font-medium text-card-foreground">
               {product.title}
             </h2>
-            {product.version !== "production" && (
-              <Badge
-                variant="outline"
-                className="rounded bg-muted px-2 font-mono text-xs font-black uppercase text-muted-foreground"
-              >
-                {product.version}
-              </Badge>
-            )}
           </header>
           <p className="text-sm text-muted-foreground">{product.description}</p>
         </div>
