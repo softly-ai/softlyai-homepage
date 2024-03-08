@@ -56,12 +56,12 @@ function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
     <div className={cn("relative flex w-full flex-col gap-4", className)}>
       <div
         style={{
-          boxShadow: "inset 0 0 2px 0 rgba(0,0,0,0.2)",
+          boxShadow: "0 0 2px 0 rgba(0,0,0,0.2)",
         }}
-        className="relative aspect-square h-[240px] w-full overflow-hidden rounded-xl"
+        className="relative aspect-square h-[240px] w-full overflow-hidden rounded-xl bg-[#fcfcfc]"
       >
         <Image
-          className="-z-10 transition-transform group-hover:scale-110"
+          className="!h-auto transition-transform group-hover:scale-110"
           src={imgSrc}
           alt={title}
           fill
