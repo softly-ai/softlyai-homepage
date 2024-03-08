@@ -18,7 +18,7 @@ export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
       ref={target}
       className="relative block h-[400vh] py-16 tablet:hidden tablet:py-[88px]"
     >
-      <div className="container sticky top-[calc(64px+20px)] flex flex-col items-center overflow-hidden">
+      <div className="container sticky top-0 flex flex-col items-center overflow-hidden">
         <header>
           <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
             AI 병원코디네이터를 경험해보세요
