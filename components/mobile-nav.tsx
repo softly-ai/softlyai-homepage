@@ -85,12 +85,12 @@ function MobileNavItem(navItem: NavigationItem) {
   if (navItem.external && navItem.href) {
     return (
       <AccordionItem
-        className="border-none py-4 text-base hover:no-underline"
+        className="border-none py-4 text-sm hover:no-underline"
         value={navItem.label}
         asChild
       >
         <Link
-          className="inline-flex w-full text-base font-medium hover:underline active:underline"
+          className="inline-flex w-full text-sm font-medium hover:underline active:underline"
           target="_blank"
           href={navItem.href}
         >
@@ -102,7 +102,7 @@ function MobileNavItem(navItem: NavigationItem) {
 
   return (
     <AccordionItem value={navItem.label}>
-      <AccordionTrigger className="gap-1.5 hover:no-underline">
+      <AccordionTrigger className="gap-1.5 text-sm hover:no-underline">
         {navItem.label}
       </AccordionTrigger>
       {navItem.products &&

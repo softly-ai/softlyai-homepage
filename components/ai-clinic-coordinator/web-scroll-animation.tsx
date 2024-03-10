@@ -110,7 +110,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
               </header>
               <div
                 ref={chatScrollTarget}
-                className="flex w-full flex-1 flex-col gap-3 overflow-x-hidden px-3 pt-4"
+                className="custom-scrollbar flex w-full flex-1 flex-col gap-3 overflow-x-hidden px-3 pt-4"
               >
                 <AnimatePresence>
                   {messages
@@ -554,7 +554,7 @@ const messages: MessageType[] = [
     id: 18,
     type: null,
     speaker: "bot",
-    content: "감사합니다. 홍길동님의 예약이 완료되었습니다.",
+    content: "알겠습니다. 그럼 2월 4일 토요일 오전 10시에 뵙겠습니다.",
   },
 ];
 

@@ -21,7 +21,7 @@ export const navConfig: NavConfig = {
       products: [
         {
           title: "AI Clinic Coordinator",
-          description: "온라인 의료 서비스를 위한 AI 병원코디네이터",
+          description: "디지털 헬스케어 서비스를 위한 AI 병원코디네이터",
           version: "production",
           href: "/ai-clinic-coordinator",
         },
