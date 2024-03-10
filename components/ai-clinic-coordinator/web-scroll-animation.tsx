@@ -438,7 +438,7 @@ const messages: MessageType[] = [
   {
     id: 4,
     type: "intake",
-    order: 1,
+    order: 2,
     speaker: "user",
     content:
       "불안증때문에 너무 고민입니다. 하루에도 몇번씩 일어나지않는 일에 불안하고 긴장되고 온몸이 떨리기도하고 집중력도 저하됩니다 ㅠㅠ 원래 부모님과 사이가 안 좋긴 했지만 최근에 부모님과의 갈등이 심하게 있었어요.",
