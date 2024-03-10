@@ -23,7 +23,7 @@ const questionList = [
   {
     question: "AI 병원코디네이터의 답변이 정말 정확한지 확인이 가능한가요?",
     answer:
-      "네, 그렇습니다. AI Clinic Coordinator 의 답변은 사용자의 데이터와 문서에 근거하여 생성되며, 답변의 근거가 어떤 문서에 기반했는지 제공합니다.",
+      "네, 그렇습니다. AI Clinic Coordinator의 답변은 사용자의 데이터와 문서에 근거하여 생성되며, 답변의 근거가 어떤 문서에 기반했는지 제공합니다.",
   },
   {
     question: "제 3자가 AI 병원코디네이터의 데이터를 볼 수 있나요?",
@@ -54,10 +54,10 @@ export function FAQ(props: FAQProps) {
                 key={`faq_${index}`}
                 value={`faq_${index}`}
               >
-                <AccordionTrigger className="text-balance py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground">
+                <AccordionTrigger className="gap-4 break-keep py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-pretty font-kr text-sm tracking-[-0.05px] text-muted-foreground">
+                <AccordionContent className="break-keep font-kr text-sm tracking-[-0.05px] text-muted-foreground">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

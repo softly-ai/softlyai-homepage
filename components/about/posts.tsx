@@ -13,21 +13,22 @@ const posts = [
     title: "ACL 2023 리뷰",
     link: "https://blog.softly.ai/acl-2023-review/",
     publishedAt: "2023년 7월 20일",
-    imgSrc: "/images/post-1.svg",
+    imgSrc: "/images/post-1.png",
   },
   {
     title: "LLM 챗봇은 우리 비즈니스 특성을 고려해서 답변해줄 수 있을까?",
     link: "https://blog.softly.ai/llm-based-on-our-business/",
     publishedAt: "2023년 6월 8일",
-    imgSrc: "/images/post-2.svg",
+    imgSrc: "/images/post-2.png",
   },
   {
     title: "데이터 5개만 있어도 우리 서비스에 AI 도입이 가능해진 이유",
     link: "https://blog.softly.ai/ai-adoption-with-minimum-dataset/",
     publishedAt: "2023년 6월 1일",
-    imgSrc: "/images/post-3.svg",
+    imgSrc: "/images/post-3.png",
   },
 ];
+
 export function AboutPosts(props: AboutPostsProps) {
   return (
     <Section>
@@ -52,9 +53,11 @@ export function AboutPosts(props: AboutPostsProps) {
                     <h3 className="min-h-14 font-kr text-lg font-bold tracking-[-0.6px]">
                       {post.title}
                     </h3>
-                    <p className="font-kr text-xs text-muted-foreground">
-                      {post.publishedAt}
-                    </p>
+                    <div className="flex h-5 items-center">
+                      <p className="justify-center font-kr text-xs text-muted-foreground">
+                        {post.publishedAt}
+                      </p>
+                    </div>
                   </div>
                 </div>
               </Link>

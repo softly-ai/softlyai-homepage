@@ -34,7 +34,9 @@ export function Publication({
           className="text-xs font-medium text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
-        <p className="hidden text-sm font-light tablet:block">{abstract}</p>
+        <p className="hidden text-sm font-light text-secondary-foreground tablet:block">
+          {abstract}
+        </p>
       </div>
       <div className="flex justify-end">
         <Button variant="link" size="sm" asChild>

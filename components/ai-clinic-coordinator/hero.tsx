@@ -27,7 +27,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </Button>
         </div>
       </div>
-      <div className="container mt-20 flex justify-between gap-[60px]">
+      <div className="container mt-14 flex justify-between gap-[60px] tablet:mt-20">
         <div className="hidden flex-col items-end justify-around tablet:flex">
           <div className="w-[132px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
@@ -46,7 +46,16 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </div>
         </div>
         <div className="flex flex-1 flex-col">
-          <img src="/images/products/main-video.svg" alt="hero" />
+          <video
+            src="/videos/product-api-main-shadow.mov" // Update this path to your video file
+            autoPlay
+            loop
+            muted
+            playsInline
+            className="h-auto w-full" // Adjust as necessary for your layout
+          >
+            Your browser does not support the video tag.
+          </video>
         </div>
         <div className="hidden flex-col items-start justify-around tablet:flex">
           <div className="w-[172px] border-t-[1.5px]">

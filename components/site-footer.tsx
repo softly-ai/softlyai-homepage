@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { navConfig, socialConfig } from "@/config/site";
@@ -28,7 +29,7 @@ export default function SiteFooter() {
             .filter((nav) => !nav.href)
             .map((nav) => (
               <div className="flex flex-col gap-3" key={nav.label}>
-                <label className="text-sm font-bold">{nav.label}</label>
+                <label className="text-sm font-semibold">{nav.label}</label>
                 <ul className="space-y-2 text-[13px] leading-[18px] text-foreground">
                   {nav.products &&
                     nav.products.map((product) => (
@@ -76,19 +77,14 @@ export default function SiteFooter() {
             주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운, 5층 C |
             연락처: contact@softly.ai
           </p>
-          <p className="w-full text-pretty text-center text-xs text-secondary-foreground tablet:text-left tablet:text-xs">
+          <p className="w-full text-pretty text-center text-2xs text-secondary-foreground tablet:text-left tablet:text-xs">
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>
         <div className="logo-box grid grid-cols-3 gap-1">
-          <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 pt-0">
-            <div className="relative aspect-square h-14 w-14 flex-1">
-              <div
-                className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-                style={{
-                  background: `url("/images/iso-logo.png") center center / contain no-repeat`,
-                }}
-              ></div>
+          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 pt-0">
+            <div className="relative aspect-square h-[52px] w-[52px]">
+              <Image fill src="/images/iso-logo.png" alt="ISO Certification" />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">
@@ -97,14 +93,9 @@ export default function SiteFooter() {
               </p>
             </header>
           </div>
-          <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 opacity-60">
-            <div className="relative aspect-square h-14 w-14 flex-1">
-              <div
-                className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-                style={{
-                  background: `url("/images/soc-logo.png") center center / contain no-repeat`,
-                }}
-              ></div>
+          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-60">
+            <div className="relative aspect-square h-[52px] w-[52px]">
+              <Image fill src="/images/soc-logo.png" alt="AICPA SOC 2" />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">
@@ -114,14 +105,9 @@ export default function SiteFooter() {
               </p>
             </header>
           </div>
-          <div className="flex flex-1 flex-col items-center justify-between gap-4 p-1 opacity-60">
-            <div className="relative aspect-square h-14 w-14 flex-1">
-              <div
-                className="absolute left-0 top-0 aspect-[inherit] h-full w-full"
-                style={{
-                  background: `url("/images/hipaa-logo.png") center center / contain no-repeat`,
-                }}
-              ></div>
+          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-60">
+            <div className="relative aspect-square h-[52px] w-[52px]">
+              <Image fill src="/images/hipaa-logo.png" alt="HIPAA Compliance" />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">

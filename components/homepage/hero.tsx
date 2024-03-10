@@ -19,7 +19,7 @@ export function HomepageHero(props: HomepageHeroProps) {
           <h2 className="text-balance text-center text-headline2 font-extrabold tracking-[-1.5px] tablet:text-headline1">
             AI Associates <span className="block">for Professionals</span>
           </h2>
-          <p className="mt-7 text-balance text-center text-sm font-light">
+          <p className="tablet:mt8 mt-7 text-balance text-center text-sm font-light">
             Start streamlining your workflows
             <span className="block">
               and focus on what matters the most with our AI associates

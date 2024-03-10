@@ -14,9 +14,9 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-[#f7f7f7] py-20 tablet:py-[120px]">
+      <section className="bg-[#f7f7f7] py-14 tablet:py-[88px]">
         <div className="container">
-          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-[44px] tablet:leading-[48px]">
+          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
             Publications
           </h1>
         </div>

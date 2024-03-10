@@ -356,7 +356,7 @@ export function LogoRails(props: LogoRailsProps) {
     >
       <ul
         ref={containerRef}
-        className="relative flex animate-infinite-x-scroll justify-between gap-12"
+        className="relative flex animate-infinite-x-scroll justify-between gap-12 opacity-70"
       >
         {logoNames.map((logo, index) => (
           <div

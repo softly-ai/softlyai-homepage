@@ -1,5 +1,6 @@
 import {
   ArrowRight,
+  ArrowUp,
   ArrowUpRight,
   Award,
   Brain,
@@ -52,6 +53,7 @@ export const Icons = {
   growth: LineChart,
   helpful: Milestone,
   excellence: Verified,
+  arrowUp: ArrowUp,
   arrowUpRight: ArrowUpRight,
   fileCheck2: FileCheck2,
   workflow: Workflow,

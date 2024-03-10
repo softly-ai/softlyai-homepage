@@ -8,7 +8,7 @@ const fixtures = [
   {
     title: "안전한 데이터 관리",
     description:
-      "AWS 보안 기술 적용, ISO 27001 인증 등을 통해 안전하게 고객사 데이터를 관리합니다.",
+      "AWS 보안 기술 적용, ISO 27001 인증 등을 통해 안전하게 고객의 데이터를 관리합니다.",
     icon: "shield",
   },
   {
@@ -28,7 +28,7 @@ export function Trustful(props: TrustfulProps) {
             믿을 수 있는 데이터 보안과 안정적인 서비스
           </h2>
         </header>
-        <div className="mt-12 grid gap-12 tablet:mt-[72px] tablet:grid-cols-2 tablet:gap-10">
+        <div className="mx-auto mt-12 grid gap-12 tablet:mt-[72px] tablet:max-w-4xl tablet:grid-cols-2 tablet:gap-10">
           {fixtures.map((fixture) => (
             <Feature key={fixture.title} {...fixture} />
           ))}
@@ -50,12 +50,12 @@ function Feature({ icon, title, description, className }: FeatureCardProps) {
   return (
     <div className="flex flex-col gap-4">
       <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="h-7 w-7 stroke-[1.5px] tablet:h-8 tablet:w-8" />
+        <Icon className="h-7 w-7 stroke-[1.5px] text-muted-foreground tablet:h-8 tablet:w-8" />
         <p className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
           {title}
         </p>
       </header>
-      <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+      <p className="break-keep font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
         {description}
       </p>
     </div>

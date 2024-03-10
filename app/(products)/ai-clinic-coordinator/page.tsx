@@ -4,6 +4,7 @@ import { ctaConfigV2 } from "@/config/site";
 
 import { AIClinicCoordinatorHero } from "@/components/ai-clinic-coordinator/hero";
 import { MobileScrollAnimation } from "@/components/ai-clinic-coordinator/mobile-scroll-animation";
+import { WebScrollAnimation } from "@/components/ai-clinic-coordinator/web-scroll-animation";
 import { FAQ } from "@/components/clinic-coordinator/faq";
 import { ProductDemo } from "@/components/clinic-coordinator/product-demo";
 import { Revolutionize } from "@/components/clinic-coordinator/revolutionize";
@@ -17,6 +18,7 @@ export default function AIClinicCoordinatorPage() {
       <AIClinicCoordinatorHero />
       <Revolutionize />
       <MobileScrollAnimation />
+      <WebScrollAnimation />
       <Trustful />
       <FAQ />
       <CTA

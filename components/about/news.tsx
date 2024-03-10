@@ -61,9 +61,9 @@ export function AboutNews(props: AboutNewsProps) {
                   {newsItem.title}
                 </Link>
                 <div className="flex items-center gap-1.5 font-kr text-xs text-muted-foreground tablet:min-w-[100px]">
-                  <p>{newsItem.source}</p>
+                  <p className="">{newsItem.source}</p>
                   <span className="font-sans">•</span>
-                  <p>{newsItem.publishedAt}</p>
+                  <p className="">{newsItem.publishedAt}</p>
                 </div>
               </li>
             ))}

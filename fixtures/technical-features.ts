@@ -16,7 +16,7 @@ export default [
   },
   {
     icon: "doubleCheck",
-    value: "Less Hallucination",
+    value: "Less hallucination",
     description:
       "검증된 정보를 기반으로 답변을 생성합니다. 정확한 답변을 생성하기에 근거가 충분하지 않다면, ‘모른다’는 답변을 생성할 수 있습니다.",
   },

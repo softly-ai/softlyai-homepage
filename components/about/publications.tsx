@@ -22,13 +22,13 @@ export function AboutPublications(props: AboutPublicationsProps) {
                 key={publication.title}
               >
                 <Link
-                  className="font-kr font-medium hover:underline tablet:flex-1 tablet:truncate"
+                  className="text-lg font-medium tracking-[-0.8px] hover:underline tablet:flex-1 tablet:truncate"
                   target="_blank"
                   href={publication.link}
                 >
                   {publication.title}
                 </Link>
-                <div className="flex min-w-[108px] shrink-0 items-center gap-1.5 font-kr text-xs text-muted-foreground tablet:justify-end">
+                <div className="flex min-w-[100px] shrink-0 items-center gap-1.5 text-xs text-muted-foreground tablet:justify-end">
                   <p>{publication.venueTitle}</p>
                   <span className="font-sans">•</span>
                   <p>{publication.year}</p>

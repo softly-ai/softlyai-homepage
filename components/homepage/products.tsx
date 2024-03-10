@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
@@ -18,11 +19,11 @@ export function Products(props: ProductsProps) {
             Meet our products
           </h2>
         </header>
-        <div className="mx-auto mt-12 flex w-full max-w-4xl flex-col gap-12 tablet:mt-[72px]">
+        <div className="mx-auto mt-12 flex w-full max-w-4xl flex-col gap-12 tablet:mt-[72px] tablet:gap-6">
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
-            imgSrc="/images/product-3.svg"
+            imgSrc="/images/product-1.png"
             descriptions={[
               "디지털 헬스케어 서비스 내에 AI 병원코디네이터를 구축할 수 있도록 API 형태로 제공합니다",
               "의료 전문 지식, 서비스 운영 방침, 서비스 컨텐츠 등 주요 자료들을 바탕으로 고객 맞춤형 상담 환경을 구축합니다",
@@ -33,7 +34,7 @@ export function Products(props: ProductsProps) {
           <ProductBento
             {...ctaConfigV2.products.aiLookUp}
             ctaText="Try for free"
-            imgSrc="/images/product-4.svg"
+            imgSrc="/images/product-2.png"
             descriptions={[
               "상장 기업 투자자, 자산운용사 등 투자 전문가들의 기업 분석을 위한 AI 어시스턴트입니다",
               "DART, EDGAR에 공시된 자료를 바탕으로 주석에 있는 정보까지 취득할 수 있습니다",
@@ -68,19 +69,8 @@ function ProductBento({
   return (
     <div className="w-full rounded-xl tablet:px-8">
       <div className="grid grid-cols-1 tablet:grid-cols-2 tablet:gap-10">
-        <div className="img-box flex-1">
-          {imgSrc && (
-            <div className="relative aspect-square h-full w-full">
-              <div
-                className={cn(
-                  "absolute left-0 top-0 aspect-[inherit] h-[342px] w-full rounded-xl tablet:h-full",
-                )}
-                style={{
-                  background: `url(${imgSrc}) center center / contain no-repeat`,
-                }}
-              ></div>
-            </div>
-          )}
+        <div className="img-box relative h-[342px] w-full flex-1 overflow-hidden rounded-xl tablet:h-[396px]">
+          <Image objectFit="cover" fill alt={label} src={imgSrc} />
         </div>
         <div className="flex h-full flex-1 flex-col justify-between gap-6 pt-6 tablet:py-[52px]">
           <div className="flex shrink-0 flex-col gap-6">

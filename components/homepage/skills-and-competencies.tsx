@@ -12,7 +12,7 @@ export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
       <div className="container flex flex-col items-center">
         <header>
           <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
-            Skills and Competencies
+            Skills and competencies
           </h2>
         </header>
         <div className="mt-12 grid grid-cols-1 gap-12 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">

@@ -17,7 +17,7 @@ export const siteConfig = {
 export const navConfig: NavConfig = {
   mainNav: [
     {
-      label: "Products",
+      label: "Product",
       products: [
         {
           title: "AI Clinic Coordinator",
