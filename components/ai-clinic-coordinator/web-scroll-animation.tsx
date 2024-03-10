@@ -99,7 +99,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
           </AnimatePresence>
 
           <div className="flex flex-col items-center justify-center rounded-xl bg-[#f7f7f7] px-[107px] py-10">
-            <div className="flex h-[480px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
+            <div className="flex h-[620px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
               <header className="flex w-full items-center gap-3 border-b-[0.5px] p-4 px-3">
                 <div className="h-9 w-9 rounded-full bg-[#ffe57c]">
                   <IconSmile />
@@ -213,6 +213,7 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
                 <Image
                   fill
                   alt="진료접수지"
+                  quality={100}
                   src={`/images/clinic/web-scroll-${order ? order : 1}.png`}
                 />
               </div>
