@@ -11,16 +11,16 @@ export default function SiteFooter() {
       <div className="flex flex-col justify-between gap-8 tablet:flex-row">
         <div className="space-y-3">
           <Icons.logo />
-          <div className="social-group flex items-center opacity-60">
+          <div className="social-group flex items-center">
             <Link
-              className="p-0.5 transition-opacity hover:opacity-60"
+              className="p-0.5 transition-opacity hover:opacity-80"
               target="_blank"
               href={socialConfig.linkedin}
             >
               <Icons.linkedin className="h-[26px] w-[26px] text-muted-foreground" />
             </Link>
             <Link
-              className="p-0.5 transition-opacity hover:opacity-60"
+              className="p-0.5 transition-opacity hover:opacity-80"
               target="_blank"
               href={socialConfig.blog}
             >
@@ -88,7 +88,12 @@ export default function SiteFooter() {
         <div className="logo-box grid grid-cols-3 gap-1">
           <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 pt-0">
             <div className="relative aspect-square h-[52px] w-[52px]">
-              <Image fill src="/images/iso-logo.png" alt="ISO Certification" />
+              <Image
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                src="/images/iso-logo.png"
+                alt="ISO Certification"
+              />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">
@@ -99,7 +104,12 @@ export default function SiteFooter() {
           </div>
           <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-60">
             <div className="relative aspect-square h-[52px] w-[52px]">
-              <Image fill src="/images/soc-logo.png" alt="AICPA SOC 2" />
+              <Image
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                src="/images/soc-logo.png"
+                alt="AICPA SOC 2"
+              />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">
@@ -111,7 +121,12 @@ export default function SiteFooter() {
           </div>
           <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-60">
             <div className="relative aspect-square h-[52px] w-[52px]">
-              <Image fill src="/images/hipaa-logo.png" alt="HIPAA Compliance" />
+              <Image
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                src="/images/hipaa-logo.png"
+                alt="HIPAA Compliance"
+              />
             </div>
             <header className="flex-1 space-y-4 text-center">
               <p className="text-2xs font-light">

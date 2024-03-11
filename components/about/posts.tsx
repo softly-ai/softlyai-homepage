@@ -65,7 +65,7 @@ export function AboutPosts(props: AboutPostsProps) {
           </div>
           <div className="flex justify-center">
             <Button className="gap-1" variant="link" asChild>
-              <Link href="/news">
+              <Link target="_blank" href="https://blog.softly.ai/">
                 블로그 바로가기
                 <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />
               </Link>

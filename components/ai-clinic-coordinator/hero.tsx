@@ -21,7 +21,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
         </div>
         <div className="mt-9 tablet:mt-10">
           <Button size="sm" asChild className="font-bold">
-            <Link href={ctaConfigV2.homepage.href}>
+            <Link target="_blank" href={ctaConfigV2.homepage.href}>
               {ctaConfigV2.homepage.label}
             </Link>
           </Button>
@@ -52,7 +52,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             loop
             muted
             playsInline
-            className="mx-auto h-[600px] w-[340px] rounded-xl border-[1.2px] shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
+            className="mx-auto w-[340px] rounded-xl border-[1.2px] shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
           >
             Your browser does not support the video tag.
           </video>

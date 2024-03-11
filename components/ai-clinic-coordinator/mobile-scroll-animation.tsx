@@ -1,36 +1,88 @@
 "use client";
 
-import { useRef } from "react";
+import { useState } from "react";
 import Image from "next/image";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 
 import { Icons } from "@/components/ui/icons";
 
 interface MobileScrollAnimationProps {}
 
-export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
-  const target = useRef<HTMLDivElement | null>(null);
+const CARD_WIWDTH = 320;
+const MARGIN = 16;
+const CARD_SIZE = CARD_WIWDTH + MARGIN;
 
-  const { scrollYProgress } = useScroll({ target });
-  const x = useTransform(scrollYProgress, [0.1, 0.9], ["0%", "-84%"]);
+export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
+  const [offset, setOffset] = useState(0);
+
+  const CARD_BUFFER = 1;
+  const CAN_SWIPE_LEFT = offset < 0;
+  const CAN_SWIPE_RIGHT =
+    Math.abs(offset) < CARD_SIZE * (processes.length - CARD_BUFFER);
+
+  function swipeLeft() {
+    if (!CAN_SWIPE_LEFT) {
+      return;
+    }
+
+    setOffset((prev) => (prev += CARD_SIZE));
+  }
+
+  function swipeRight() {
+    if (!CAN_SWIPE_RIGHT) {
+      return;
+    }
+
+    setOffset((prev) => (prev -= CARD_SIZE));
+  }
 
   return (
-    <section
-      ref={target}
-      className="relative block h-[400vh] py-16 tablet:hidden tablet:py-[88px]"
-    >
-      <div className="container sticky top-0 flex flex-col items-center overflow-hidden">
-        <header>
+    <section className="block py-16 tablet:hidden tablet:py-[88px]">
+      <div className="flex flex-col items-center overflow-hidden">
+        <header className="container">
           <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
             AI 병원코디네이터를 경험해보세요
           </h2>
         </header>
-        <div className="mt-12 w-full">
-          <motion.div style={{ x }} className="flex w-fit gap-6">
+        <div className="relative mt-12 w-full overflow-hidden px-[35px]">
+          <motion.div
+            style={{ x: offset }}
+            className="flex gap-4 transition-transform duration-300"
+          >
             {processes.map((process) => (
               <Card key={process.id} {...process} />
             ))}
           </motion.div>
+          <>
+            <motion.button
+              type="button"
+              initial={false}
+              animate={{
+                x: CAN_SWIPE_LEFT ? "0%" : "-150%",
+              }}
+              className="absolute left-2 top-1/2 z-30 flex items-center justify-center rounded-full bg-[rgba(0,0,0,0.5)] p-2 backdrop-blur-[1.5px]"
+              onClick={(e) => {
+                e.preventDefault();
+                swipeLeft();
+              }}
+            >
+              <Icons.chevronLeft className="h-6 w-6 stroke-[1.5px] text-white" />
+            </motion.button>
+            <motion.button
+              type="button"
+              initial={false}
+              animate={{
+                x: CAN_SWIPE_RIGHT ? "0%" : "150%",
+              }}
+              className="absolute right-2 top-1/2 z-30 flex  items-center justify-center rounded-full bg-[rgba(0,0,0,0.5)] p-2 backdrop-blur-[1.5px]"
+              onClick={(e) => {
+                e.preventDefault();
+                swipeRight();
+              }}
+            >
+              <Icons.chevronRight className="h-6 w-6 stroke-[1.5px] text-white" />
+            </motion.button>
+          </>
         </div>
       </div>
     </section>
@@ -61,7 +113,14 @@ function Card({ title, description, icon, imgSrc }: CardProps) {
           {description}
         </p>
         <div className="relative aspect-square h-[440px] w-full overflow-hidden">
-          <Image src={imgSrc} alt={title} fill />
+          <Image
+            src={imgSrc}
+            alt={title}
+            priority
+            fill
+            style={{ objectFit: "cover" }}
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          />
         </div>
       </div>
     </div>

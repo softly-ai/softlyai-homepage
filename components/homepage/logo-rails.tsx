@@ -37,8 +37,10 @@ export function LogoRails(props: LogoRailsProps) {
               key={`${logo}_${index}`}
             >
               <Image
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 priority
                 fill
+                quality={100}
                 src={`/images/logos/${logo}.svg`}
                 alt={logo}
               />
@@ -57,8 +59,10 @@ export function LogoRails(props: LogoRailsProps) {
               key={`${logo}_${index}`}
             >
               <Image
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 priority
                 fill
+                quality={100}
                 src={`/images/logos/${logo}.svg`}
                 alt={logo}
               />
