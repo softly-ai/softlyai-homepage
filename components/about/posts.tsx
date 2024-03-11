@@ -44,6 +44,7 @@ export function AboutPosts(props: AboutPostsProps) {
                   <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                     <Image
                       fill
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                       className="!h-auto transition-transform group-hover:scale-105"
                       src={post.imgSrc}
                       alt={post.title}
