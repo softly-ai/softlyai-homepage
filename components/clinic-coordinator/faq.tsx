@@ -57,7 +57,7 @@ export function FAQ(props: FAQProps) {
                 <AccordionTrigger className="gap-4 break-keep py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="break-keep font-kr text-sm tracking-[-0.05px] text-muted-foreground">
+                <AccordionContent className="break-keep font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>
