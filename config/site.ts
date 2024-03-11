@@ -29,6 +29,7 @@ export const navConfig: NavConfig = {
           title: "AILookUp",
           description: "기업 분석을 위한 당신만의 RA",
           version: "beta",
+          external: true,
           href: "https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup",
         },
       ],

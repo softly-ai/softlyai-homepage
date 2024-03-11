@@ -50,11 +50,11 @@ export function FAQ(props: FAQProps) {
           <Accordion type="single" collapsible>
             {questionList.map((faq, index) => (
               <AccordionItem
-                className="border-[#e7e5e4] "
+                className="border-[#e7e5e4]"
                 key={`faq_${index}`}
                 value={`faq_${index}`}
               >
-                <AccordionTrigger className="gap-4 break-keep py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground">
+                <AccordionTrigger className="gap-4 break-keep py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground hover:no-underline">
                   {faq.question}
                 </AccordionTrigger>
                 <AccordionContent className="break-keep font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
