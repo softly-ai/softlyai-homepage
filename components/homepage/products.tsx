@@ -3,8 +3,6 @@ import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
 
-import { cn } from "@/lib/utils";
-
 import { Section } from "@/components/section";
 import { Button } from "@/components/ui/button";
 
@@ -70,7 +68,12 @@ function ProductBento({
     <div className="w-full rounded-xl tablet:px-8">
       <div className="grid grid-cols-1 tablet:grid-cols-2 tablet:gap-10">
         <div className="img-box relative h-[342px] w-full flex-1 overflow-hidden rounded-xl tablet:h-[396px]">
-          <Image style={{ objectFit: "cover" }} fill alt={label} src={imgSrc} />
+          <Image
+            className="object-cover object-center"
+            fill
+            alt={label}
+            src={imgSrc}
+          />
         </div>
         <div className="flex h-full flex-1 flex-col justify-between gap-6 pt-6 tablet:py-[52px]">
           <div className="flex shrink-0 flex-col gap-6">
@@ -86,7 +89,7 @@ function ProductBento({
               {descriptions.map((desc, i) => (
                 <li
                   key={i}
-                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px] text-[rgba(12,10,9,0.9)] marker:text-xs"
+                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px]  marker:text-xs"
                 >
                   {desc}
                 </li>

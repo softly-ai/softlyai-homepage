@@ -1,7 +1,5 @@
 import Image from "next/image";
 
-import { cn } from "@/lib/utils";
-
 import { Section } from "@/components/section";
 
 interface TechnicalSafetyProps {}
@@ -24,7 +22,7 @@ export function TechnicalSafety(props: TechnicalSafetyProps) {
         <div className="relative mx-auto h-[88px] w-[224px] tablet:mx-0">
           <Image
             fill
-            src="/images/technical-safety.svg"
+            src="/images/technical-safety.png"
             alt="ISO 27001 Certification"
           />
         </div>

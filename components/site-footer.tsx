@@ -13,13 +13,17 @@ export default function SiteFooter() {
           <Icons.logo />
           <div className="social-group flex items-center opacity-60">
             <Link
-              className="p-0.5"
+              className="p-0.5 transition-opacity hover:opacity-60"
               target="_blank"
               href={socialConfig.linkedin}
             >
               <Icons.linkedin className="h-[26px] w-[26px] text-muted-foreground" />
             </Link>
-            <Link className="p-0.5" target="_blank" href={socialConfig.blog}>
+            <Link
+              className="p-0.5 transition-opacity hover:opacity-60"
+              target="_blank"
+              href={socialConfig.blog}
+            >
               <Icons.blog className="h-[26px] w-[26px] text-muted-foreground" />
             </Link>
           </div>
@@ -30,12 +34,12 @@ export default function SiteFooter() {
             .map((nav) => (
               <div className="flex flex-col gap-3" key={nav.label}>
                 <label className="text-sm font-semibold">{nav.label}</label>
-                <ul className="space-y-2 text-[13px] leading-[18px] text-foreground">
+                <ul className="space-y-2 text-sm">
                   {nav.products &&
                     nav.products.map((product) => (
                       <li key={product.title}>
                         <Link
-                          className="text-sm transition-opacity hover:opacity-60"
+                          className="transition-opacity hover:opacity-60"
                           target={product.external ? "_blank" : "_self"}
                           href={product.href}
                         >
@@ -54,7 +58,7 @@ export default function SiteFooter() {
                     ].map((link) => (
                       <li key={link.label}>
                         <Link
-                          className="text-sm transition-opacity hover:opacity-60"
+                          className="transition-opacity hover:opacity-60"
                           target={link.external ? "_blank" : "_self"}
                           href={link.href}
                         >

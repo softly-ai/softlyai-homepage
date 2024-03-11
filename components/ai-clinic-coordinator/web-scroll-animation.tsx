@@ -19,7 +19,7 @@ interface WebScrollAnimationProps {}
 export function WebScrollAnimation(props: WebScrollAnimationProps) {
   const target = useRef<HTMLDivElement | null>(null);
   const chatScrollTarget = useRef<HTMLDivElement | null>(null);
-  const [intakeOrder, setIntakeOrder] = useState(1);
+  const [intakeOrder, setIntakeOrder] = useState(0);
   const [latestMessageType, setLatestMessageType] = useState<ActionType | "">(
     "",
   );
@@ -58,7 +58,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
       const latestMessage = messages[visibleMessageCount - 1];
       setLatestMessageType(() => latestMessage.type);
       if (latestMessage.type === "intake") {
-        setIntakeOrder(() => latestMessage?.order || 1);
+        setIntakeOrder(() => latestMessage?.order || 0);
       }
     }
 
@@ -70,7 +70,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
   return (
     <section
       ref={target}
-      className="relative hidden h-[600vh] py-16 tablet:block tablet:py-[88px]"
+      className="relative hidden h-[500vh] py-16 tablet:block tablet:py-[88px]"
     >
       <div className="container sticky top-[calc(var(--header-height)+40px)] flex flex-col items-center overflow-hidden">
         <header>
@@ -204,14 +204,14 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
           >
             <div className="flex flex-col gap-4 border-l pl-[34px]">
               <p className="font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-                다음과 같이 접수지의 내용이 작성됩니다
+                자연스러운 대화 흐름 속에서 접수지의 내용을 작성합니다
               </p>
               <div className="relative h-[335px] w-[270px]">
                 <Image
                   fill
                   alt="진료접수지"
                   quality={100}
-                  src={`/images/clinic/web-scroll-${order ? order : 1}.png`}
+                  src={`/images/clinic/web-scroll-${order ? order : 0}.png`}
                 />
               </div>
             </div>
@@ -238,7 +238,7 @@ function CustomerInquiry({ active }: CustomerInquiryProps) {
             <Icons.headphones className="h-5 w-5 stroke-[1.5px]" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
-            고객 문의 응대
+            진료 관련 문의 응대
           </h2>
         </header>
         {active && (
@@ -251,8 +251,9 @@ function CustomerInquiry({ active }: CustomerInquiryProps) {
           >
             <div className="flex flex-col gap-4 border-l pl-[34px]">
               <p className="font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-                고객응대 매뉴얼을 바탕으로 문의를 진행하며, 돌발 상황이나 불만
-                상황에 효과적으로 대응합니다
+                접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에
+                응대할 수 있고, 문의에 대해 검증된 의료 전문 지식을 기반으로
+                답변을 제공합니다
               </p>
             </div>
           </motion.div>
@@ -293,8 +294,8 @@ function MedicalInstitutionAndServiceLinkage({
           >
             <div className="flex flex-col gap-4 border-l pl-[34px]">
               <p className="font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-                접수지 내용을 바탕으로 적합한 의료진 및 의료기관을 추천하거나
-                검증된 의학 컨텐츠를 제공합니다
+                접수지 내용을 바탕으로 의료진 및 의료기관을 추천하거나 검증된
+                의학 컨텐츠를 제공합니다
               </p>
             </div>
           </motion.div>
@@ -414,7 +415,7 @@ const messages: MessageType[] = [
     id: 1,
     type: "intake",
     speaker: "bot",
-    order: 1,
+    order: 0,
     content:
       "안녕하세요, ABC 병원 AI 코디네이터입니다. 이름과 성별, 생년월일, 주소지를 알려주시겠어요?",
   },

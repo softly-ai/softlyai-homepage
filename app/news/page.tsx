@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -29,7 +28,7 @@ export default function Page() {
                 <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                   <Image
                     fill
-                    className="!h-auto transition-transform group-hover:scale-105"
+                    className="!h-auto object-cover object-center transition-transform group-hover:scale-105"
                     src={news.imgSrc}
                     alt={news.title}
                   />

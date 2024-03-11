@@ -2,7 +2,7 @@
 export default [
   {
     title: "소프트리에이아이, 'AI 병원코디' 출시…환자 맞춤형 응대 서비스 제공",
-    imgSrc: "/images/news/article-1.svg",
+    imgSrc: "/images/news/article-1.png",
     source: "머니투데이",
     sourceImg: "/images/news/money-today.svg",
     publishedAt: "2024년 2월 27일",
@@ -10,7 +10,7 @@ export default [
   },
   {
     title: "소프트리AI, 휴마트컴퍼니와 멘탈케어용 AI챗봇 개발 MOU 체결",
-    imgSrc: "/images/news/article-2.svg",
+    imgSrc: "/images/news/article-2.png",
     source: "머니투데이",
     sourceImg: "/images/news/money-today.svg",
     publishedAt: "2023년 7월 18일",
@@ -18,7 +18,7 @@ export default [
   },
   {
     title: "[쫌아는기자들] 아시아 10인의 여성 창업자, 그들의 이야기",
-    imgSrc: "/images/news/article-3.svg",
+    imgSrc: "/images/news/article-3.png",
     source: "조선일보",
     sourceImg: "/images/news/jsib.svg",
     publishedAt: "2022년 12월 9일",
@@ -26,7 +26,7 @@ export default [
   },
   {
     title: "인공지능 스타트업 ‘소프트리에이아이’, KISO 신규 가입",
-    imgSrc: "/images/news/article-4.svg",
+    imgSrc: "/images/news/article-4.png",
     source: "KISO 저널",
     sourceImg: "/images/news/kiso-journal.svg",
     publishedAt: "2022년 9월 27일",
@@ -34,7 +34,7 @@ export default [
   },
   {
     title: "소프트리에이아이, Google Founders Academy 선정",
-    imgSrc: "/images/news/article-5.svg",
+    imgSrc: "/images/news/article-5.png",
     source: "구글코리아 블로그",
     sourceImg: "/images/news/google-blog.svg",
     publishedAt: "2022년 9월 6일",
@@ -42,7 +42,7 @@ export default [
   },
   {
     title: "소프트리에이아이, 중기부 팁스(TIPS) 선정",
-    imgSrc: "/images/news/article-6.svg",
+    imgSrc: "/images/news/article-6.png",
     publishedAt: "2022년 8월 30일",
     sourceImg: "/images/news/venture-square.svg",
     source: "벤처스퀘어",
@@ -52,7 +52,7 @@ export default [
   },
   {
     title: "인공지능 스타트업 소프트리에이아이, 시드 투자 유치",
-    imgSrc: "/images/news/article-7.svg",
+    imgSrc: "/images/news/article-7.png",
     publishedAt: "2022년 5월 12일",
     source: "벤처스퀘어",
     sourceImg: "/images/news/venture-square.svg",
@@ -62,7 +62,7 @@ export default [
   },
   {
     title: "아산나눔재단 “‘마루’ 입주, 17개 스타트업 선정”",
-    imgSrc: "/images/news/article-8.svg",
+    imgSrc: "/images/news/article-8.png",
     publishedAt: "2022년 3월 28일",
     source: "벤처스퀘어",
     sourceImg: "/images/news/venture-square.svg",

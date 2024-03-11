@@ -28,7 +28,7 @@ export function LogoRails(props: LogoRailsProps) {
         <motion.div
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
-          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+          transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
           className="flex justify-between gap-12 px-6"
         >
           {logoNames.map((logo, index) => (
@@ -36,14 +36,19 @@ export function LogoRails(props: LogoRailsProps) {
               className="relative z-0 h-[32.45px] min-w-[112px] opacity-70 tablet:h-[42.56px]"
               key={`${logo}_${index}`}
             >
-              <Image fill src={`/images/logos/${logo}.svg`} alt={logo} />
+              <Image
+                priority
+                fill
+                src={`/images/logos/${logo}.svg`}
+                alt={logo}
+              />
             </div>
           ))}
         </motion.div>
         <motion.div
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
-          transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+          transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
           className="flex justify-between gap-12 px-6"
         >
           {logoNames.map((logo, index) => (
@@ -51,7 +56,12 @@ export function LogoRails(props: LogoRailsProps) {
               className="relative z-0 h-[32.45px] min-w-[112px] opacity-70 tablet:h-[42.56px]"
               key={`${logo}_${index}`}
             >
-              <Image fill src={`/images/logos/${logo}.svg`} alt={logo} />
+              <Image
+                priority
+                fill
+                src={`/images/logos/${logo}.svg`}
+                alt={logo}
+              />
             </div>
           ))}
         </motion.div>

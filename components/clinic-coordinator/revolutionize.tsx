@@ -8,15 +8,15 @@ interface RevolutionizeProps {}
 
 const fixtures = [
   {
-    title: "검증된 지식 기반의 고객 상담 제공",
+    title: "검증된 지식 기반으로 진료 상담 제공",
     description:
-      "의학 전문 지식, 고객의 상담 기록, 서비스 운영 정책 등을 바탕으로 편리한 의료 상담을 제공하세요",
+      "의학 전문 지식, 서비스 운영 정책 등을 바탕으로 편리하고 안전한 진료 상담을 제공하세요",
     imgSrc: "/images/clinic/rev-1.png",
   },
   {
-    title: "맞춤형 추천을 통한 서비스 전환율 향상",
+    title: "맞춤형 서비스 추천을 통한 전환율 향상",
     description:
-      "AI 병원코디네이터와의 상담 내용을 바탕으로 의료진, 컨텐츠 등 고객 맞춤형 추천을 제공하세요",
+      "AI 병원코디네이터와의 상담 내용을 바탕으로 의료진, 컨텐츠 등 고객 맞춤형 서비스를 제공하세요",
     imgSrc: "/images/clinic/rev-2.png",
   },
   {

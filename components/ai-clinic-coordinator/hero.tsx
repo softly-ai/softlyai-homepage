@@ -27,8 +27,8 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </Button>
         </div>
       </div>
-      <div className="container mt-14 flex justify-between gap-[60px] tablet:mt-20">
-        <div className="hidden flex-col items-end justify-around tablet:flex">
+      <div className="container mt-14 flex justify-between gap-[36px] tablet:mt-20">
+        <div className="hidden flex-col items-end justify-center tablet:flex tablet:gap-[143px]">
           <div className="w-[132px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
               접수지 작성
@@ -41,23 +41,23 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </div>
           <div className="w-[162px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
-              고객 문의 응대
+              진료 관련 문의 응대
             </p>
           </div>
         </div>
-        <div className="flex flex-1 flex-col">
+        <div className="flex flex-col">
           <video
-            src="/videos/product-api-main-shadow.mov" // Update this path to your video file
+            src="/videos/product-api-main.mov" // Update this path to your video file
             autoPlay
             loop
             muted
             playsInline
-            className="h-auto w-full" // Adjust as necessary for your layout
+            className="mx-auto h-[600px] w-[340px] rounded-xl border-[1.2px] shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
           >
             Your browser does not support the video tag.
           </video>
         </div>
-        <div className="hidden flex-col items-start justify-around tablet:flex">
+        <div className="hidden flex-col items-start justify-center tablet:flex tablet:gap-[153px]">
           <div className="w-[172px] border-t-[1.5px]">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
               24/7 상시 대응
