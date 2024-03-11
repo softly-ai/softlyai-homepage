@@ -37,7 +37,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
             ))}
           </ul>
           <div className="flex justify-center">
-            <Button variant="link" asChild>
+            <Button className="gap-1" variant="link" asChild>
               <Link href="/publications">
                 논문 더보기
                 <Icons.arrowRight className="h-3.5 w-3.5 text-foreground" />

@@ -35,7 +35,7 @@ export default function SiteFooter() {
                     nav.products.map((product) => (
                       <li key={product.title}>
                         <Link
-                          className="text-sm hover:underline"
+                          className="text-sm transition-opacity hover:opacity-60"
                           target={product.external ? "_blank" : "_self"}
                           href={product.href}
                         >
@@ -54,7 +54,7 @@ export default function SiteFooter() {
                     ].map((link) => (
                       <li key={link.label}>
                         <Link
-                          className="text-sm hover:underline"
+                          className="text-sm transition-opacity hover:opacity-60"
                           target={link.external ? "_blank" : "_self"}
                           href={link.href}
                         >

@@ -44,12 +44,12 @@ export function AboutPosts(props: AboutPostsProps) {
                   <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                     <Image
                       fill
-                      className="!h-auto transition-transform group-hover:scale-110"
+                      className="!h-auto transition-transform group-hover:scale-105"
                       src={post.imgSrc}
                       alt={post.title}
                     />
                   </div>
-                  <div className="flex flex-col gap-4 p-4">
+                  <div className="flex flex-col gap-4 p-4 font-kr">
                     <h3 className="min-h-14 font-kr text-lg font-bold tracking-[-0.6px]">
                       {post.title}
                     </h3>
@@ -64,7 +64,7 @@ export function AboutPosts(props: AboutPostsProps) {
             ))}
           </div>
           <div className="flex justify-center">
-            <Button variant="link" asChild>
+            <Button className="gap-1" variant="link" asChild>
               <Link href="/news">
                 블로그 바로가기
                 <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />

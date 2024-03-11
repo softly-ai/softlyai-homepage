@@ -6,7 +6,6 @@ import { NavigationItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 import {
   Popover,
@@ -26,7 +25,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
   if (navItem.external && navItem.href) {
     return (
       <Link
-        className="inline-flex h-9 items-center gap-1.5 px-4 text-[13px] font-medium leading-[18px] text-foreground transition-all hover:opacity-60"
+        className="inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60"
         target="_blank"
         href={navItem.href}
       >
@@ -39,7 +38,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
     <Popover open={isOpen} onOpenChange={setIsOpen}>
       <PopoverTrigger
         className={cn(
-          "inline-flex h-9 items-center gap-1.5 px-4 text-[13px] font-medium leading-[18px] text-foreground transition-all hover:opacity-60",
+          "inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60",
           isOpen && "opacity-60",
         )}
       >

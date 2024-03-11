@@ -34,7 +34,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
       Math.floor(progress * 1.1 * messages.length),
     );
 
-    setVisibleMessageCount(newCount);
+    setVisibleMessageCount(() => newCount);
   });
 
   useEffect(() => {
@@ -56,21 +56,21 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
   useEffect(() => {
     if (messages.length > 0 && visibleMessageCount > 0) {
       const latestMessage = messages[visibleMessageCount - 1];
-      setLatestMessageType(latestMessage.type);
+      setLatestMessageType(() => latestMessage.type);
       if (latestMessage.type === "intake") {
-        setIntakeOrder(latestMessage?.order || 1);
+        setIntakeOrder(() => latestMessage?.order || 1);
       }
     }
 
     if (visibleMessageCount === 0) {
-      setLatestMessageType("");
+      setLatestMessageType(() => "");
     }
   }, [visibleMessageCount]);
 
   return (
     <section
       ref={target}
-      className="relative hidden h-[400vh] py-16 tablet:block tablet:py-[88px]"
+      className="relative hidden h-[600vh] py-16 tablet:block tablet:py-[88px]"
     >
       <div className="container sticky top-[calc(var(--header-height)+40px)] flex flex-col items-center overflow-hidden">
         <header>
@@ -97,7 +97,6 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
               />
             </div>
           </AnimatePresence>
-
           <div className="flex flex-col items-center justify-center rounded-xl bg-[#f7f7f7] px-[107px] py-10">
             <div className="flex h-[620px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
               <header className="flex w-full items-center gap-3 border-b-[0.5px] p-4 px-3">
@@ -112,23 +111,21 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
                 ref={chatScrollTarget}
                 className="custom-scrollbar flex w-full flex-1 flex-col gap-3 overflow-x-hidden px-3 pt-4"
               >
-                <AnimatePresence>
-                  {messages
-                    .slice(0, visibleMessageCount)
-                    .map((message, index) => (
-                      <div
-                        className={cn(
-                          "flex",
-                          message.speaker === "bot"
-                            ? "justify-start"
-                            : "justify-end",
-                        )}
-                        key={message.id}
-                      >
-                        <Message message={message} />
-                      </div>
-                    ))}
-                </AnimatePresence>
+                {messages
+                  .slice(0, visibleMessageCount)
+                  .map((message, index) => (
+                    <div
+                      className={cn(
+                        "flex",
+                        message.speaker === "bot"
+                          ? "justify-start"
+                          : "justify-end",
+                      )}
+                      key={message.id}
+                    >
+                      <Message message={message} />
+                    </div>
+                  ))}
               </div>
               <footer className="w-full p-3">
                 <div className="flex items-center justify-between gap-2 rounded-3xl border border-input bg-[#fafafa] py-2 pl-4 pr-2">
@@ -565,7 +562,6 @@ function Message({ message }: { message: MessageType }) {
         className="flex w-full justify-center gap-2 py-3"
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
-        exit={{ opacity: 0, scale: 0 }}
       >
         <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-[15px] leading-[22px] tracking-[-0.5px] text-card-foreground">
           👍🏻 좋아요! 감사합니다
@@ -583,7 +579,6 @@ function Message({ message }: { message: MessageType }) {
         className="flex w-fit max-w-[240px] flex-col items-center justify-center rounded-lg rounded-br-none bg-[#efefef] px-5 py-4"
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
-        exit={{ opacity: 0, scale: 0 }}
       >
         <p className="text-kr break-keep text-sm tracking-[-0.05px] text-card-foreground">
           {message.content}
@@ -595,9 +590,8 @@ function Message({ message }: { message: MessageType }) {
   return (
     <motion.div
       className="flex flex-col"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
+      initial={{ opacity: 0, scale: 0 }}
+      animate={{ opacity: 1, scale: 1 }}
     >
       <div className="flex items-end justify-start gap-2.5">
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[rgba(250,204,21,0.5)]">

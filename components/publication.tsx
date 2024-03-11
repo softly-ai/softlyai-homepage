@@ -39,7 +39,7 @@ export function Publication({
         </p>
       </div>
       <div className="flex justify-end">
-        <Button variant="link" size="sm" asChild>
+        <Button className="gap-1" variant="link" size="sm" asChild>
           <Link href={link} rel="noreferrer" target="_blank">
             Read the paper
             <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />
