@@ -90,6 +90,7 @@ export default function SiteFooter() {
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill
+                priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 src="/images/iso-logo.png"
                 alt="ISO Certification"
@@ -106,6 +107,7 @@ export default function SiteFooter() {
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill
+                priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 src="/images/soc-logo.png"
                 alt="AICPA SOC 2"
@@ -123,6 +125,7 @@ export default function SiteFooter() {
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill
+                priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 src="/images/hipaa-logo.png"
                 alt="HIPAA Compliance"

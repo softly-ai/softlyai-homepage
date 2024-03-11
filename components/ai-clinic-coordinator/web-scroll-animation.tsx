@@ -209,6 +209,8 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
               <div className="relative h-[335px] w-[270px]">
                 <Image
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  priority
                   alt="진료접수지"
                   quality={100}
                   src={`/images/clinic/web-scroll-${order ? order : 0}.png`}
