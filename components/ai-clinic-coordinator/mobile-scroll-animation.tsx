@@ -132,30 +132,30 @@ const processes = [
     id: 1,
     title: "접수지 작성",
     icon: "edit",
-    description: "다음과 같이 접수지의 내용이 작성됩니다",
+    description: "진료에 필요한 내용을 접수지에 작성합니다",
     imgSrc: "/images/clinic/scroll-1.png",
   },
   {
     id: 2,
-    title: "고객 문의 응대",
+    title: "진료 관련 문의 응대",
     icon: "headphones",
     description:
-      "고객응대 매뉴얼을 바탕으로 문의를 진행하며, 돌발 상황이나 불만 상황에 효과적으로 대응합니다",
+      "접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에 응대합니다",
     imgSrc: "/images/clinic/scroll-1.png",
   },
   {
     id: 3,
     title: "접수지 작성",
     icon: "edit",
-    description: "다음과 같이 접수지의 내용이 작성됩니다",
+    description: "진료에 필요한 내용을 접수지에 작성합니다",
     imgSrc: "/images/clinic/scroll-3.png",
   },
   {
     id: 4,
-    title: "고객 문의 응대",
+    title: "진료 관련 문의 응대",
     icon: "headphones",
     description:
-      "고객응대 매뉴얼을 바탕으로 문의를 진행하며, 돌발 상황이나 불만 상황에 효과적으로 대응합니다",
+      "접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에 응대합니다",
     imgSrc: "/images/clinic/scroll-4.png",
   },
   {
@@ -163,7 +163,7 @@ const processes = [
     title: "의료기관 및 의료서비스 연계",
     icon: "cornerUpRight",
     description:
-      "접수지 내용을 바탕으로 적합한 의료진 및 의료기관을 추천하거나 검증된 의학 컨텐츠를 제공합니다",
+      "접수지 내용을 바탕으로 의료진 및 의료기관을 추천하거나 검증된 의학 컨텐츠를 제공합니다",
     imgSrc: "/images/clinic/scroll-5.png",
   },
   {
