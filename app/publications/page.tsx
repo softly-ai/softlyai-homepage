@@ -1,7 +1,6 @@
 import { Metadata } from "next";
 import publications from "@/fixtures/publication";
 
-import { FadeIn } from "@/components/animated/fade-in";
 import { Publication } from "@/components/publication";
 import { Section } from "@/components/section";
 
@@ -24,12 +23,12 @@ export default function Page() {
       <Section>
         <div className="container divide-y">
           {publications.map((publication) => (
-            <FadeIn
+            <div
               className="pb-6 [&:not(:first-child)]:pt-6"
               key={publication.title.replace(/\s+/g, "-").toLowerCase()}
             >
               <Publication {...publication} />
-            </FadeIn>
+            </div>
           ))}
         </div>
       </Section>

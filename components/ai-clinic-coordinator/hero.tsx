@@ -20,7 +20,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </p>
         </div>
         <div className="mt-9 tablet:mt-10">
-          <Button size="sm" asChild className="font-bold">
+          <Button size="sm" asChild className="font-semibold">
             <Link target="_blank" href={ctaConfigV2.homepage.href}>
               {ctaConfigV2.homepage.label}
             </Link>
