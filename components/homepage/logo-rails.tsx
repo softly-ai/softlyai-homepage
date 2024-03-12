@@ -28,15 +28,16 @@ export function LogoRails(props: LogoRailsProps) {
         <motion.div
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
-          transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
-          className="flex justify-between gap-12 px-6"
+          transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
+          className="flex justify-between gap-6 px-3"
         >
           {logoNames.map((logo, index) => (
             <div
-              className="relative z-0 h-[32.45px] min-w-[112px] opacity-70 tablet:h-[42.56px]"
+              className="relative z-0 h-[44px] w-[140px] opacity-70"
               key={`${logo}_${index}`}
             >
               <Image
+                style={{ objectFit: "contain" }}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 priority
                 fill
@@ -47,18 +48,20 @@ export function LogoRails(props: LogoRailsProps) {
             </div>
           ))}
         </motion.div>
+
         <motion.div
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
-          transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
-          className="flex justify-between gap-12 px-6"
+          transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
+          className="flex justify-between gap-6 px-3"
         >
           {logoNames.map((logo, index) => (
             <div
-              className="relative z-0 h-[32.45px] min-w-[112px] opacity-70 tablet:h-[42.56px]"
+              className="relative z-0 h-[44px] w-[140px] opacity-70"
               key={`${logo}_${index}`}
             >
               <Image
+                style={{ objectFit: "contain" }}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 priority
                 fill
