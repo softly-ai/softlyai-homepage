@@ -141,7 +141,7 @@ const processes = [
     icon: "headphones",
     description:
       "접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에 응대합니다",
-    imgSrc: "/images/clinic/scroll-1.png",
+    imgSrc: "/images/clinic/scroll-2.png",
   },
   {
     id: 3,
