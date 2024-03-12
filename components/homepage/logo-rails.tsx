@@ -33,7 +33,7 @@ export function LogoRails(props: LogoRailsProps) {
         >
           {logoNames.map((logo, index) => (
             <div
-              className="relative z-0 h-[44px] w-[140px] opacity-70"
+              className="relative z-0 h-[44px] w-[112px] opacity-70 tablet:w-[140px]"
               key={`${logo}_${index}`}
             >
               <Image
@@ -57,7 +57,7 @@ export function LogoRails(props: LogoRailsProps) {
         >
           {logoNames.map((logo, index) => (
             <div
-              className="relative z-0 h-[44px] w-[140px] opacity-70"
+              className="relative z-0 h-[44px] w-[112px] opacity-70 tablet:w-[140px]"
               key={`${logo}_${index}`}
             >
               <Image
