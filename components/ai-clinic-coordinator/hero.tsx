@@ -27,7 +27,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </Button>
         </div>
       </div>
-      <div className="container mt-14 flex justify-between gap-[36px] tablet:mt-20">
+      <div className="container mt-14 justify-center gap-[36px] tablet:mt-20 tablet:flex tablet:justify-between">
         <div className="hidden flex-col items-end justify-center tablet:flex tablet:gap-[143px]">
           <div className="w-[132px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
