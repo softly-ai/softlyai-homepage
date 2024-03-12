@@ -130,7 +130,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
               <footer className="w-full p-3">
                 <div className="flex items-center justify-between gap-2 rounded-3xl border border-input bg-[#fafafa] py-2 pl-4 pr-2">
                   <p className="flex-1 font-kr text-sm tracking-[-0.05px] text-[#bbb]">
-                    메세지를 입력해주세요
+                    메시지를 입력해주세요
                   </p>
                   <button
                     disabled
