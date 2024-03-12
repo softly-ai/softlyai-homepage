@@ -12,11 +12,25 @@ module.exports = {
       center: true,
       padding: "1.5rem",
       screens: {
-        tablet: "100%",
-        desktop: "1280px",
+        desktop: "1040px",
       },
     },
     extend: {
+      fontFamily: {
+        sans: ["var(--font-geist-sans)"],
+        mono: ["var(--font-geist-mono)"],
+        kr: ["var(--font-kr)"],
+      },
+      fontSize: {
+        headline1: ["3.75rem", { lineHeight: "3.75rem" }],
+        headline2: ["2.5rem", { lineHeight: "2.5rem" }],
+        headline3: ["2.125rem", { lineHeight: "2.5rem" }],
+        headline4: ["1.875rem", { lineHeight: "2.25rem" }],
+        headline5: ["1.75rem", { lineHeight: "2.125rem" }],
+        "2xl": ["1.5rem", { lineHeight: "1.75rem" }],
+        xl: ["1.25rem", { lineHeight: "1.75rem" }],
+        "2xs": ["0.625rem", { lineHeight: "0.875rem" }],
+      },
       screens: {
         tablet: "834px",
         desktop: "1280px",
@@ -62,6 +76,10 @@ module.exports = {
         sm: "calc(var(--radius) - 4px)",
       },
       keyframes: {
+        "infinite-x-scroll": {
+          from: { transform: "translateX(0)" },
+          to: { transform: "translateX(calc(-112px*60))" },
+        },
         "accordion-down": {
           from: { height: 0 },
           to: { height: "var(--radix-accordion-content-height)" },
@@ -72,6 +90,7 @@ module.exports = {
         },
       },
       animation: {
+        "infinite-x-scroll": "infinite-x-scroll 120s linear infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },

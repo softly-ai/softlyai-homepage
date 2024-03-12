@@ -4,6 +4,8 @@ import concatNames from "@/lib/utils";
 
 import { Icons } from "@/components/ui/icons";
 
+import { Button } from "./ui/button";
+
 interface PublicationProps {
   venue: string;
   title: string;
@@ -22,31 +24,28 @@ export function Publication({
   const authorNames = { __html: concatNames(authors!).join(", ") };
 
   return (
-    <article className="space-y-4 py-6">
-      <span className="text-sm leading-6 text-zinc-300 desktop:text-base">
-        {venue}
-      </span>
-      <div className="flex flex-col gap-2">
-        <h2 className="text-lg font-semibold text-white desktop:text-2xl">
-          {title}
-        </h2>
+    <article className="space-y-4">
+      <header className="flex flex-col gap-1">
+        <span className="text-sm font-medium">{venue}</span>
+        <h2 className="text-xl font-semibold tracking-[-0.8px]">{title}</h2>
+      </header>
+      <div className="flex flex-col gap-4">
         <p
-          className="text-xs font-medium leading-5 text-zinc-400 desktop:text-sm"
+          className="text-xs font-medium text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
+        <p className="hidden text-sm font-light text-secondary-foreground tablet:block">
+          {abstract}
+        </p>
       </div>
-      <p className="hidden text-sm leading-6 text-zinc-300 desktop:block">
-        {abstract}
-      </p>
-      <Link
-        href={link}
-        rel="noreferrer"
-        target="_blank"
-        className="group inline-flex py-2 text-sm text-yellow-200 hover:underline desktop:text-base"
-      >
-        더보기{" "}
-        <Icons.arrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-      </Link>
+      <div className="flex justify-end">
+        <Button className="gap-1" variant="link" size="sm" asChild>
+          <Link href={link} rel="noreferrer" target="_blank">
+            Read the paper
+            <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />
+          </Link>
+        </Button>
+      </div>
     </article>
   );
 }

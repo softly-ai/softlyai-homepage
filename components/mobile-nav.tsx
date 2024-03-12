@@ -1,30 +1,143 @@
-import Link from "next/link";
-import { NavItem } from "@/types";
+"use client";
 
-import MobileNavigationItem from "@/components/mobile-nav-item";
-import { Accordion } from "@/components/ui/accordion";
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { NavigationItem, ProductLink } from "@/types";
+
+import { ctaConfigV2 } from "@/config/site";
+
+import { cn } from "@/lib/utils";
+
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 
-type MainNavProps = {
-  items: NavItem[];
-  onClick: () => void;
-};
+interface MobileNavProps extends React.HTMLAttributes<HTMLDivElement> {
+  items: NavigationItem[];
+}
 
-export default function MobileNav({ items, onClick }: MainNavProps) {
+export function MobileNav({ items, className }: MobileNavProps) {
+  const pathname = usePathname();
+  const [isOpen, setIsOpen] = useState(false);
+
+  const handleHamburgerClick = () => {
+    setIsOpen((prev) => !prev);
+  };
+
+  useEffect(() => {
+    setIsOpen(() => false);
+  }, [pathname]);
+
   return (
-    <div className="fixed inset-x-0 top-[72px] z-50 bg-[#131315] desktop:hidden">
-      <div className="container flex h-screen flex-col items-center justify-start">
-        <Accordion className="w-full" type="single" collapsible>
-          {items.map((navItem, index) => (
-            <MobileNavigationItem onClick={onClick} key={index} {...navItem} />
-          ))}
-        </Accordion>
-        <Button className="mt-6 text-base font-semibold">
-          <Link href="#" className="font-semibold">
-            Start free trial
-          </Link>
-        </Button>
-      </div>
+    <div className={cn(className)}>
+      <button
+        onClick={handleHamburgerClick}
+        aria-label={isOpen ? "Open menu" : "Close menu"}
+        className="flex h-6 w-6 select-none items-center justify-center rounded-full bg-transparent transition-colors focus:outline-none"
+      >
+        <div
+          className={cn(
+            "absolute h-[1.5px] w-3.5 -translate-y-1 bg-foreground transition-transform",
+            isOpen && "translate-y-0 rotate-45 scale-x-110",
+          )}
+        ></div>
+        <div
+          className={cn(
+            "absolute h-[1.5px] w-3.5 -translate-y-0 bg-foreground transition-transform",
+            isOpen && "h-0 opacity-0",
+          )}
+        ></div>
+        <div
+          className={cn(
+            "absolute h-[1.5px] w-3.5 translate-y-1 bg-foreground transition-transform",
+            isOpen && "translate-y-0 -rotate-45 scale-x-110",
+          )}
+        ></div>
+      </button>
+      {isOpen && (
+        <nav className="container absolute left-0 top-16 min-h-[calc(100dvh_-_64px)] w-full bg-white py-4">
+          <ul className="felx flex-col">
+            <Accordion className="w-full" type="single" collapsible>
+              {items.map((navItem, index) => (
+                <MobileNavItem key={navItem.label} {...navItem} />
+              ))}
+            </Accordion>
+          </ul>
+          <div className="mt-6 text-center">
+            <Button asChild className="font-semibold">
+              <Link target="_blank" href={ctaConfigV2.homepage.href}>
+                Request a demo
+              </Link>
+            </Button>
+          </div>
+        </nav>
+      )}
     </div>
+  );
+}
+
+function MobileNavItem(navItem: NavigationItem) {
+  if (navItem.external && navItem.href) {
+    return (
+      <AccordionItem
+        className="border-none py-4 text-sm hover:no-underline"
+        value={navItem.label}
+        asChild
+      >
+        <Link
+          className="inline-flex w-full text-sm font-medium hover:underline active:underline"
+          target="_blank"
+          href={navItem.href}
+        >
+          {navItem.label}
+        </Link>
+      </AccordionItem>
+    );
+  }
+
+  return (
+    <AccordionItem value={navItem.label}>
+      <AccordionTrigger className="gap-1.5 text-sm hover:no-underline">
+        {navItem.label}
+      </AccordionTrigger>
+      {navItem.products &&
+        navItem.products.map((product) => (
+          <MobileProductNavItem key={product.title} product={product} />
+        ))}
+      {navItem.links &&
+        navItem.links.map((link) => (
+          <AccordionContent noPaddingBottom asChild key={link.label}>
+            <Link
+              className="flex p-3 text-sm font-medium"
+              target={link.external ? "_blank" : "_self"}
+              href={link.href}
+            >
+              {link.label}
+            </Link>
+          </AccordionContent>
+        ))}
+    </AccordionItem>
+  );
+}
+
+function MobileProductNavItem({ product }: { product: ProductLink }) {
+  return (
+    <AccordionContent noPaddingBottom asChild>
+      <Link
+        className="flex flex-col p-3"
+        target={product.external ? "_blank" : "_self"}
+        href={product.href}
+      >
+        <h2 className="text-sm font-medium">{product.title}</h2>
+        <p className="font-kr text-2xs text-secondary-foreground">
+          {product.description}
+        </p>
+      </Link>
+    </AccordionContent>
   );
 }

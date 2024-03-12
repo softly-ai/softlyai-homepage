@@ -1,11 +1,11 @@
-import React, { useState } from "react";
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
-import { NavItem } from "@/types";
+import { NavigationItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
-import NavigationItem from "@/components/nav-item";
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 import {
   Popover,
@@ -13,56 +13,76 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 
-export default function MainNavigationItem({ title, href, items }: NavItem) {
+interface MainNavItemProps {
+  navItem: NavigationItem;
+}
+
+export function MainNavItem({ navItem }: MainNavItemProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   const handleTogglePopover = () => setIsOpen((prev) => !prev);
 
-  if (!items) {
-    return NavigationLink({ title, href });
+  if (navItem.external && navItem.href) {
+    return (
+      <Link
+        className="inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60"
+        target="_blank"
+        href={navItem.href}
+      >
+        {navItem.label}
+      </Link>
+    );
   }
 
   return (
     <Popover open={isOpen} onOpenChange={setIsOpen}>
-      <Button
-        className="hover:bg-zinc-800 hover:text-white"
-        variant={"ghost"}
-        asChild
+      <PopoverTrigger
+        className={cn(
+          "inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60",
+          isOpen && "opacity-60",
+        )}
       >
-        <PopoverTrigger className="px-4 py-2">
-          <p className="text-base font-medium">{title}</p>
-          <Icons.chevronDown className="ml-2 h-4 w-4" />
-        </PopoverTrigger>
-      </Button>
+        <p>{navItem.label}</p>
+        <Icons.chevronDown
+          className={cn("h-3.5 w-3.5 transition-all", isOpen && "rotate-180")}
+        />
+      </PopoverTrigger>
       <PopoverContent
         align="start"
         className={cn(
-          "flex flex-col border-[1px] border-zinc-800 bg-zinc-900 p-2 shadow-md",
-          title === "Product" ? "w-[283px]" : "w-[140px]",
+          "flex flex-col rounded-xl border-[0.5px] p-2 shadow-[0_4px_6px_0_rgba(0,0,0,0.09)]",
+          navItem.links && "w-[160px]",
+          navItem.products && "w-[280px]",
         )}
       >
-        {items.map((navSubItem, index) => (
-          <NavigationItem
-            onClick={handleTogglePopover}
-            key={index}
-            {...navSubItem}
-          />
-        ))}
+        {navItem.links &&
+          navItem.links.map((link) => (
+            <Link
+              key={link.label}
+              target={link.external ? "_blank" : "_self"}
+              className="inline-flex p-2 text-sm font-medium transition-opacity hover:opacity-60"
+              onClick={handleTogglePopover}
+              href={link.href}
+            >
+              {link.label}
+            </Link>
+          ))}
+        {navItem.products &&
+          navItem.products.map((product) => (
+            <Link
+              className="inline-flex flex-col p-2 transition-opacity hover:opacity-60"
+              target={product.external ? "_blank" : "_self"}
+              onClick={handleTogglePopover}
+              key={product.title}
+              href={product.href}
+            >
+              <h2 className="text-sm font-medium">{product.title}</h2>
+              <p className="font-kr text-2xs text-secondary-foreground">
+                {product.description}
+              </p>
+            </Link>
+          ))}
       </PopoverContent>
     </Popover>
-  );
-}
-
-function NavigationLink({ title, href }: { title: string; href: string }) {
-  return (
-    <Button
-      className="w-full hover:bg-zinc-800 hover:text-white"
-      variant="ghost"
-      asChild
-    >
-      <Link href={href} className="px-4" target="_blank">
-        <p className="text-base font-medium">{title}</p>
-      </Link>
-    </Button>
   );
 }

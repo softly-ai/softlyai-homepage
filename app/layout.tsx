@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Noto_Sans_KR } from "next/font/google";
+import { GeistMono } from "geist/font/mono";
+import { GeistSans } from "geist/font/sans";
 
 import "@/app/globals.css";
 
@@ -12,7 +14,10 @@ import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
 
-const inter = Inter({ subsets: ["latin"] });
+const fontKr = Noto_Sans_KR({
+  subsets: ["latin"],
+  variable: "--font-kr",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -32,8 +37,8 @@ export const metadata: Metadata = {
     "Chatbot API",
     "AI Search API",
     "Finance GPT",
-    "AI LookUp",
-    "AI Chat API",
+    "AILookUp",
+    "AI Clinic Coordinator",
   ],
   openGraph: {
     type: "website",
@@ -60,16 +65,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head />
       <body
         className={cn(
-          inter.className,
-          "flex min-h-screen flex-col bg-[#131315] antialiased",
+          GeistSans.variable,
+          GeistMono.variable,
+          fontKr.variable,
+          "bg-white font-sans antialiased",
         )}
       >
         <SiteHeader />
-        <main className="flex-1">{children}</main>
+        <main>{children}</main>
         <SiteFooter />
         <TailwindIndicator />
         <Analytics />
