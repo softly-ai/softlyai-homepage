@@ -52,7 +52,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             loop
             muted
             playsInline
-            className="mx-auto h-[600px] w-[340px] rounded-xl border-[1.2px] shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
+            className="mx-auto min-h-[500px] w-[340px] rounded-2xl shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
           >
             Your browser does not support the video tag.
           </video>
