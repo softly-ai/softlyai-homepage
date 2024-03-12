@@ -147,7 +147,7 @@ const processes = [
     id: 3,
     title: "접수지 작성",
     icon: "edit",
-    description: "진료에 필요한 내용을 접수지에 작성합니다",
+    description: "자연스러운 대화 흐름 속에서 접수지 작성을 완료합니다",
     imgSrc: "/images/clinic/scroll-3.png",
   },
   {
@@ -155,7 +155,7 @@ const processes = [
     title: "진료 관련 문의 응대",
     icon: "headphones",
     description:
-      "접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에 응대합니다",
+      "문의에 대해 검증된 의료 전문 지식을 기반으로 답변을 제공합니다",
     imgSrc: "/images/clinic/scroll-4.png",
   },
   {
