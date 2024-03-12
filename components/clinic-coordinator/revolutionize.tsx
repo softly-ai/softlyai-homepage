@@ -8,7 +8,7 @@ interface RevolutionizeProps {}
 
 const fixtures = [
   {
-    title: "검증된 지식 기반으로 진료 상담 제공",
+    title: "검증된 지식 기반으로 상담 제공",
     description:
       "의학 전문 지식, 서비스 운영 정책 등을 바탕으로 편리하고 안전한 진료 상담을 제공하세요",
     imgSrc: "/images/clinic/rev-1.png",

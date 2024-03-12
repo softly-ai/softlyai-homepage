@@ -22,7 +22,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
                 key={publication.title}
               >
                 <Link
-                  className="text-lg font-medium tracking-[-0.8px] hover:underline tablet:flex-1 tablet:truncate"
+                  className="text-base font-medium tracking-[-0.8px] hover:underline tablet:flex-1 tablet:truncate"
                   target="_blank"
                   href={publication.link}
                 >

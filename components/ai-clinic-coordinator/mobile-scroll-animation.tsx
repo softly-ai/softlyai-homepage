@@ -160,10 +160,10 @@ const processes = [
   },
   {
     id: 5,
-    title: "의료기관 및 의료서비스 연계",
+    title: "의료서비스 정보 제공",
     icon: "cornerUpRight",
     description:
-      "접수지 내용을 바탕으로 의료진 및 의료기관을 추천하거나 검증된 의학 컨텐츠를 제공합니다",
+      "접수지 내용을 바탕으로 의료진 및 의료기관 정보를 제공하거나 검증된 의학 컨텐츠를 추천합니다",
     imgSrc: "/images/clinic/scroll-5.png",
   },
   {

@@ -50,11 +50,11 @@ export function AboutNews(props: AboutNewsProps) {
           <ul className="space-y-4 tablet:space-y-0">
             {news.map((newsItem) => (
               <li
-                className="flex flex-col gap-1 py-1 text-[17px] leading-6 tablet:flex-row tablet:gap-4"
+                className="flex flex-col gap-1 py-1 tablet:flex-row tablet:gap-4"
                 key={newsItem.title}
               >
                 <Link
-                  className="font-kr font-medium hover:underline tablet:flex-1"
+                  className="font-kr text-[15px] font-medium leading-[22px] hover:underline tablet:flex-1"
                   target="_blank"
                   href={newsItem.href}
                 >

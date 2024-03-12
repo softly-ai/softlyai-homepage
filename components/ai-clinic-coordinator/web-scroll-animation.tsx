@@ -283,7 +283,7 @@ function MedicalInstitutionAndServiceLinkage({
             <Icons.cornerUpRight className="h-5 w-5 stroke-[1.5px]" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
-            의료기관 및 의료서비스 연계
+            의료서비스 정보 제공
           </h2>
         </header>
         {active && (
@@ -296,8 +296,8 @@ function MedicalInstitutionAndServiceLinkage({
           >
             <div className="flex flex-col gap-4 border-l pl-[34px]">
               <p className="font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-                접수지 내용을 바탕으로 의료진 및 의료기관을 추천하거나 검증된
-                의학 컨텐츠를 제공합니다
+                접수지 내용을 바탕으로 의료진 및 의료기관 정보를 제공하거나
+                검증된 의학 컨텐츠를 추천합니다
               </p>
             </div>
           </motion.div>

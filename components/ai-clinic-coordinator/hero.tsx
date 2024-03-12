@@ -36,7 +36,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </div>
           <div className="w-[266px] border-t-[1.5px] text-end">
             <p className="mt-2.5 font-kr text-lg font-bold tracking-[-0.6px]">
-              의료기관 및 의료서비스 연계
+              의료서비스 정보 제공
             </p>
           </div>
           <div className="w-[162px] border-t-[1.5px] text-end">

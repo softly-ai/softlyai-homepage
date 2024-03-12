@@ -23,7 +23,7 @@ const logoNames = [
 
 export function LogoRails(props: LogoRailsProps) {
   return (
-    <section className="container relative my-14 overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)0%,rgb(0,0,0)8%,rgb(0,0,0)92%,rgba(0,0,0,0)100%)] tablet:my-20">
+    <section className="container relative my-14 overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)5%,rgb(0,0,0)15%,rgb(0,0,0)85%,rgba(0,0,0,0)95%)] tablet:my-20">
       <div className="flex overflow-hidden">
         <motion.div
           initial={{ translateX: "0%" }}
