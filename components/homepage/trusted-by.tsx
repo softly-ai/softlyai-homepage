@@ -30,7 +30,12 @@ export function TrustedBy(props: TrustedByProps) {
               key={name.replace(/\s+/g, "-").toLowerCase()}
               className="relative h-[43px] w-[112px]"
             >
-              <Image src={`/images/logos/${name}.svg`} alt={name} fill />
+              <Image
+                src={`/images/logos/${name}.svg`}
+                alt={name}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              />
             </li>
           ))}
         </ul>

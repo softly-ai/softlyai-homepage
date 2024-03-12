@@ -1,12 +1,22 @@
 import {
   ArrowRight,
+  ArrowUp,
   ArrowUpRight,
   Award,
   Brain,
+  CalendarCheck,
   Check,
+  CheckCheck,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  CornerUpRight,
+  Edit3,
+  ExternalLink,
   File,
   FileCheck2,
+  FolderSearch,
+  Headphones,
   Import,
   LineChart,
   Link,
@@ -18,15 +28,24 @@ import {
   PawPrint,
   Pin,
   Send,
-  ShieldCheck,
+  Shield,
   Verified,
+  Workflow,
   X,
 } from "lucide-react";
 
 export const Icons = {
   award: Award,
   link: Link,
+  edit: Edit3,
+  chevronLeft: ChevronLeft,
+  chevronRight: ChevronRight,
+  headphones: Headphones,
+  cornerUpRight: CornerUpRight,
+  calendarCheck: CalendarCheck,
   brain: Brain,
+  externalLink: ExternalLink,
+  folderSearch: FolderSearch,
   paw: PawPrint,
   check: Check,
   chart: LineChart,
@@ -38,14 +57,15 @@ export const Icons = {
   growth: LineChart,
   helpful: Milestone,
   excellence: Verified,
+  arrowUp: ArrowUp,
   arrowUpRight: ArrowUpRight,
   fileCheck2: FileCheck2,
-  listEnd: ListEnd,
+  workflow: Workflow,
   menu: Menu,
   chevronDown: ChevronDown,
   close: X,
-  pin: Pin,
-  shield: ShieldCheck,
+  doubleCheck: CheckCheck,
+  shield: Shield,
   logo: (props: LucideProps) => (
     <svg
       {...props}
@@ -80,33 +100,33 @@ export const Icons = {
   ),
   linkedin: (props: LucideProps) => (
     <svg
+      {...props}
       width="28"
       height="29"
       viewBox="0 0 28 29"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      {...props}
     >
       <path
         d="M22.9338 4.3533H5.06625C4.65913 4.35085 4.26724 4.50791 3.9745 4.79084C3.68175 5.07378 3.51143 5.46009 3.5 5.86705V23.7783C3.50919 24.186 3.67881 24.5736 3.97205 24.857C4.26529 25.1404 4.65847 25.2968 5.06625 25.2921H22.9338C23.3415 25.2968 23.7347 25.1404 24.028 24.857C24.3212 24.5736 24.4908 24.186 24.5 23.7783V5.86705C24.4886 5.46009 24.3182 5.07378 24.0255 4.79084C23.7328 4.50791 23.3409 4.35085 22.9338 4.3533ZM9.72125 22.2121H6.64125V12.2283H9.72125V22.2121ZM8.21625 10.837C7.74336 10.8372 7.28917 10.6524 6.95073 10.3221C6.61228 9.99184 6.41642 9.5423 6.405 9.06955C6.39644 8.82939 6.43743 8.59004 6.52542 8.36641C6.61342 8.14279 6.74652 7.93968 6.91645 7.76975C7.08638 7.59982 7.28949 7.46671 7.51311 7.37872C7.73674 7.29073 7.97609 7.24974 8.21625 7.2583C8.67374 7.29016 9.10211 7.49436 9.41492 7.82971C9.72773 8.16506 9.90169 8.60658 9.90169 9.06518C9.90169 9.52377 9.72773 9.96529 9.41492 10.3006C9.10211 10.636 8.67374 10.8402 8.21625 10.8721V10.837ZM21.42 22.1508H18.375V17.2683C18.375 16.1046 18.375 14.5908 16.7475 14.5908C15.12 14.5908 14.875 15.8683 14.875 17.1545V22.0983H11.76V12.2283H14.665V13.5408H14.7262C15.024 13.0237 15.4582 12.5984 15.9813 12.3114C16.5044 12.0243 17.0964 11.8866 17.6925 11.9133C20.8337 11.9133 21.42 14.0133 21.42 16.6821V22.1508Z"
-        fill="#D4D4D8"
+        fill="currentColor"
       />
     </svg>
   ),
   blog: (props: LucideProps) => (
     <svg
-      width="28"
-      height="29"
-      viewBox="0 0 28 29"
+      {...props}
+      width="25"
+      height="25"
+      viewBox="0 0 25 25"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      {...props}
     >
       <path
         fillRule="evenodd"
         clipRule="evenodd"
-        d="M24 15.3533C24 9.55428 19.299 4.85327 13.5 4.85327C7.70101 4.85327 3 9.55428 3 15.3533C3 21.1523 7.70101 25.8533 13.5 25.8533C19.299 25.8533 24 21.1523 24 15.3533ZM14.4067 8.90606H8.98685L8.98744 21.8008H14.8621C17.6245 21.8008 19.3026 20.2688 19.3026 18.1672C19.3026 16.324 17.9826 15.1397 16.3826 15.0863V14.9616C17.825 14.6589 18.8037 13.5725 18.8127 12.1475C18.8037 10.1797 17.2915 8.90606 14.4067 8.90606ZM15.386 12.86C15.386 13.6789 14.7302 14.1421 13.795 14.1421L12.3091 14.1427V11.5779H13.8475C14.7481 11.5779 15.386 12.0411 15.386 12.86ZM15.7882 17.7399C15.7882 18.6122 15.2028 19.0846 14.0051 19.0755H12.3091V16.2614H14.0576C15.124 16.2614 15.7882 16.8049 15.7882 17.7399Z"
-        fill="#D4D4D8"
+        d="M23 12.5C23 6.70101 18.299 2 12.5 2C6.70101 2 2 6.70101 2 12.5C2 18.299 6.70101 23 12.5 23C18.299 23 23 18.299 23 12.5ZM13.4286 7H8.7L8.70052 18H13.8258C16.2359 18 17.7 16.6931 17.7 14.9003C17.7 13.3279 16.5483 12.3177 15.1524 12.2721V12.1658C16.4109 11.9075 17.2647 10.9808 17.2725 9.76517C17.2647 8.08646 15.9454 7 13.4286 7ZM14.283 10.373C14.283 11.0715 13.7108 11.4667 12.8949 11.4667L11.5985 11.4672V9.27924H12.9407C13.7264 9.27924 14.283 9.67441 14.283 10.373ZM14.6339 14.5358C14.6339 15.2799 14.1231 15.6829 13.0782 15.6751H11.5985V13.2745H13.124C14.0544 13.2745 14.6339 13.7382 14.6339 14.5358Z"
+        fill="currentColor"
       />
     </svg>
   ),

@@ -3,7 +3,7 @@ import { NavConfig, SiteConfig } from "@/types";
 export const siteConfig = {
   name: "SoftlyAI",
   description:
-    "Start an information-intensive and engaging conversation with your custom AI.",
+    "Start streamlining your workflows and focus on what matters the most with our AI associates",
   url: "https://softly.ai",
   ogImage: "https://softly.ai/og.png",
   links: {
@@ -17,11 +17,11 @@ export const siteConfig = {
 export const navConfig: NavConfig = {
   mainNav: [
     {
-      label: "Products",
+      label: "Product",
       products: [
         {
           title: "AI Clinic Coordinator",
-          description: "온라인 의료 서비스를 위한 AI 병원코디네이터",
+          description: "디지털 헬스케어 서비스를 위한 AI 병원코디네이터",
           version: "production",
           href: "/ai-clinic-coordinator",
         },
@@ -29,6 +29,7 @@ export const navConfig: NavConfig = {
           title: "AILookUp",
           description: "기업 분석을 위한 당신만의 RA",
           version: "beta",
+          external: true,
           href: "https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup",
         },
       ],

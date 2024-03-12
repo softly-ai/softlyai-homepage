@@ -1,8 +1,9 @@
 import { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import news from "@/fixtures/news";
 
-import { FadeIn } from "@/components/animated/fade-in";
-import { News } from "@/components/news";
+import { Section } from "@/components/section";
 
 export const metadata: Metadata = {
   title: "News",
@@ -12,35 +13,41 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section>
-        <FadeIn
-          noVertical
-          className="container space-y-4 pb-[80px] pt-[120px] desktop:pb-[120px] desktop:pt-[160px]"
-        >
-          <FadeIn noVertical delay={0.02}>
-            <h2 className="text-[32px] font-semibold tracking-tight desktop:text-5xl">
-              News
-            </h2>
-          </FadeIn>
-          <FadeIn noVertical delay={0.04}>
-            <p className="text-sm leading-6 desktop:text-base">
-              SoftlyAI의 최신 소식을 확인해보세요.
-            </p>
-          </FadeIn>
-        </FadeIn>
-      </section>
-      <section className="border-t  py-10  desktop:py-20">
-        <div className="container grid grid-cols-1 gap-y-6 tablet:grid-cols-2 tablet:gap-x-20 desktop:grid-cols-3 desktop:gap-x-20 desktop:gap-y-12">
-          {news.map((newsItem, index) => (
-            <FadeIn
-              delay={(index + 1) * 0.05}
-              key={newsItem.title.replace(/\s+/g, "-").toLowerCase()}
-            >
-              <News {...newsItem} />
-            </FadeIn>
-          ))}
+      <section className="bg-[#f7f7f7] py-14 tablet:py-[88px]">
+        <div className="container">
+          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+            News
+          </h1>
         </div>
       </section>
+      <Section>
+        <div className="container grid gap-6 tablet:grid-cols-3 tablet:gap-y-12">
+          {news.map((news, index) => (
+            <Link key={news.title} target="_blank" href={news.href}>
+              <div className="group flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
+                <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
+                  <Image
+                    fill
+                    className="!h-auto object-cover object-center transition-transform group-hover:scale-105"
+                    src={news.imgSrc}
+                    alt={news.title}
+                  />
+                </div>
+                <div className="flex flex-col gap-4 p-4">
+                  <h3 className="min-h-[56px] font-kr text-lg font-bold tracking-[-0.6px]">
+                    {news.title}
+                  </h3>
+                  <div className="flex h-5 items-center gap-1.5 text-xs text-muted-foreground">
+                    <img src={news.sourceImg} alt={news.source} />
+                    <p>•</p>
+                    <p className="font-kr">{news.publishedAt}</p>
+                  </div>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </Section>
     </>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Noto_Sans_KR } from "next/font/google";
 import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
 
@@ -12,6 +13,11 @@ import { Analytics } from "@/components/analytics";
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
+
+const fontKr = Noto_Sans_KR({
+  subsets: ["latin"],
+  variable: "--font-kr",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -65,6 +71,7 @@ export default function RootLayout({
         className={cn(
           GeistSans.variable,
           GeistMono.variable,
+          fontKr.variable,
           "bg-white font-sans antialiased",
         )}
       >

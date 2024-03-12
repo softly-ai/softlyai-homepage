@@ -1,0 +1,78 @@
+"use client";
+
+import Image from "next/image";
+import { motion } from "framer-motion";
+
+interface LogoRailsProps {}
+
+const logoNames = [
+  "trost",
+  "arooo",
+  "coocon",
+  "vetflux",
+  "ncp",
+  "schmidt",
+  "stonebridge",
+  "smilegate",
+  "lkpartners",
+  "shinwoo",
+  "vision",
+  "gfs",
+  "maru",
+];
+
+export function LogoRails(props: LogoRailsProps) {
+  return (
+    <section className="container relative my-14 overflow-hidden [mask-image:_linear-gradient(to_right,rgba(0,0,0,0)5%,rgb(0,0,0)15%,rgb(0,0,0)85%,rgba(0,0,0,0)95%)] tablet:my-20">
+      <div className="flex overflow-hidden">
+        <motion.div
+          initial={{ translateX: "0%" }}
+          animate={{ translateX: "-100%" }}
+          transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
+          className="flex justify-between gap-6 px-3"
+        >
+          {logoNames.map((logo, index) => (
+            <div
+              className="relative z-0 h-[44px] w-[112px] opacity-70 tablet:w-[140px]"
+              key={`${logo}_${index}`}
+            >
+              <Image
+                style={{ objectFit: "contain" }}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                priority
+                fill
+                quality={100}
+                src={`/images/logos/${logo}.png`}
+                alt={logo}
+              />
+            </div>
+          ))}
+        </motion.div>
+
+        <motion.div
+          initial={{ translateX: "0%" }}
+          animate={{ translateX: "-100%" }}
+          transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
+          className="flex justify-between gap-6 px-3"
+        >
+          {logoNames.map((logo, index) => (
+            <div
+              className="relative z-0 h-[44px] w-[112px] opacity-70 tablet:w-[140px]"
+              key={`${logo}_${index}`}
+            >
+              <Image
+                style={{ objectFit: "contain" }}
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                priority
+                fill
+                quality={100}
+                src={`/images/logos/${logo}.png`}
+                alt={logo}
+              />
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}

@@ -1,51 +1,51 @@
 import Link from "next/link";
+import fixtures from "@/fixtures/publication";
 
-import { FadeIn } from "@/components/animated/fade-in";
-import { PublicationOrNewsCard } from "@/components/publication-or-news-card";
+import { Section } from "@/components/section";
+import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
 
-interface PublicationsProps {}
+interface AboutPublicationsProps {}
 
-export function Publications(props: PublicationsProps) {
+export function AboutPublications(props: AboutPublicationsProps) {
   return (
-    <FadeIn className="bg-[#fafafa] py-12 pb-[120px] tablet:pb-[140px] tablet:pt-[92px]">
+    <Section>
       <div className="container">
-        <header>
-          <FadeIn>
-            <h2 className="my-12 text-center text-3xl font-bold tracking-tighter tablet:text-5xl">
-              Our Publications
-            </h2>
-          </FadeIn>
-        </header>
-        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2 desktop:grid-cols-4">
-          <FadeIn delay={0.05}>
-            <PublicationOrNewsCard
-              meta="ACL 2023"
-              title="Towards standardizing Korean Grammatical Error Correction: Datasets and Annotation"
-            />
-          </FadeIn>
-          <FadeIn delay={0.1}>
-            <PublicationOrNewsCard
-              meta="ACL 2023 demo"
-              title="XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models"
-            />
-          </FadeIn>
-          <FadeIn delay={0.15}>
-            <PublicationOrNewsCard
-              meta="EACL 2023"
-              title="AutoTriggER: Named Entity Recognition with Auxiliary Trigger Extraction"
-            />
-          </FadeIn>
-          <FadeIn delay={0.2} className="col-span-1 row-span-1">
-            <Link className="h-full w-full" href="/publications">
-              <div className="group flex h-full min-h-[212px] items-center justify-center bg-[#e7e5e47f] p-6 py-0 text-base font-medium text-card-foreground desktop:p-9">
-                SoftlyAI 논문 더보기{" "}
-                <Icons.arrowRight className="h-6 w-6 translate-x-2 text-card-foreground transition-transform group-hover:translate-x-3" />
-              </div>
-            </Link>
-          </FadeIn>
+        <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          Publications
+        </h2>
+        <div className="mt-12 space-y-12 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:px-8">
+          <ul className="space-y-4 tablet:space-y-0">
+            {fixtures.slice(0, 10).map((publication) => (
+              <li
+                className="flex flex-col gap-1 py-1 tablet:flex-row tablet:gap-4"
+                key={publication.title}
+              >
+                <Link
+                  className="text-base font-medium tracking-[-0.8px] hover:underline tablet:flex-1 tablet:truncate"
+                  target="_blank"
+                  href={publication.link}
+                >
+                  {publication.title}
+                </Link>
+                <div className="flex min-w-[100px] shrink-0 items-center gap-1.5 text-xs text-muted-foreground tablet:justify-end">
+                  <p>{publication.venueTitle}</p>
+                  <span className="font-sans">•</span>
+                  <p>{publication.year}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <div className="flex justify-center">
+            <Button className="gap-1" variant="link" asChild>
+              <Link href="/publications">
+                논문 더보기
+                <Icons.arrowRight className="h-3.5 w-3.5 text-foreground" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
-    </FadeIn>
+    </Section>
   );
 }
