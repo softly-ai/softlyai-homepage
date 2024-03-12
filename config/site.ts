@@ -3,7 +3,7 @@ import { NavConfig, SiteConfig } from "@/types";
 export const siteConfig = {
   name: "SoftlyAI",
   description:
-    "Start an information-intensive and engaging conversation with your custom AI.",
+    "Start streamlining your workflows and focus on what matters the most with our AI associates",
   url: "https://softly.ai",
   ogImage: "https://softly.ai/og.png",
   links: {

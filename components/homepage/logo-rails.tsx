@@ -41,7 +41,7 @@ export function LogoRails(props: LogoRailsProps) {
                 priority
                 fill
                 quality={100}
-                src={`/images/logos/${logo}.svg`}
+                src={`/images/logos/${logo}.png`}
                 alt={logo}
               />
             </div>
@@ -63,7 +63,7 @@ export function LogoRails(props: LogoRailsProps) {
                 priority
                 fill
                 quality={100}
-                src={`/images/logos/${logo}.svg`}
+                src={`/images/logos/${logo}.png`}
                 alt={logo}
               />
             </div>
