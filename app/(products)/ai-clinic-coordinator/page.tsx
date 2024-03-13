@@ -1,3 +1,4 @@
+import { Metadata } from "next";
 import Link from "next/link";
 
 import { ctaConfigV2 } from "@/config/site";
@@ -10,6 +11,11 @@ import { Revolutionize } from "@/components/clinic-coordinator/revolutionize";
 import { Trustful } from "@/components/clinic-coordinator/trustful";
 import { CTA } from "@/components/cta";
 import { Button } from "@/components/ui/button";
+
+export const metadata: Metadata = {
+  title: "AI Clinic Coordinator",
+  description: "디지털 헬스케어 서비스를 위한 AI 병원코디네이터",
+};
 
 export default function AIClinicCoordinatorPage() {
   return (
