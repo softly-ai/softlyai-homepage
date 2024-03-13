@@ -566,10 +566,10 @@ function Message({ message }: { message: MessageType }) {
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
       >
-        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-[15px] leading-[22px] tracking-[-0.5px] text-card-foreground">
+        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-sm tracking-[-0.5px] text-card-foreground">
           👍🏻 좋아요! 감사합니다
         </button>
-        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-[15px] leading-[22px] tracking-[-0.5px] text-card-foreground">
+        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-sm tracking-[-0.5px] text-card-foreground">
           🤔 흠, 아쉽네요
         </button>
       </motion.div>
