@@ -12,7 +12,7 @@ export default [
     ],
   },
   {
-    icon: "folderSearch",
+    icon: "databaseBackup",
     value: "Memory Management",
     descriptions: [
       "이전 채팅 세션의 대화를 기억하여 사용자에게 개인화된 답변을 제공합니다",
@@ -21,7 +21,7 @@ export default [
     ],
   },
   {
-    icon: "doubleCheck",
+    icon: "fileUp",
     value: "Knowledge Retrieval",
     descriptions: [
       "신뢰할 수 있는 자료를 참조하여 질문에 적절한 답변을 생성합니다",
