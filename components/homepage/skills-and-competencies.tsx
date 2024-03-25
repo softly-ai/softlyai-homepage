@@ -34,10 +34,10 @@ export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
 interface FeatureCardProps extends React.HTMLAttributes<HTMLDivElement> {
   icon: keyof typeof Icons;
   value: string;
-  description: string;
+  descriptions: string[];
 }
 
-function Feature({ icon, value, description, className }: FeatureCardProps) {
+function Feature({ icon, value, descriptions, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
@@ -48,9 +48,16 @@ function Feature({ icon, value, description, className }: FeatureCardProps) {
           {value}
         </h2>
       </header>
-      <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-        {description}
-      </p>
+      <div className="flex flex-col space-y-2">
+        {descriptions.map((description) => (
+          <div key={description} className="flex items-start">
+            <Icons.check className="mr-2 mt-1 inline max-h-3 min-h-3 min-w-3 max-w-3 stroke-[3px] font-bold text-muted-foreground" />
+            <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+              {description}
+            </p>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
