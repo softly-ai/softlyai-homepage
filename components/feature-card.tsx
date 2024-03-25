@@ -5,7 +5,7 @@ import { Icons } from "@/components/ui/icons";
 export interface Feature {
   icon: keyof typeof Icons;
   value: string;
-  descriptions: string[];
+  description: string;
 }
 
 interface FeatureCardProps
@@ -15,7 +15,7 @@ interface FeatureCardProps
 export function FeatureCard({
   icon,
   value,
-  descriptions,
+  description,
   className,
 }: FeatureCardProps) {
   const Icon = Icons[icon];
