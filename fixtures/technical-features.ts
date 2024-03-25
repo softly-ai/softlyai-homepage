@@ -1,4 +1,4 @@
-import { Feature } from "@/components/feature-card";
+import { Feature } from "@/components/homepage/skills-and-competencies";
 
 // eslint-disable-next-line import/no-anonymous-default-export
 export default [
