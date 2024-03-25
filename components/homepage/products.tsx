@@ -85,7 +85,7 @@ function ProductBento({
                 {label}
               </h2>
             </header>
-            <ul className="ml-4 space-y-2">
+            <ul className="ml-[12.7px] space-y-2">
               {descriptions.map((desc, i) => (
                 <li
                   key={i}
