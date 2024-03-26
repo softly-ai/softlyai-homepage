@@ -239,12 +239,67 @@ export const Icons = {
     </svg>
   ),
   brain: Brain,
-  externalLink: ExternalLink,
+  externalLink: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="15"
+      height="14"
+      viewBox="0 0 15 14"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M11 7.58333V11.0833C11 11.3928 10.8771 11.6895 10.6583 11.9083C10.4395 12.1271 10.1428 12.25 9.83333 12.25H3.41667C3.10725 12.25 2.8105 12.1271 2.59171 11.9083C2.37292 11.6895 2.25 11.3928 2.25 11.0833V4.66667C2.25 4.35725 2.37292 4.0605 2.59171 3.84171C2.8105 3.62292 3.10725 3.5 3.41667 3.5H6.91667"
+        stroke="#0C0A09"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M9.25 1.75H12.75V5.25"
+        stroke="#0C0A09"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M6.33325 8.16667L12.7499 1.75"
+        stroke="#0C0A09"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ),
   folderSearch: FolderSearch,
   paw: PawPrint,
   chart: LineChart,
   spinner: Loader,
-  arrowRight: ArrowRight,
+  arrowRight: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="14"
+      height="14"
+      viewBox="0 0 14 14"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M2.91675 7H11.0834"
+        stroke="#0C0A09"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M7 2.91669L11.0833 7.00002L7 11.0834"
+        stroke="#0C0A09"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ),
   file: File,
   fileUp: (props: LucideProps) => (
     <svg
