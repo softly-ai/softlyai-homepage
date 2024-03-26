@@ -185,7 +185,59 @@ export const Icons = {
       />
     </svg>
   ),
-  databaseBackup: DatabaseBackup,
+  databaseBackup: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="33"
+      height="32"
+      viewBox="0 0 33 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M16.6666 10.6667C23.294 10.6667 28.6666 8.87581 28.6666 6.66667C28.6666 4.45753 23.294 2.66667 16.6666 2.66667C10.0392 2.66667 4.66663 4.45753 4.66663 6.66667C4.66663 8.87581 10.0392 10.6667 16.6666 10.6667Z"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4.66663 16C4.66471 16.7455 5.28789 17.4764 6.46587 18.1102C7.64385 18.7439 9.32973 19.2553 11.3333 19.5867"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M28.6666 12.4V6.66667"
+        stroke="#1C1917"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4.66663 6.66667V25.3333C4.66578 26.1983 5.50599 27.04 7.06129 27.7323C8.61659 28.4246 10.8032 28.9302 13.2933 29.1733"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M16.6666 16V21.3333H22"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M18 26.6667C18.8395 27.786 20.0099 28.6129 21.3455 29.0301C22.6811 29.4473 24.1141 29.4337 25.4415 28.9912C26.7689 28.5488 27.9234 27.6998 28.7416 26.5647C29.5597 25.4296 30 24.0659 30 22.6667C30 21.0754 29.3678 19.5492 28.2426 18.424C27.1174 17.2988 25.5913 16.6667 24 16.6667C22.2266 16.6667 20.6133 17.3867 19.4533 18.5467L16.6666 21.3333"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ),
   brain: Brain,
   externalLink: ExternalLink,
   folderSearch: FolderSearch,
@@ -194,7 +246,45 @@ export const Icons = {
   spinner: Loader,
   arrowRight: ArrowRight,
   file: File,
-  fileUp: FileUp,
+  fileUp: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="33"
+      height="32"
+      viewBox="0 0 33 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M20.3334 2.66667H8.33338C7.62614 2.66667 6.94786 2.94762 6.44777 3.44772C5.94767 3.94782 5.66672 4.62609 5.66672 5.33334V26.6667C5.66672 27.3739 5.94767 28.0522 6.44777 28.5523C6.94786 29.0524 7.62614 29.3333 8.33338 29.3333H24.3334C25.0406 29.3333 25.7189 29.0524 26.219 28.5523C26.7191 28.0522 27.0001 27.3739 27.0001 26.6667V9.33334L20.3334 2.66667Z"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M19 2.66667V8.00001C19 8.70725 19.281 9.38553 19.7811 9.88562C20.2812 10.3857 20.9595 10.6667 21.6667 10.6667H27"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M16.3334 16V24"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M20.3334 20L16.3334 16L12.3334 20"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ),
   import: Import,
   send: Send,
   growth: LineChart,
@@ -203,7 +293,38 @@ export const Icons = {
   arrowUp: ArrowUp,
   arrowUpRight: ArrowUpRight,
   fileCheck2: FileCheck2,
-  workflow: Workflow,
+  workflow: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="32"
+      height="32"
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M12 4H6.66667C5.19391 4 4 5.19391 4 6.66667V12C4 13.4728 5.19391 14.6667 6.66667 14.6667H12C13.4728 14.6667 14.6667 13.4728 14.6667 12V6.66667C14.6667 5.19391 13.4728 4 12 4Z"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M9.33331 14.6667V20C9.33331 20.7072 9.61426 21.3855 10.1144 21.8856C10.6145 22.3857 11.2927 22.6667 12 22.6667H17.3333"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M25.3333 17.3333H20C18.5272 17.3333 17.3333 18.5272 17.3333 20V25.3333C17.3333 26.8061 18.5272 28 20 28H25.3333C26.8061 28 28 26.8061 28 25.3333V20C28 18.5272 26.8061 17.3333 25.3333 17.3333Z"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  ),
   menu: Menu,
   chevronDown: ChevronDown,
   close: X,
@@ -287,6 +408,24 @@ export const Icons = {
         clipRule="evenodd"
         d="M23 12.5C23 6.70101 18.299 2 12.5 2C6.70101 2 2 6.70101 2 12.5C2 18.299 6.70101 23 12.5 23C18.299 23 23 18.299 23 12.5ZM13.4286 7H8.7L8.70052 18H13.8258C16.2359 18 17.7 16.6931 17.7 14.9003C17.7 13.3279 16.5483 12.3177 15.1524 12.2721V12.1658C16.4109 11.9075 17.2647 10.9808 17.2725 9.76517C17.2647 8.08646 15.9454 7 13.4286 7ZM14.283 10.373C14.283 11.0715 13.7108 11.4667 12.8949 11.4667L11.5985 11.4672V9.27924H12.9407C13.7264 9.27924 14.283 9.67441 14.283 10.373ZM14.6339 14.5358C14.6339 15.2799 14.1231 15.6829 13.0782 15.6751H11.5985V13.2745H13.124C14.0544 13.2745 14.6339 13.7382 14.6339 14.5358Z"
         fill="currentColor"
+      />
+    </svg>
+  ),
+  check: (props: LucideProps) => (
+    <svg
+      {...props}
+      width="12"
+      height="12"
+      viewBox="0 0 12 12"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M10 3L4.5 8.5L2 6"
+        stroke="#1C1917"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   ),
