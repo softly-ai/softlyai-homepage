@@ -16,14 +16,14 @@ export function TechnicalFeatures(props: TechnicalFeaturesProps) {
         </h2>
       </FadeIn>
       <div className="grid grid-cols-1 gap-6 tablet:grid-cols-2">
-        {technicalFeatures.map((feature, index) => (
+        {/* {technicalFeatures.map((feature, index) => (
           <FadeIn
             delay={0.05 * index}
             key={feature.value.replace(/\s+/g, "-").toLowerCase()}
           >
             <FeatureCard {...feature} />
           </FadeIn>
-        ))}
+        ))} */}
       </div>
     </FadeIn>
   );
