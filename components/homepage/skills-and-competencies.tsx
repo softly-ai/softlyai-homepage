@@ -6,6 +6,12 @@ import { Icons } from "@/components/ui/icons";
 
 interface SkillsAndCompetenciesProps {}
 
+export interface Feature {
+  icon: keyof typeof Icons;
+  value: string;
+  descriptions: string[];
+}
+
 export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
   return (
     <Section>
