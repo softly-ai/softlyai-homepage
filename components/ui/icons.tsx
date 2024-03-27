@@ -380,9 +380,9 @@ export const Icons = {
       <path
         d="M3.5 5.25L7 8.75L10.5 5.25"
         stroke="currentColor"
-        stroke-width="1.5"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   ),
