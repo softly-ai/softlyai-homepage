@@ -44,7 +44,10 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
       >
         <p>{navItem.label}</p>
         <Icons.chevronDown
-          className={cn("h-3.5 w-3.5 transition-all", isOpen && "rotate-180")}
+          className={cn(
+            "h-3.5 w-3.5 text-foreground transition-all",
+            isOpen && "rotate-180",
+          )}
         />
       </PopoverTrigger>
       <PopoverContent
