@@ -85,11 +85,11 @@ function ProductBento({
                 {label}
               </h2>
             </header>
-            <ul className="ml-4 space-y-2">
+            <ul className="space-y-2">
               {descriptions.map((desc, i) => (
                 <li
                   key={i}
-                  className="list-outside list-disc text-pretty font-kr text-sm font-normal tracking-[-0.05px]  marker:text-xs"
+                  className="relative list-none text-pretty pl-3 font-kr text-sm font-normal tracking-[-0.05px] before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-foreground"
                 >
                   {desc}
                 </li>

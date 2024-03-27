@@ -16,6 +16,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
+import { Icons } from "@/components/ui/icons";
 
 interface MobileNavProps extends React.HTMLAttributes<HTMLDivElement> {
   items: NavigationItem[];
@@ -38,23 +39,23 @@ export function MobileNav({ items, className }: MobileNavProps) {
       <button
         onClick={handleHamburgerClick}
         aria-label={isOpen ? "Open menu" : "Close menu"}
-        className="flex h-6 w-6 select-none items-center justify-center rounded-full bg-transparent transition-colors focus:outline-none"
+        className="flex h-6 w-6 select-none items-center justify-center bg-transparent transition-colors focus:outline-none"
       >
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-1 bg-foreground transition-transform",
+            "absolute h-[1.5px] w-3.5 -translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 rotate-45 scale-x-110",
           )}
         ></div>
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-0 bg-foreground transition-transform",
+            "absolute h-[1.5px] w-3.5 -translate-y-0 rounded-full bg-foreground transition-transform",
             isOpen && "h-0 opacity-0",
           )}
         ></div>
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 translate-y-1 bg-foreground transition-transform",
+            "absolute h-[1.5px] w-3.5 translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 -rotate-45 scale-x-110",
           )}
         ></div>

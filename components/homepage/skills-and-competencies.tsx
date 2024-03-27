@@ -6,6 +6,12 @@ import { Icons } from "@/components/ui/icons";
 
 interface SkillsAndCompetenciesProps {}
 
+export interface Feature {
+  icon: keyof typeof Icons;
+  value: string;
+  descriptions: string[];
+}
+
 export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
   return (
     <Section>
@@ -28,23 +34,30 @@ export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
 interface FeatureCardProps extends React.HTMLAttributes<HTMLDivElement> {
   icon: keyof typeof Icons;
   value: string;
-  description: string;
+  descriptions: string[];
 }
 
-function Feature({ icon, value, description, className }: FeatureCardProps) {
+function Feature({ icon, value, descriptions, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
     <div className="flex flex-col gap-4">
       <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="h-7 w-7 stroke-[1.5px] text-secondary-foreground tablet:h-8 tablet:w-8" />
+        <Icon className="h-7 w-7 text-secondary-foreground tablet:h-8 tablet:w-8" />
         <h2 className="text-xl font-bold tracking-[-0.8px] text-card-foreground">
           {value}
         </h2>
       </header>
-      <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-        {description}
-      </p>
+      <div className="space-y-2">
+        {descriptions.map((description) => (
+          <div key={description} className="flex">
+            <Icons.check className="my-1 mr-2 size-3 shrink-0 text-secondary-foreground" />
+            <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+              {description}
+            </p>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

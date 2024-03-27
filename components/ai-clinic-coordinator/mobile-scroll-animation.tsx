@@ -104,7 +104,7 @@ function Card({ title, description, icon, imgSrc }: CardProps) {
     <div className="h-[580px] w-[320px] rounded-xl bg-[#f7f7f7] p-4 shadow-[0_0_4px_0_rgba(0,0,0,0.15)]">
       <header className="flex items-center gap-3">
         <div className="flex h-9 w-9 items-center justify-center rounded-lg border bg-muted">
-          <Icon className="h-5 w-5 stroke-[1.5px]" />
+          <Icon className="h-5 w-5" />
         </div>
         <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">{title}</h2>
       </header>
