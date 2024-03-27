@@ -103,12 +103,7 @@ function MobileNavItem(navItem: NavigationItem) {
 
   return (
     <AccordionItem value={navItem.label}>
-      <AccordionTrigger
-        className="gap-1.5 text-sm hover:no-underline"
-        icon={
-          <Icons.chevronDown className="h-4 w-4 shrink-0 text-foreground transition-transform duration-200" />
-        }
-      >
+      <AccordionTrigger className="gap-1.5 text-sm hover:no-underline">
         {navItem.label}
       </AccordionTrigger>
       {navItem.products &&

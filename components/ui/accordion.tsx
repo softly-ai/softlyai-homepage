@@ -2,9 +2,10 @@
 
 import * as React from "react";
 import * as AccordionPrimitive from "@radix-ui/react-accordion";
-import { ChevronDown } from "lucide-react";
 
 import { cn } from "@/lib/utils";
+
+import { Icons } from "@/components/ui/icons";
 
 const Accordion = AccordionPrimitive.Root;
 
@@ -20,16 +21,10 @@ const AccordionItem = React.forwardRef<
 ));
 AccordionItem.displayName = "AccordionItem";
 
-type ExtendedAccordionTriggerProps = React.ComponentPropsWithoutRef<
-  typeof AccordionPrimitive.Trigger
-> & {
-  icon?: React.ReactNode;
-};
-
 const AccordionTrigger = React.forwardRef<
   React.ElementRef<typeof AccordionPrimitive.Trigger>,
-  ExtendedAccordionTriggerProps
->(({ className, children, icon, ...props }, ref) => (
+  React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Trigger>
+>(({ className, children, ...props }, ref) => (
   <AccordionPrimitive.Header className="flex">
     <AccordionPrimitive.Trigger
       ref={ref}
@@ -40,11 +35,7 @@ const AccordionTrigger = React.forwardRef<
       {...props}
     >
       {children}
-      {!icon ? (
-        <ChevronDown className="h-4 w-4 shrink-0 stroke-[1.5px] text-foreground transition-transform duration-200" />
-      ) : (
-        icon
-      )}
+      <Icons.chevronDown className="h-4 w-4 shrink-0 text-foreground transition-transform duration-200" />
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ));
