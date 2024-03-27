@@ -188,7 +188,7 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
       >
         <header className="flex items-center gap-4">
           <div className="icon flex h-9 w-9 items-center justify-center rounded-lg bg-muted">
-            <Icons.edit className="h-5 w-5 stroke-[1.5px]" />
+            <Icons.edit className="h-5 w-5" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
             접수지 작성
@@ -237,7 +237,7 @@ function CustomerInquiry({ active }: CustomerInquiryProps) {
       >
         <header className="flex items-center gap-4">
           <div className="icon flex h-9 w-9 items-center justify-center rounded-lg bg-muted">
-            <Icons.headphones className="h-5 w-5 stroke-[1.5px]" />
+            <Icons.headphones className="h-5 w-5" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
             진료 관련 문의 응대
@@ -280,7 +280,7 @@ function MedicalInstitutionAndServiceLinkage({
       >
         <header className="flex items-center gap-4">
           <div className="icon flex h-9 w-9 items-center justify-center rounded-lg bg-muted">
-            <Icons.cornerUpRight className="h-5 w-5 stroke-[1.5px]" />
+            <Icons.cornerUpRight className="h-5 w-5" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
             의료서비스 정보 제공
@@ -322,7 +322,7 @@ function MedicalAppointmentConfirmationAndReservation({
       >
         <header className="flex items-center gap-4">
           <div className="icon flex h-9 w-9 items-center justify-center rounded-lg bg-muted">
-            <Icons.calendarCheck className="h-5 w-5 stroke-[1.5px]" />
+            <Icons.calendarCheck className="h-5 w-5" />
           </div>
           <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">
             진료 일정 확인 및 예약
