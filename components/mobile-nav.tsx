@@ -16,6 +16,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
+import { Icons } from "@/components/ui/icons";
 
 interface MobileNavProps extends React.HTMLAttributes<HTMLDivElement> {
   items: NavigationItem[];
@@ -102,7 +103,12 @@ function MobileNavItem(navItem: NavigationItem) {
 
   return (
     <AccordionItem value={navItem.label}>
-      <AccordionTrigger className="gap-1.5 text-sm hover:no-underline">
+      <AccordionTrigger
+        className="gap-1.5 text-sm hover:no-underline"
+        icon={
+          <Icons.chevronDown className="h-4 w-4 shrink-0 stroke-[1.5px] text-foreground transition-transform duration-200" />
+        }
+      >
         {navItem.label}
       </AccordionTrigger>
       {navItem.products &&
