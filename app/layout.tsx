@@ -66,7 +66,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head />
+      <head>
+        <meta
+          name="naver-site-verification"
+          content="507293939514e8e03cc1373c21f3bad2c8657c19"
+        />
+      </head>
       <body
         className={cn(
           GeistSans.variable,
