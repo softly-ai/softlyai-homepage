@@ -17,9 +17,7 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        sans: ["var(--font-geist-sans)"],
-        mono: ["var(--font-geist-mono)"],
-        kr: ["var(--font-kr)"],
+        pretendard: ["var(--font-pretendard)"],
       },
       fontSize: {
         headline1: ["3.75rem", { lineHeight: "3.75rem" }],

@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import { Noto_Sans_KR } from "next/font/google";
-import { GeistMono } from "geist/font/mono";
-import { GeistSans } from "geist/font/sans";
+import localFont from "next/font/local";
 
 import "@/app/globals.css";
 
@@ -14,9 +12,10 @@ import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
 
-const fontKr = Noto_Sans_KR({
-  subsets: ["latin"],
-  variable: "--font-kr",
+const fontPretendard = localFont({
+  src: "../assets/fonts/PretendardVariable.woff2",
+  display: "swap",
+  variable: "--font-pretendard",
 });
 
 export const metadata: Metadata = {
@@ -72,14 +71,7 @@ export default function RootLayout({
           content="507293939514e8e03cc1373c21f3bad2c8657c19"
         />
       </head>
-      <body
-        className={cn(
-          GeistSans.variable,
-          GeistMono.variable,
-          fontKr.variable,
-          "bg-white font-sans antialiased",
-        )}
-      >
+      <body className={cn(fontPretendard.className, "bg-white antialiased")}>
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />
