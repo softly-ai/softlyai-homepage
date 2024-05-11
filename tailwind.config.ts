@@ -88,6 +88,17 @@ module.exports = {
         "12": "88px",
         "13": "120px",
       },
+      lineHeight: {
+        "1": "16px",
+        "2": "20px",
+        "3": "24px",
+        "4": "26px",
+        "5": "28px",
+        "6": "30px",
+        "7": "36px",
+        "8": "40px",
+        "9": "60px",
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
