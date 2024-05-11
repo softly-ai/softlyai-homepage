@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: ["class"],
+  darkMode: ["selector"], // https://tailwindcss.com/docs/dark-mode#toggling-dark-mode-manually
   content: [
     "./pages/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
@@ -34,38 +34,42 @@ module.exports = {
         desktop: "1280px",
       },
       colors: {
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
         primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
+          DEFAULT: "hsl(var(--primary-500))",
+          dark: "hsl(var(--primary-500))",
+          foreground: "hsl(var(--secondary-950))",
+          "foreground-dark": "hsl(var(--secondary-950))",
+          50: "hsl(var(--primary-50))",
         },
         secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
+          DEFAULT: "hsl(var(--secondary-900))",
+          dark: "hsl(var(--secondary-900))",
+          foreground: "hsl(var(--secondary-50))",
+          "foreground-dark": "hsl(var(--etc-gray-11))",
         },
-        destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
+        border: {
+          DEFAULT: "hsl(var(--gray-6))",
+          dark: "hsl(var(--etc-gray-11))",
+        },
+        input: {
+          DEFAULT: "hsl(var(--gray-1))",
+          dark: "hsl(var(--etc-gray-12))",
+          foreground: "hsl(var(--gray-9))",
+          "foreground-dark": "hsl(var(--gray-11))",
+        },
+        background: {
+          DEFAULT: "hsl(var(--brown-50))",
+          dark: "hsl(var(--brown-50))",
+        },
+        foreground: {
+          DEFAULT: "hsl(var(--secondary-950))",
+          dark: "hsl(var(--secondary-950))",
         },
         muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-        },
-        popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
-        card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
+          DEFAULT: "hsl(var(--etc-secondary-100))",
+          dark: "hsl(var(--etc-secondary-100))",
+          foreground: "hsl(var(--secondary-800))",
+          "foreground-dark": "hsl(var(--secondary-800))",
         },
       },
       borderRadius: {
