@@ -100,9 +100,13 @@ module.exports = {
         "9": "60px",
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        "1": "3px",
+        "2": "4px",
+        "3": "6px",
+        "4": "8px",
+        "5": "12px",
+        "6": "16px",
+        full: "10000px",
       },
       keyframes: {
         "infinite-x-scroll": {
