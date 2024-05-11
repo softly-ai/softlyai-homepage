@@ -15,6 +15,21 @@ module.exports = {
         desktop: "1040px",
       },
     },
+    spacing: {
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "24px",
+      "6": "32px",
+      "7": "40px",
+      "8": "48px",
+      "9": "60px",
+      "10": "72px",
+      "11": "80px",
+      "12": "88px",
+      "13": "120px",
+    },
     extend: {
       fontFamily: {
         pretendard: ["var(--font-pretendard)"],
