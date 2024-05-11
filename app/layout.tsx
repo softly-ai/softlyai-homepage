@@ -16,6 +16,7 @@ const fontPretendard = localFont({
   src: "../assets/fonts/PretendardVariable.woff2",
   display: "swap",
   variable: "--font-pretendard",
+  weight: "45 920",
 });
 
 export const metadata: Metadata = {
