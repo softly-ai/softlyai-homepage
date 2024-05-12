@@ -129,6 +129,13 @@ module.exports = {
         "6": "1rem",
         full: "10000px",
       },
+      boxShadow: {
+        "1": "0 1px 4px 0 hsl(154, 12%, 12% / 0.08)",
+        "2": "0 4px 6px 0 hsl(154, 12%, 12% / 0.08)",
+        "3": "0 -0.5px 0 0 hsl(160, 4%, 85% / 1)",
+        "4": "0 0 2px 0 hsl(154, 12%, 12% / 0.18)",
+        "5": "0 0 20px 0 hsl(154, 12%, 12% / 0.18)",
+      },
       keyframes: {
         "infinite-x-scroll": {
           from: { transform: "translateX(0)" },
