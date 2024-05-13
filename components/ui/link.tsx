@@ -55,7 +55,8 @@ const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(
       return (
         <Slot
           className={cn(
-            linkVariants({ variant, className }),
+            linkVariants({ variant }),
+            className,
             disabled && "pointer-events-none opacity-50",
           )}
           ref={ref}
@@ -68,7 +69,8 @@ const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(
     return (
       <NextLink
         className={cn(
-          linkVariants({ variant, className }),
+          linkVariants({ variant }),
+          className,
           disabled && "pointer-events-none opacity-50",
         )}
         ref={ref}

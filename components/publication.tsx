@@ -1,10 +1,7 @@
-import Link from "next/link";
-
 import concatNames from "@/lib/utils";
 
 import { Icons } from "@/components/ui/icons";
-
-import { Button } from "./ui/button";
+import { Link } from "@/components/ui/link";
 
 interface PublicationProps {
   venue: string;
@@ -26,25 +23,29 @@ export function Publication({
   return (
     <article className="space-y-4">
       <header className="flex flex-col gap-1">
-        <span className="text-sm font-medium">{venue}</span>
-        <h2 className="text-xl font-semibold tracking-[-0.8px]">{title}</h2>
+        <span className="text-2 font-medium">{venue}</span>
+        <h2 className="text-5 font-semibold">{title}</h2>
       </header>
       <div className="flex flex-col gap-4">
         <p
-          className="text-xs font-medium text-muted-foreground"
+          className="text-1 font-regular text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
-        <p className="hidden text-sm font-light text-secondary-foreground tablet:block">
+        <p className="hidden text-1 font-light text-muted-foreground tablet:block">
           {abstract}
         </p>
       </div>
       <div className="flex justify-end">
-        <Button className="gap-1" variant="link" size="sm" asChild>
-          <Link href={link} rel="noreferrer" target="_blank">
-            Read the paper
-            <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />
-          </Link>
-        </Button>
+        <Link
+          className="!font-medium"
+          variant="underline"
+          href={link}
+          rel="noreferrer"
+          target="_blank"
+        >
+          Read the paper
+          <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
+        </Link>
       </div>
     </article>
   );

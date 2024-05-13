@@ -633,7 +633,7 @@ function Message({ message }: { message: MessageType }) {
                     {reference.title}
                   </span>
                   <div className="min-w-4 shrink-0">
-                    <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-muted-foreground" />
+                    <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
                   </div>
                 </div>
               ))}
@@ -670,7 +670,7 @@ function Message({ message }: { message: MessageType }) {
                     {recommendation.description}
                   </p>
                 </div>
-                <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-muted-foreground" />
+                <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
               </div>
             </div>
           ))}
