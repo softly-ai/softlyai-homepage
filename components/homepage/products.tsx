@@ -13,11 +13,11 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-center text-7 font-extrabold desktop:text-8">
+          <h2 className="text-center text-7 font-extrabold tablet:text-8">
             Meet our products
           </h2>
         </header>
-        <div className="mx-auto mt-7 flex w-full max-w-4xl flex-col gap-5 desktop:mt-10">
+        <div className="mx-auto mt-7 flex w-full max-w-4xl flex-col gap-5 tablet:mt-10">
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
@@ -64,8 +64,8 @@ function ProductBento({
   descriptions,
 }: BentoProps) {
   return (
-    <div className="w-full rounded-5 desktop:px-6">
-      <div className="grid grid-cols-1 desktop:grid-cols-2 desktop:gap-7">
+    <div className="w-full rounded-5 tablet:px-6">
+      <div className="grid grid-cols-1 tablet:grid-cols-2 tablet:gap-7">
         <div className="img-box relative h-[342px] w-full flex-1 overflow-hidden rounded-5 tablet:h-[396px]">
           <Image
             className="object-cover object-center"
