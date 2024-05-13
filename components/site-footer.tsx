@@ -7,9 +7,9 @@ import { Icons } from "@/components/ui/icons";
 
 export default function SiteFooter() {
   return (
-    <footer className="container my-9 tablet:my-20">
+    <footer className="container my-9 tablet:my-11">
       <div className="flex flex-col justify-between gap-6 tablet:flex-row">
-        <div className="space-y-3">
+        <div>
           <Icons.logo />
           <div className="social-group flex items-center opacity-70">
             <Link
@@ -28,11 +28,11 @@ export default function SiteFooter() {
             </Link>
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-8">
+        <div className="flex justify-between tablet:gap-6">
           {navConfig.mainNav
             .filter((nav) => !nav.href)
             .map((nav) => (
-              <div className="flex flex-col gap-3" key={nav.label}>
+              <div className="flex w-[132px] flex-col gap-3 " key={nav.label}>
                 <label className="text-2 font-semibold">{nav.label}</label>
                 <ul className="space-y-2 text-2">
                   {nav.products &&
@@ -73,7 +73,7 @@ export default function SiteFooter() {
       </div>
       <hr className="my-7" />
       <div className="flex flex-col items-center justify-between gap-4 tablet:flex-row">
-        <div className="space-y-2.5">
+        <div className="space-y-2">
           <p className="w-full text-pretty text-center text-1 font-regular text-muted-foreground tablet:text-left tablet:text-xs">
             회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
             843-81-02613
@@ -85,7 +85,7 @@ export default function SiteFooter() {
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>
-        <div className="logo-box grid grid-cols-3 gap-2">
+        <div className="logo-box grid grid-cols-3 gap-2 tablet:gap-0">
           <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 pt-0">
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
