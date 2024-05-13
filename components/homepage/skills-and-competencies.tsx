@@ -15,13 +15,13 @@ export interface Feature {
 export function SkillsAndCompetencies(props: SkillsAndCompetenciesProps) {
   return (
     <Section>
-      <div className="container flex flex-col items-center">
+      <div className="container flex flex-col items-center gap-7 desktop:gap-10">
         <header>
-          <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h2 className="text-center text-7 font-extrabold desktop:text-8">
             Skills and competencies
           </h2>
         </header>
-        <div className="mt-12 grid grid-cols-1 gap-12 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">
+        <div className="grid grid-cols-1 gap-5 desktop:grid-cols-3">
           {features.map((feature, index) => (
             <Feature key={feature.value} {...feature} />
           ))}
@@ -41,18 +41,16 @@ function Feature({ icon, value, descriptions, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
-    <div className="flex flex-col gap-4">
-      <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="h-7 w-7 text-secondary-foreground tablet:h-8 tablet:w-8" />
-        <h2 className="text-xl font-bold tracking-[-0.8px] text-card-foreground">
-          {value}
-        </h2>
+    <div className="flex flex-col gap-4 pb-4">
+      <header className="flex items-center gap-3 desktop:flex-col desktop:items-start desktop:gap-4">
+        <Icon className="size-6 text-muted-foreground" />
+        <h2 className="text-5 font-bold text-foreground">{value}</h2>
       </header>
       <div className="space-y-2">
         {descriptions.map((description) => (
           <div key={description} className="flex">
-            <Icons.check className="my-1 mr-2 size-3 shrink-0 text-secondary-foreground" />
-            <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+            <Icons.check className="my-1 mr-2 size-3 shrink-0 text-muted-foreground" />
+            <p className="text-pretty text-2 text-muted-foreground">
               {description}
             </p>
           </div>
