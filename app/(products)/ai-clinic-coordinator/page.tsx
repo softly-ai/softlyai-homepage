@@ -28,7 +28,7 @@ export default function AIClinicCoordinatorPage() {
       <FAQ />
       <CTA
         mainText={
-          <h2 className="font-kr text-2xl font-extrabold tracking-[-1.5px] text-[#f1f1f1]">
+          <h2 className="text-7 font-extrabold text-secondary-foreground">
             지금 바로 AI 병원코디네이터를
             <span className="block">채용해보세요</span>
           </h2>
