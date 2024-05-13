@@ -9,40 +9,32 @@ interface AIClinicCoordinatorHeroProps {}
 
 export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
   return (
-    <Section className="py-11 tablet:pb-20 tablet:pt-[120px]">
-      <div className="container flex flex-col items-center gap-6">
-        <div className="text-group space-y-4">
-          <h2 className="tablet:text-headline1 text-balance text-center text-[40px] font-extrabold leading-[44px] tracking-[-0.2px]">
+    <Section className="py-11 tablet:pb-20 tablet:pt-13">
+      <div className="container flex flex-col items-center gap-6 tablet:gap-7">
+        <div className="text-group space-y-4 tablet:space-y-5">
+          <h2 className="text-balance text-center text-[40px] font-extrabold leading-[44px] tracking-[-0.2px] text-foreground tablet:text-9">
             Build in-app <span className="block">AI Clinic Coordinator</span>
           </h2>
-          <p className="text-balance text-center text-3 tablet:mt-6">
+          <p className="text-balance text-center text-3 text-foreground tablet:mt-6">
             디지털 헬스케어 서비스를 위한 AI 병원코디네이터
           </p>
         </div>
-        <div className="tablet:mt-10">
-          <Button asChild className="font-semibold">
-            <Link target="_blank" href={ctaConfigV2.homepage.href}>
-              {ctaConfigV2.homepage.label}
-            </Link>
-          </Button>
-        </div>
+        <Button asChild className="font-semibold">
+          <Link target="_blank" href={ctaConfigV2.homepage.href}>
+            {ctaConfigV2.homepage.label}
+          </Link>
+        </Button>
       </div>
-      <div className="container mt-9 justify-center gap-[36px] tablet:mt-20 tablet:flex tablet:justify-between">
+      <div className="container mt-9 justify-center gap-9 tablet:mt-11 tablet:flex tablet:justify-between">
         <div className="hidden flex-col items-end justify-center tablet:flex tablet:gap-[143px]">
-          <div className="w-[132px] border-t-[1.5px] text-end">
-            <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
-              접수지 작성
-            </p>
+          <div className="w-[132px] border-t-[1px] border-border text-end">
+            <p className="mt-2 text-4 font-bold">접수지 작성</p>
           </div>
-          <div className="w-[228px] border-t-[1.5px] text-end">
-            <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
-              의료서비스 정보 제공
-            </p>
+          <div className="w-[228px] border-t-[1.5px] border-border text-end">
+            <p className="mt-2 text-4 font-bold">의료서비스 정보 제공</p>
           </div>
-          <div className="w-[208px] border-t-[1.5px] text-end">
-            <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
-              진료 관련 문의 응대
-            </p>
+          <div className="w-[208px] border-t-[1.5px] border-border text-end">
+            <p className="mt-2 text-4 font-bold">진료 관련 문의 응대</p>
           </div>
         </div>
         <div className="flex flex-col">
@@ -58,15 +50,11 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </video>
         </div>
         <div className="hidden flex-col items-start justify-center tablet:flex tablet:gap-[153px]">
-          <div className="w-[172px] border-t-[1.5px]">
-            <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
-              24/7 상시 대응
-            </p>
+          <div className="w-[172px] border-t-[1px] border-border">
+            <p className="mt-2 text-4 font-bold">24/7 상시 대응</p>
           </div>
-          <div className="w-[250px] border-t-[1.5px]">
-            <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
-              진료 일정 확인 및 예약
-            </p>
+          <div className="w-[250px] border-t-[1px] border-border">
+            <p className="mt-2 text-4 font-bold">진료 일정 확인 및 예약</p>
           </div>
         </div>
       </div>
