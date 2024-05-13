@@ -10,7 +10,7 @@ export default function SiteFooter() {
     <footer className="container my-9 tablet:my-11">
       <div className="flex flex-col justify-between gap-6 tablet:flex-row">
         <div>
-          <Icons.logo />
+          <Icons.logo className="h-[46px] w-[124px] tablet:h-[41.55px] tablet:w-[112px]" />
           <div className="social-group flex items-center opacity-70">
             <Link
               className="p-1 transition-opacity hover:opacity-80"
