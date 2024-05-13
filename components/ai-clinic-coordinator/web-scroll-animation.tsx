@@ -126,15 +126,15 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
                   ))}
               </div>
               <footer className="w-full p-3">
-                <div className="flex items-center justify-between gap-2 rounded-3xl border border-input bg-[#fafafa] py-2 pl-4 pr-2">
-                  <p className="flex-1 text-2 tracking-[-0.05px] text-[#bbb]">
+                <div className="flex items-center justify-between gap-2 rounded-3xl border border-border py-2 pl-4 pr-2">
+                  <p className="flex-1 text-1 text-[hsl(var(--gray-9))]">
                     메시지를 입력해주세요
                   </p>
                   <button
                     disabled
-                    className="p-[5px justify-center] flex h-7 w-7 items-center justify-center rounded-full bg-black"
+                    className="p-[5px justify-center] flex size-5 items-center justify-center rounded-full bg-secondary"
                   >
-                    <Icons.arrowUp className="h-4 w-4 stroke-[1.5px] text-white" />
+                    <Icons.arrowUp className="h-4 w-4 stroke-[1.2px] text-secondary-foreground" />
                   </button>
                 </div>
               </footer>
