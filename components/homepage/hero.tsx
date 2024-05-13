@@ -7,7 +7,7 @@ interface HomepageHeroProps {}
 
 export function HomepageHero(props: HomepageHeroProps) {
   return (
-    <Section className="pb-14 pt-[90px] tablet:pb-20 tablet:pt-[140px]">
+    <Section className="pb-9 pt-12 tablet:pb-11 tablet:pt-[140px]">
       <div className="container flex flex-col items-center">
         <div className="inline-flex gap-1 rounded-3 bg-muted px-3 py-1.5 text-1 text-muted-foreground">
           <span className="font-bold">&times;1.5 better than</span>
