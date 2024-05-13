@@ -32,11 +32,11 @@ export function Revolutionize(props: RevolutionizeProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
+          <h2 className="tablet:text-headline4 text-center text-7 font-bold tablet:font-extrabold">
             헬스케어 서비스의 경험을 혁신하세요
           </h2>
         </header>
-        <div className="mt-12 grid gap-12 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">
+        <div className="mt-[40px] grid gap-5 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">
           {fixtures.map((fixture) => (
             <BentoCard key={fixture.title} {...fixture} />
           ))}
@@ -53,13 +53,13 @@ interface BentoCardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
   return (
-    <div className={cn("relative flex w-full flex-col gap-4", className)}>
-      <div
-        style={{
-          boxShadow: "0 0 2px 0 rgba(0,0,0,0.2)",
-        }}
-        className="relative aspect-square h-[240px] w-full overflow-hidden rounded-xl bg-[#fcfcfc]"
-      >
+    <div
+      className={cn(
+        "relative mb-4 flex w-full flex-col gap-4 tablet:mb-0",
+        className,
+      )}
+    >
+      <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-xl bg-[#fcfcfc] shadow-4">
         <Image
           className="!h-auto transition-transform group-hover:scale-110"
           src={imgSrc}
@@ -69,10 +69,8 @@ function BentoCard({ title, description, imgSrc, className }: BentoCardProps) {
         />
       </div>
       <div className="flex flex-col gap-4">
-        <h3 className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
-          {title}
-        </h3>
-        <p className="text-pretty font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+        <h3 className="text-4 font-bold text-foreground">{title}</h3>
+        <p className="text-pretty text-2 text-muted-foreground">
           {description}
         </p>
       </div>
