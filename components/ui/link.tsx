@@ -24,7 +24,11 @@ const linkVariants = cva(
       size: "md",
     },
   },
-);
+  defaultVariants: {
+    variant: "text",
+    size: "2",
+  },
+});
 
 export interface LinkProps
   extends React.AnchorHTMLAttributes<HTMLAnchorElement>,

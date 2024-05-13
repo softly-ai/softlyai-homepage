@@ -7,6 +7,7 @@ import { AboutNews } from "@/components/about/news";
 import { AboutPosts } from "@/components/about/posts";
 import { AboutPublications } from "@/components/about/publications";
 import { CTA } from "@/components/cta";
+import { Section } from "@/components/section";
 import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
@@ -17,13 +18,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-[#f7f7f7] py-20 tablet:py-[120px]">
-        <div className="container">
-          <h1 className="text-balance text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-[44px] tablet:leading-[48px]">
+      <Section className="bg-secondary-100/70 py-11">
+        <div className="container space-y-4">
+          <h1 className="text-balance text-center text-[38px] font-extrabold leading-[42px] tracking-[-0.4px] tablet:text-[44px] tablet:leading-[48px]">
             We help people focus on{" "}
             <span className="inline tablet:block">what matters the most</span>
           </h1>
-          <p className="mt-5 text-center  text-sm tablet:mt-6 ">
+          <p className="text-center text-2 tablet:mt-6 ">
             AI is not just a tool, but a partner in progress.{" "}
             <span className="block">
               We aim to redefine productivity, focusing not on doing more, but
@@ -31,7 +32,7 @@ export default function Page() {
             </span>
           </p>
         </div>
-      </section>
+      </Section>
       <AboutNews />
       <AboutPublications />
       <AboutPosts />
@@ -44,7 +45,6 @@ export default function Page() {
         }
         button={
           <Button
-            size="sm"
             className="place-self-start font-semibold tablet:place-self-auto"
             asChild
           >

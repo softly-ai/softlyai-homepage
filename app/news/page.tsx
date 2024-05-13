@@ -13,13 +13,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-[#f7f7f7] py-14 tablet:py-[88px]">
+      <Section className="bg-secondary-100/70">
         <div className="container">
-          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h1 className="text-headline4 tablet:text-headline3 text-balance font-extrabold tracking-[-1.5px]">
             News
           </h1>
         </div>
-      </section>
+      </Section>
       <Section>
         <div className="container grid gap-6 tablet:grid-cols-3 tablet:gap-y-12">
           {news.map((news, index) => (
@@ -34,7 +34,7 @@ export default function Page() {
                   />
                 </div>
                 <div className="flex flex-col gap-4 p-4">
-                  <h3 className="min-h-[56px] font-kr text-lg font-bold tracking-[-0.6px]">
+                  <h3 className="font-kr min-h-[56px] text-lg font-bold tracking-[-0.6px]">
                     {news.title}
                   </h3>
                   <div className="flex h-5 items-center gap-1.5 text-xs text-muted-foreground">
