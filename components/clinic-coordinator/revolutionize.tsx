@@ -32,11 +32,11 @@ export function Revolutionize(props: RevolutionizeProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="tablet:text-headline4 text-center text-7 font-bold tablet:font-extrabold">
+          <h2 className="text-center text-7 font-bold tablet:text-8 tablet:font-extrabold">
             헬스케어 서비스의 경험을 혁신하세요
           </h2>
         </header>
-        <div className="mt-[40px] grid gap-5 tablet:mt-[72px] tablet:grid-cols-3 tablet:gap-6">
+        <div className="mt-[40px] grid gap-5 tablet:mt-10 tablet:grid-cols-3">
           {fixtures.map((fixture) => (
             <BentoCard key={fixture.title} {...fixture} />
           ))}
