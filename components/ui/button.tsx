@@ -5,31 +5,22 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-1 rounded-[20px] ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex items-center justify-center gap-1 rounded-full transition-opacity focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-1 disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         default:
-          "bg-primary text-primary-foreground hover:opacity-80 transition-opacity",
-        dark: "bg-black text-white hover:opacity-80 transition-opacity",
-        link: "text-foreground hover:underline !h-auto !p-0 underline-offset-2",
-        destructive:
-          "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline:
-          "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+          "hover:bg-primary-600 active:bg-primary-700 bg-primary text-primary-foreground focus-visible:ring-primary",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-muted hover:text-foreground",
+          "hover:bg-secondary-950 bg-secondary !text-secondary-foreground focus-visible:ring-secondary active:bg-black",
       },
       size: {
-        default: "h-10 px-4 text-sm font-medium",
-        sm: "h-9 px-4 text-sm font-medium",
-        icon: "h-10 w-10",
+        md: "h-6 px-4 text-2 font-semibold",
       },
     },
     defaultVariants: {
       variant: "default",
-      size: "default",
+      size: "md",
     },
   },
 );
