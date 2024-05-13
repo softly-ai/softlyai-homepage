@@ -19,7 +19,7 @@ export function MainNav({ items, className }: MainNavProps) {
       <Link href="/">
         <Icons.logo className="w-[128px]" />
       </Link>
-      <nav className="ml-6 hidden tablet:flex tablet:items-center">
+      <nav className="ml-5 hidden tablet:flex tablet:items-center">
         {items.map((navItem) => (
           <MainNavItem key={navItem.label} navItem={navItem} />
         ))}

@@ -1,17 +1,7 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import { NavigationItem } from "@/types";
-
-import { cn } from "@/lib/utils";
-
-import { Icons } from "@/components/ui/icons";
-import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from "@/components/ui/popover";
 
 import {
   DropdownMenu,
@@ -26,14 +16,10 @@ interface MainNavItemProps {
 }
 
 export function MainNavItem({ navItem }: MainNavItemProps) {
-  const [isOpen, setIsOpen] = useState(false);
-
-  const handleTogglePopover = () => setIsOpen((prev) => !prev);
-
   if (navItem.external && navItem.href) {
     return (
       <Link
-        className="inline-flex h-8 cursor-default select-none items-center rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:text-foreground disabled:pointer-events-none disabled:opacity-50"
+        className="inline-flex h-6 cursor-default select-none items-center rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:text-foreground disabled:pointer-events-none disabled:opacity-50"
         target="_blank"
         href={navItem.href}
       >
