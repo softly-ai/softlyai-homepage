@@ -13,11 +13,11 @@ export function Products(props: ProductsProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h2 className="tablet:text-headline3 text-center text-7 font-extrabold">
             Meet our products
           </h2>
         </header>
-        <div className="mx-auto mt-12 flex w-full max-w-4xl flex-col gap-12 tablet:mt-[72px] tablet:gap-6">
+        <div className="mx-auto mt-7 flex w-full max-w-4xl flex-col gap-5 tablet:mt-[72px] tablet:gap-6">
           <ProductBento
             {...ctaConfigV2.products.aiClinicCoordinator}
             ctaText="Learn more"
@@ -28,7 +28,6 @@ export function Products(props: ProductsProps) {
               "고객의 단순 문의 사항 응대부터 의료 기관 및 전문가 정보 제공,   일정 예약 등 다양한 역할을 제공할 수 있습니다",
             ]}
           />
-
           <ProductBento
             {...ctaConfigV2.products.aiLookUp}
             ctaText="Try for free"
@@ -75,21 +74,19 @@ function ProductBento({
             src={imgSrc}
           />
         </div>
-        <div className="flex h-full flex-1 flex-col justify-between gap-6 pt-6 tablet:py-[52px]">
-          <div className="flex shrink-0 flex-col gap-6">
+        <div className="flex h-full flex-1 flex-col justify-between gap-5 py-6 tablet:py-[52px]">
+          <div className="flex shrink-0 flex-col gap-5">
             <header className="space-y-1">
-              <p className="text-xs font-medium text-muted-foreground">
+              <p className="text-1 font-medium text-muted-foreground">
                 {forWhom}
               </p>
-              <h2 className="text-2xl font-bold tracking-[-0.6px] text-card-foreground">
-                {label}
-              </h2>
+              <h2 className="text-6 font-bold text-foreground">{label}</h2>
             </header>
             <ul className="space-y-2">
               {descriptions.map((desc, i) => (
                 <li
                   key={i}
-                  className="relative list-none text-pretty pl-3 font-kr text-sm font-normal tracking-[-0.05px] before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-foreground"
+                  className="relative list-none text-pretty pl-3 text-2 font-regular before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-foreground"
                 >
                   {desc}
                 </li>
@@ -97,7 +94,7 @@ function ProductBento({
             </ul>
           </div>
           <div>
-            <Button asChild size="sm" className="font-semibold">
+            <Button asChild size="md" variant="default">
               <Link target={external ? "_blank" : "_self"} href={href}>
                 {ctaText}
               </Link>
