@@ -17,7 +17,7 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        pretendard: ["var(--font-pretendard)"],
+        sans: ["var(--font-sans)"],
       },
       fontSize: {
         "1": ["0.75rem", { lineHeight: "1rem" }],

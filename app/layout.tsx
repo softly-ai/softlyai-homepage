@@ -15,7 +15,7 @@ import { TailwindIndicator } from "@/components/ui/tailwind-indicator";
 const fontPretendard = localFont({
   src: "../assets/fonts/PretendardVariable.woff2",
   display: "swap",
-  variable: "--font-pretendard",
+  variable: "--font-sans",
   weight: "45 920",
 });
 
