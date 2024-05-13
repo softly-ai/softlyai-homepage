@@ -7,8 +7,8 @@ interface TechnicalSafetyProps {}
 export function TechnicalSafety(props: TechnicalSafetyProps) {
   return (
     <Section className="container">
-      <div className="flex flex-col gap-5 rounded-[24px] bg-secondary-100/70 px-7 py-8 desktop:flex-row desktop:items-center desktop:justify-between desktop:px-13 desktop:py-11">
-        <div className="flex flex-col gap-5 desktop:max-w-[422px]">
+      <div className="flex flex-col gap-5 rounded-[24px] bg-secondary-100/70 px-7 py-8 tablet:flex-row tablet:items-center tablet:justify-between tablet:px-13 tablet:py-11">
+        <div className="flex flex-col gap-5 tablet:max-w-[422px]">
           <h2 className="text-6 font-extrabold text-foreground">
             Enterprise-ready
             <span className="block">compliance</span>
@@ -20,7 +20,7 @@ export function TechnicalSafety(props: TechnicalSafetyProps) {
           </p>
         </div>
         <div>
-          <div className="relative mx-auto h-[88px] w-[224px] desktop:mx-0">
+          <div className="relative mx-auto h-[88px] w-[224px] tablet:mx-0">
             <Image
               fill
               src="/images/technical-safety.png"
