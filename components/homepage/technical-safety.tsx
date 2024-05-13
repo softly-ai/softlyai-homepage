@@ -7,7 +7,7 @@ interface TechnicalSafetyProps {}
 export function TechnicalSafety(props: TechnicalSafetyProps) {
   return (
     <Section className="container">
-      <div className="flex flex-col gap-5 rounded-[24px] bg-secondary-100/70 px-7 py-8 tablet:flex-row tablet:items-center tablet:justify-between tablet:px-[120px] tablet:py-20">
+      <div className="flex flex-col gap-5 rounded-[24px] bg-secondary-100/70 px-7 py-8 tablet:flex-row tablet:items-center tablet:justify-between tablet:px-13 tablet:py-11">
         <div className="flex flex-col gap-5 tablet:max-w-[422px]">
           <h2 className="text-6 font-extrabold text-foreground">
             Enterprise-ready
