@@ -22,7 +22,7 @@ const DropdownMenuTrigger = React.forwardRef<
   <DropdownMenuPrimitive.Trigger
     ref={ref}
     className={cn(
-      "active!text-foreground flex h-6 cursor-default select-none items-center rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:text-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-muted-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
+      "flex h-6 cursor-default select-none items-center rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:text-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-muted-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
       showIcon && "gap-1 pr-2",
       className,
     )}
