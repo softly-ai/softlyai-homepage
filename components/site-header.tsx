@@ -35,11 +35,7 @@ export default function SiteHeader() {
       <div className="container flex items-center justify-between">
         <MainNav className="flex-1" items={navConfig.mainNav} />
         <MobileNav className="block tablet:hidden" items={navConfig.mainNav} />
-        <Button
-          size="sm"
-          className="hidden font-semibold tablet:inline-flex"
-          asChild
-        >
+        <Button className="hidden tablet:inline-flex" asChild>
           <Link target="_blank" href={ctaConfigV2.homepage.href}>
             {ctaConfigV2.homepage.label}
           </Link>
