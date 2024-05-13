@@ -30,6 +30,9 @@ module.exports = {
         "8": ["2.125rem", { lineHeight: "2.5rem", letterSpacing: "-0.16px" }],
         "9": ["3.75rem", { lineHeight: "3.75rem", letterSpacing: "-0.4px" }],
       },
+      fontWeight: {
+        regular: 400,
+      },
       screens: {
         tablet: "834px",
         desktop: "1280px",
