@@ -4,6 +4,8 @@
 
 @layer base {
   :root {
+    --header-height: 4rem;
+
     /* Color Scale */
     --white: 0deg 0% 100%;
     --black: 0deg 0% 0%;
