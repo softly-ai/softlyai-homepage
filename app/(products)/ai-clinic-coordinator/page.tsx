@@ -35,7 +35,6 @@ export default function AIClinicCoordinatorPage() {
         }
         button={
           <Button
-            size="sm"
             className="place-self-start font-semibold tablet:place-self-auto"
             asChild
           >

@@ -9,17 +9,17 @@ interface AIClinicCoordinatorHeroProps {}
 
 export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
   return (
-    <Section className="pb-14 pt-20 tablet:pb-20 tablet:pt-[120px]">
-      <div className="container flex flex-col items-center">
-        <div className="text-group">
-          <h2 className="text-headline2 tablet:text-headline1 text-balance text-center font-extrabold tracking-[-1.5px]">
+    <Section className="py-11 tablet:pb-20 tablet:pt-[120px]">
+      <div className="container flex flex-col items-center gap-6">
+        <div className="text-group space-y-4">
+          <h2 className="tablet:text-headline1 text-balance text-center text-[40px] font-extrabold leading-[44px] tracking-[-0.2px]">
             Build in-app <span className="block">AI Clinic Coordinator</span>
           </h2>
-          <p className="mt-5 text-balance text-center tablet:mt-6">
+          <p className="text-balance text-center text-3 tablet:mt-6">
             디지털 헬스케어 서비스를 위한 AI 병원코디네이터
           </p>
         </div>
-        <div className="mt-9 tablet:mt-10">
+        <div className="tablet:mt-10">
           <Button asChild className="font-semibold">
             <Link target="_blank" href={ctaConfigV2.homepage.href}>
               {ctaConfigV2.homepage.label}
@@ -27,7 +27,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
           </Button>
         </div>
       </div>
-      <div className="container mt-14 justify-center gap-[36px] tablet:mt-20 tablet:flex tablet:justify-between">
+      <div className="container mt-9 justify-center gap-[36px] tablet:mt-20 tablet:flex tablet:justify-between">
         <div className="hidden flex-col items-end justify-center tablet:flex tablet:gap-[143px]">
           <div className="w-[132px] border-t-[1.5px] text-end">
             <p className="font-kr mt-2.5 text-lg font-bold tracking-[-0.6px]">
@@ -52,7 +52,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             loop
             muted
             playsInline
-            className="mx-auto min-h-[500px] w-[340px] rounded-2xl shadow-[0_0_20.5px_0_rgba(0,0,0,0.1)]" // Adjust as necessary for your layout
+            className="mx-auto min-h-[500px] w-[340px] rounded-5 shadow-5" // Adjust as necessary for your layout
           >
             Your browser does not support the video tag.
           </video>
