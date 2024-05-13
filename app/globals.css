@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    /* Color Scale */
     --white: 0, 0%, 100%;
     --black: 0, 0%, 0%;
     --primary-50: 169, 65%, 97%;
@@ -71,6 +72,34 @@
     --etc-gray-11: 160, 3%, 38%, 0.7;
     --etc-gray-12: 154, 12%, 12%, 0.5;
     --etc-secondary-100: 0, 0%, 91%, 0.7;
+
+    /* Color Token */
+    --primary: var(--primary-500);
+    --primary-foreground: var(--secondary-950);
+    --secondary: var(--secondary-900);
+    --secondary-foreground: var(--secondary-50);
+    --border: var(gray-6);
+    --input: var(--gray-1);
+    --input-foreground: var(--gray-9);
+    --background: var(--brown-50);
+    --foreground: var(--secondary-950);
+    --muted: var(--etc-secondary-100);
+    --muted-foreground: var(--secondary-800);
+  }
+
+  /* Color Token for dark mode */
+  .dark {
+    --primary: var(--primary-500);
+    --primary-foreground: var(--secondary-950);
+    --secondary: var(--secondary-900);
+    --secondary-foreground: var(--etc-gray-11);
+    --border: var(--etc-gray-11);
+    --input: var(--etc-gray-12);
+    --input-foreground: var(--gray-11);
+    --background: var(--brown-50);
+    --foreground: var(--secondary-950);
+    --muted: var(--etc-secondary-100);
+    --muted-foreground: var(--secondary-800);
   }
 }
 

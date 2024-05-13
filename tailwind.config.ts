@@ -36,10 +36,8 @@ module.exports = {
       },
       colors: {
         primary: {
-          DEFAULT: "hsl(var(--primary-500))",
-          dark: "hsl(var(--primary-500))",
+          DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--secondary-950))",
-          "foreground-dark": "hsl(var(--secondary-950))",
           50: "hsl(var(--primary-50))",
           100: "hsl(var(--primary-100))",
           200: "hsl(var(--primary-200))",
@@ -53,10 +51,8 @@ module.exports = {
           950: "hsl(var(--primary-950))",
         },
         secondary: {
-          DEFAULT: "hsl(var(--secondary-900))",
-          dark: "hsl(var(--secondary-900))",
-          foreground: "hsl(var(--secondary-50))",
-          "foreground-dark": "hsl(var(--etc-gray-11))",
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
           50: "hsl(var(--secondary-50))",
           100: "hsl(var(--secondary-100))",
           200: "hsl(var(--secondary-200))",
@@ -70,28 +66,21 @@ module.exports = {
           950: "hsl(var(--secondary-950))",
         },
         border: {
-          DEFAULT: "hsl(var(--gray-6))",
-          dark: "hsl(var(--etc-gray-11))",
+          DEFAULT: "hsl(var(--border))",
         },
         input: {
-          DEFAULT: "hsl(var(--gray-1))",
-          dark: "hsl(var(--etc-gray-12))",
-          foreground: "hsl(var(--gray-9))",
-          "foreground-dark": "hsl(var(--gray-11))",
+          DEFAULT: "hsl(var(--input))",
+          foreground: "hsl(var(--input-foreground))",
         },
         background: {
-          DEFAULT: "hsl(var(--brown-50))",
-          dark: "hsl(var(--brown-50))",
+          DEFAULT: "hsl(var(--background))",
         },
         foreground: {
-          DEFAULT: "hsl(var(--secondary-950))",
-          dark: "hsl(var(--secondary-950))",
+          DEFAULT: "hsl(var(--foreground))",
         },
         muted: {
-          DEFAULT: "hsl(var(--etc-secondary-100))",
-          dark: "hsl(var(--etc-secondary-100))",
-          foreground: "hsl(var(--secondary-800))",
-          "foreground-dark": "hsl(var(--secondary-800))",
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
         },
       },
       spacing: {
