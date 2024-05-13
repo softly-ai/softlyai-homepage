@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 
 import { Icons } from "@/components/ui/icons";
 
+import { Section } from "../section";
+
 interface MobileScrollAnimationProps {}
 
 const CARD_WIWDTH = 320;
@@ -37,14 +39,14 @@ export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
   }
 
   return (
-    <section className="block py-16 tablet:hidden tablet:py-[88px]">
+    <Section className="block tablet:hidden">
       <div className="flex flex-col items-center overflow-hidden">
         <header className="container">
-          <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
+          <h2 className="tablet:text-headline4 text-center text-7 font-bold tablet:font-extrabold">
             AI 병원코디네이터를 경험해보세요
           </h2>
         </header>
-        <div className="relative mt-12 w-full overflow-hidden px-[35px]">
+        <div className="relative mt-7 w-full overflow-hidden px-[35px]">
           <motion.div
             style={{ x: offset }}
             className="flex gap-4 transition-transform duration-300"
@@ -85,7 +87,7 @@ export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
           </>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }
 
@@ -102,14 +104,14 @@ function Card({ title, description, icon, imgSrc }: CardProps) {
 
   return (
     <div className="h-[580px] w-[320px] rounded-xl bg-[#f7f7f7] p-4 shadow-[0_0_4px_0_rgba(0,0,0,0.15)]">
-      <header className="flex items-center gap-3">
-        <div className="flex h-9 w-9 items-center justify-center rounded-lg border bg-muted">
-          <Icon className="h-5 w-5" />
+      <header className="flex items-center gap-4">
+        <div className="flex size-7 items-center justify-center rounded-lg border bg-muted">
+          <Icon className="size-5 stroke-[1.2px] text-muted-foreground" />
         </div>
-        <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">{title}</h2>
+        <h2 className="text-4 font-bold">{title}</h2>
       </header>
       <div className="mt-4 flex flex-col gap-4">
-        <p className="min-h-10 font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+        <p className="min-h-[40px] text-2 text-muted-foreground">
           {description}
         </p>
         <div className="relative aspect-square h-[440px] w-full overflow-hidden">
