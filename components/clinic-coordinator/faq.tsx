@@ -42,24 +42,16 @@ export function FAQ(props: FAQProps) {
     <Section>
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-pretty text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h2 className="tablet:text-headline3 text-pretty text-center text-7 font-extrabold">
             자주 묻는 질문
           </h2>
         </header>
-        <div className="mx-auto mt-12 w-full max-w-[752px] tablet:mt-[72px]">
+        <div className="mx-auto mt-7 w-full max-w-[752px] tablet:mt-[72px]">
           <Accordion type="single" collapsible>
             {questionList.map((faq, index) => (
-              <AccordionItem
-                className="border-[#e7e5e4]"
-                key={`faq_${index}`}
-                value={`faq_${index}`}
-              >
-                <AccordionTrigger className="gap-4 break-keep py-5 text-start font-kr font-medium tracking-[-0.6px] text-card-foreground hover:no-underline">
-                  {faq.question}
-                </AccordionTrigger>
-                <AccordionContent className="break-keep font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-                  {faq.answer}
-                </AccordionContent>
+              <AccordionItem key={`faq_${index}`} value={`faq_${index}`}>
+                <AccordionTrigger>{faq.question}</AccordionTrigger>
+                <AccordionContent>{faq.answer}</AccordionContent>
               </AccordionItem>
             ))}
           </Accordion>
