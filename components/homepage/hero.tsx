@@ -13,18 +13,18 @@ export function HomepageHero(props: HomepageHeroProps) {
           <span className="font-bold">&times;1.5 better than</span>
           ChatGPT
         </div>
-        <div className="text-group mt-6 tablet:mt-10">
-          <h2 className="tablet:text-headline1 text-balance text-center text-[40px] font-extrabold leading-[44px] tracking-[-0.2px]">
+        <div className="text-group mt-6 desktop:mt-7">
+          <h2 className="text-balance text-center text-[40px] font-extrabold leading-[44px] tracking-[-0.2px] desktop:text-9">
             AI Associates <span className="block">for Professionals</span>
           </h2>
-          <p className="mt-5 text-balance text-center text-2 font-light tablet:mt-8">
+          <p className="mt-5 text-balance text-center text-2 font-light desktop:mt-6">
             Start streamlining your workflows
             <span className="block">
               and focus on what matters the most with our AI associates
             </span>
           </p>
         </div>
-        <div className="mt-8 flex flex-col gap-2 tablet:mt-[60px] tablet:flex-row tablet:gap-4">
+        <div className="mt-8 flex flex-col gap-2 desktop:mt-9 desktop:flex-row desktop:gap-4">
           <Button size="md" variant="secondary" asChild>
             <Link href="/ai-clinic-coordinator">For Healthcare Providers</Link>
           </Button>
