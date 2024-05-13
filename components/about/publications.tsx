@@ -39,7 +39,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
           <div className="flex justify-center">
             <Link variant="underline" href="/publications">
               논문 더보기
-              <Icons.arrowRight className="h-3.5 w-3.5 text-foreground" />
+              <Icons.arrowRight className="storke-[1.2px] size-4" />
             </Link>
           </div>
         </div>

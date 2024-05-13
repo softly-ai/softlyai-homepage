@@ -38,7 +38,7 @@ export default function Page() {
       <AboutPosts />
       <CTA
         mainText={
-          <h2 className="text-headline5 font-extrabold tracking-[-1.5px] text-[#f1f1f1]">
+          <h2 className="text-7 font-extrabold text-secondary-foreground">
             We are always looking for people{" "}
             <span className="block">to join our team</span>
           </h2>
