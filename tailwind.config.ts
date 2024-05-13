@@ -116,7 +116,6 @@ module.exports = {
         "4": "0.5rem",
         "5": "0.75rem",
         "6": "1rem",
-        full: "10000px",
       },
       boxShadow: {
         "1": "0 1px 4px 0 hsl(154, 12%, 12% / 0.08)",
