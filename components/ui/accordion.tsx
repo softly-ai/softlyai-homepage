@@ -35,7 +35,7 @@ const AccordionTrigger = React.forwardRef<
       {...props}
     >
       {children}
-      <Icons.chevronDown className="size-4 shrink-0 text-foreground transition-transform duration-200 tablet:size-[20px]" />
+      <Icons.chevronDown className="size-4 shrink-0 stroke-[1.2px] text-foreground transition-transform duration-200 tablet:size-[20px]" />
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ));

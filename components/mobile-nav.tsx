@@ -43,22 +43,22 @@ export function MobileNav({ items, className }: MobileNavProps) {
       >
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-[4.5px] rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 -translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 rotate-45 scale-x-110",
           )}
-        ></div>
+        />
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-0 rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 -translate-y-0 rounded-full bg-foreground transition-transform",
             isOpen && "h-0 opacity-0",
           )}
-        ></div>
+        />
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 translate-y-[4.5px] rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 -rotate-45 scale-x-110",
           )}
-        ></div>
+        />
       </button>
       {isOpen && (
         <nav className="container absolute left-0 top-16 min-h-[calc(100dvh_-_64px)] w-full bg-white py-4">
