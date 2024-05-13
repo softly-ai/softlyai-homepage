@@ -25,10 +25,10 @@ export function HomepageHero(props: HomepageHeroProps) {
           </p>
         </div>
         <div className="mt-8 flex flex-col gap-2 tablet:mt-9 tablet:flex-row tablet:gap-4">
-          <Button size="md" variant="secondary" asChild>
+          <Button variant="secondary" asChild>
             <Link href="/ai-clinic-coordinator">For Healthcare Providers</Link>
           </Button>
-          <Button size="md" variant="secondary" asChild>
+          <Button variant="secondary" asChild>
             <Link
               href="https://ai-lookup.softly.ai/?utm_source=homepage&utm_medium=navigation&utm_campaign=ai-lookup"
               target="_blank"

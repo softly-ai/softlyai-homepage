@@ -94,7 +94,7 @@ function ProductBento({
             </ul>
           </div>
           <div>
-            <Button asChild size="md" variant="default">
+            <Button asChild variant="default">
               <Link target={external ? "_blank" : "_self"} href={href}>
                 {ctaText}
               </Link>
