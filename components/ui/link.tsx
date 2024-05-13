@@ -6,13 +6,12 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const linkVariants = cva(
-  "gap-1 font-regular disabled:opacity-50 disabled:pointer-events-none",
+  "flex items-center justify-center gap-1 font-regular",
   {
     variants: {
       variant: {
-        text: "hover:text-primary-600 active:text-primary-700 text-primary",
-        underline:
-          "hover:bg-secondary-950 bg-secondary text-secondary-foreground focus-visible:ring-secondary active:bg-black",
+        text: "!text-primary hover:!text-primary-600 active:!text-primary-700",
+        underline: "!text-foreground hover:underline",
       },
       size: {
         "0": "text-[10px] leading-[14px]",
@@ -31,27 +30,49 @@ export interface LinkProps
   extends React.AnchorHTMLAttributes<HTMLAnchorElement>,
     VariantProps<typeof linkVariants> {
   href: string;
+  disabled?: boolean;
   asChild?: boolean;
 }
 
 const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(
-  ({ className, href, variant, asChild = false, ...props }, ref) => {
+  (
+    {
+      className,
+      href,
+      children,
+      variant,
+      disabled = false,
+      asChild = false,
+      ...props
+    },
+    ref,
+  ) => {
     if (asChild)
       return (
         <Slot
-          className={cn(linkVariants({ variant, className }), "")}
+          className={cn(
+            linkVariants({ variant, className }),
+            disabled && "pointer-events-none opacity-50",
+          )}
           ref={ref}
           {...props}
-        />
+        >
+          {children}
+        </Slot>
       );
 
     return (
       <NextLink
-        className={cn(linkVariants({ variant, className }))}
+        className={cn(
+          linkVariants({ variant, className }),
+          disabled && "pointer-events-none opacity-50",
+        )}
         ref={ref}
         href={href}
         {...props}
-      />
+      >
+        {children}
+      </NextLink>
     );
   },
 );
