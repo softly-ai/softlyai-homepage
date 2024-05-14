@@ -46,7 +46,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
         </DropdownMenuContent>
       )}
       {navItem.products && (
-        <DropdownMenuContent withDescription>
+        <DropdownMenuContent className="w-[280px]">
           {navItem.products.map((product) => (
             <DropdownMenuItem key={product.title} asChild>
               <Link href={product.href}>
