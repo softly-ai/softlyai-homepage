@@ -30,7 +30,7 @@ export function Products(props: ProductsProps) {
           />
           <ProductBento
             {...ctaConfigV2.products.aiLookUp}
-            ctaText="Try for free"
+            ctaText="Learn more"
             imgSrc="/images/product-2.png"
             descriptions={[
               "상장 기업 투자자, 자산운용사 등 투자 전문가들의 기업 분석을 위한 AI 어시스턴트입니다",
