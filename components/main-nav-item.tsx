@@ -7,9 +7,9 @@ import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuItemContent,
   DropdownMenuTrigger,
 } from "./ui/dropdown-menu";
+import { Icons } from "./ui/icons";
 
 interface MainNavItemProps {
   navItem: NavigationItem;
@@ -30,13 +30,16 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
 
   return (
     <DropdownMenu>
-      <DropdownMenuTrigger showIcon>{navItem.label}</DropdownMenuTrigger>
+      <DropdownMenuTrigger className="pr-2">
+        {navItem.label}
+        <Icons.chevronDown className="size-4 stroke-[1.2px] text-foreground transition-transform duration-200" />
+      </DropdownMenuTrigger>
       {navItem.links && (
         <DropdownMenuContent>
           {navItem.links.map((link) => (
             <DropdownMenuItem key={link.label} asChild>
               <Link href={link.href}>
-                <DropdownMenuItemContent title={link.label} />
+                <p className="text-2 font-medium">{link.label}</p>
               </Link>
             </DropdownMenuItem>
           ))}
@@ -47,10 +50,8 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
           {navItem.products.map((product) => (
             <DropdownMenuItem key={product.title} asChild>
               <Link href={product.href}>
-                <DropdownMenuItemContent
-                  title={product.title}
-                  description={product.description}
-                />
+                <p className="text-2 font-medium">{product.title}</p>
+                <p className="text-1 font-light">{product.description}</p>
               </Link>
             </DropdownMenuItem>
           ))}
