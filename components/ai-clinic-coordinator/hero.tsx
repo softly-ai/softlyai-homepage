@@ -37,15 +37,18 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             <p className="mt-2 text-4 font-bold">진료 관련 문의 응대</p>
           </div>
         </div>
-        <div className="flex flex-col">
+        <div className="mx-auto block h-auto max-h-[596px] w-auto max-w-[340px]">
           <video
-            src="/videos/api-hero-animation.mov" // Update this path to your video file
             autoPlay
             loop
             muted
             playsInline
-            className="mx-auto min-h-[595px] w-[340px] rounded-5 shadow-5" // Adjust as necessary for your layout
+            className="h-full w-full rounded-5 object-contain shadow-5"
           >
+            <source
+              src="/videos/api-hero-animation.mov" // Update this path to your video file
+              type="video/mp4"
+            />
             Your browser does not support the video tag.
           </video>
         </div>
