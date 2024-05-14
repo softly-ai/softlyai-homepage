@@ -17,14 +17,14 @@ export default function SiteFooter() {
               target="_blank"
               href={socialConfig.linkedin}
             >
-              <Icons.linkedin className="h-[26px] w-[26px] text-muted-foreground" />
+              <Icons.linkedin className="size-6 text-muted-foreground" />
             </Link>
             <Link
               className="p-0.5 transition-opacity hover:opacity-80"
               target="_blank"
               href={socialConfig.blog}
             >
-              <Icons.blog className="h-[26px] w-[26px] text-muted-foreground" />
+              <Icons.blog className="size-6 text-muted-foreground" />
             </Link>
           </div>
         </div>
@@ -73,15 +73,15 @@ export default function SiteFooter() {
       </div>
       <hr className="my-10" />
       <div className="flex flex-col items-center justify-between gap-4 tablet:flex-row">
-        <div className="space-y-2.5">
-          <p className="w-full text-pretty text-center font-kr text-2xs font-light text-secondary-foreground tablet:text-left tablet:text-xs">
+        <div className="space-y-2">
+          <p className="font-regular w-full text-pretty text-center text-1 text-muted-foreground tablet:text-left tablet:text-xs">
             회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
             843-81-02613
             <br />
             주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운, 5층 C |
             연락처: contact@softly.ai
           </p>
-          <p className="w-full text-pretty text-center text-2xs text-secondary-foreground tablet:text-left tablet:text-xs">
+          <p className="font-regular w-full text-pretty text-center text-1 text-muted-foreground tablet:text-left tablet:text-xs">
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>
