@@ -6,7 +6,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const linkVariants = cva(
-  "flex items-center justify-center gap-1 font-regular",
+  "inline-flex items-center justify-center gap-1 font-normal",
   {
     variants: {
       variant: {
