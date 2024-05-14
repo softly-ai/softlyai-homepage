@@ -7,7 +7,7 @@ interface LogoRailsProps {}
 
 const logoNames = [
   "trost",
-  "arooo",
+  "aroo",
   "coocon",
   "vetflux",
   "ncp",
@@ -29,7 +29,7 @@ export function LogoRails(props: LogoRailsProps) {
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
           transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
-          className="flex justify-between gap-5 px-3"
+          className="flex justify-between gap-5 px-3 tablet:hidden"
         >
           {logoNames.map((logo, index) => (
             <div
@@ -42,7 +42,7 @@ export function LogoRails(props: LogoRailsProps) {
                 priority
                 fill
                 quality={100}
-                src={`/images/logos/${logo}.png`}
+                src={`/images/logos/mobile/${logo}.png`}
                 alt={logo}
               />
             </div>
@@ -53,7 +53,7 @@ export function LogoRails(props: LogoRailsProps) {
           initial={{ translateX: "0%" }}
           animate={{ translateX: "-100%" }}
           transition={{ duration: 50, repeat: Infinity, ease: "linear" }}
-          className="flex justify-between gap-5 px-3"
+          className="hidden justify-between gap-5 px-3 tablet:flex"
         >
           {logoNames.map((logo, index) => (
             <div
@@ -66,7 +66,7 @@ export function LogoRails(props: LogoRailsProps) {
                 priority
                 fill
                 quality={100}
-                src={`/images/logos/${logo}.png`}
+                src={`/images/logos/tablet/${logo}.png`}
                 alt={logo}
               />
             </div>
