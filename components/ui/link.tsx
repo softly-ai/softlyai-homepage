@@ -14,14 +14,14 @@ const linkVariants = cva(
         underline: "!text-foreground hover:underline",
       },
       size: {
-        "0": "text-[10px] leading-[14px]",
-        "1": "text-1",
-        "2": "text-2",
+        xs: "text-[10px] leading-[14px]",
+        sm: "text-1",
+        md: "text-2",
       },
     },
     defaultVariants: {
       variant: "text",
-      size: "2",
+      size: "md",
     },
   },
 );
