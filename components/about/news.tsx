@@ -54,7 +54,7 @@ export function AboutNews(props: AboutNewsProps) {
                 key={newsItem.title}
               >
                 <Link
-                  className="text-3 font-medium text-foreground hover:underline tablet:flex-1"
+                  className="truncate text-3 font-medium text-foreground hover:underline tablet:flex-1"
                   target="_blank"
                   href={newsItem.href}
                 >
