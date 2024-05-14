@@ -16,7 +16,6 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
-import { Icons } from "@/components/ui/icons";
 
 interface MobileNavProps extends React.HTMLAttributes<HTMLDivElement> {
   items: NavigationItem[];
@@ -43,25 +42,25 @@ export function MobileNav({ items, className }: MobileNavProps) {
       >
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-[4.5px] rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 -translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 rotate-45 scale-x-110",
           )}
-        ></div>
+        />
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 -translate-y-0 rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 -translate-y-0 rounded-full bg-foreground transition-transform",
             isOpen && "h-0 opacity-0",
           )}
-        ></div>
+        />
         <div
           className={cn(
-            "absolute h-[1.5px] w-3.5 translate-y-[4.5px] rounded-full bg-foreground transition-transform",
+            "absolute h-[1.4px] w-3.5 translate-y-[4.5px] rounded-full bg-foreground transition-transform",
             isOpen && "translate-y-0 -rotate-45 scale-x-110",
           )}
-        ></div>
+        />
       </button>
       {isOpen && (
-        <nav className="container absolute left-0 top-16 min-h-[calc(100dvh_-_64px)] w-full bg-white py-4">
+        <nav className="container absolute left-0 top-16 min-h-[calc(100dvh_-_64px)] w-full bg-background py-4">
           <ul className="felx flex-col">
             <Accordion className="w-full" type="single" collapsible>
               {items.map((navItem, index) => (
@@ -69,8 +68,8 @@ export function MobileNav({ items, className }: MobileNavProps) {
               ))}
             </Accordion>
           </ul>
-          <div className="mt-6 text-center">
-            <Button asChild className="font-semibold">
+          <div className="mt-5 text-center">
+            <Button asChild>
               <Link target="_blank" href={ctaConfigV2.homepage.href}>
                 Request a demo
               </Link>
@@ -86,12 +85,12 @@ function MobileNavItem(navItem: NavigationItem) {
   if (navItem.external && navItem.href) {
     return (
       <AccordionItem
-        className="border-none py-4 text-sm hover:no-underline"
+        className="border-none py-4 hover:no-underline"
         value={navItem.label}
         asChild
       >
         <Link
-          className="inline-flex w-full text-sm font-medium hover:underline active:underline"
+          className="inline-flex w-full text-3 font-semibold hover:underline active:underline"
           target="_blank"
           href={navItem.href}
         >
@@ -103,42 +102,47 @@ function MobileNavItem(navItem: NavigationItem) {
 
   return (
     <AccordionItem value={navItem.label}>
-      <AccordionTrigger className="gap-1.5 text-sm hover:no-underline">
+      <AccordionTrigger className="text-3 hover:no-underline">
         {navItem.label}
       </AccordionTrigger>
-      {navItem.products &&
-        navItem.products.map((product) => (
-          <MobileProductNavItem key={product.title} product={product} />
-        ))}
-      {navItem.links &&
-        navItem.links.map((link) => (
-          <AccordionContent noPaddingBottom asChild key={link.label}>
+      {navItem.products && (
+        <AccordionContent>
+          {navItem.products.map((product) => (
+            <MobileProductNavItem key={product.title} product={product} />
+          ))}
+        </AccordionContent>
+      )}
+      {navItem.links && (
+        <AccordionContent>
+          {navItem.links.map((link) => (
             <Link
-              className="flex p-3 text-sm font-medium"
+              key={link.label}
+              className="flex rounded-3 px-3 py-2 text-2 font-medium hover:bg-muted hover:text-muted-foreground"
               target={link.external ? "_blank" : "_self"}
               href={link.href}
             >
               {link.label}
             </Link>
-          </AccordionContent>
-        ))}
+          ))}
+        </AccordionContent>
+      )}
     </AccordionItem>
   );
 }
 
 function MobileProductNavItem({ product }: { product: ProductLink }) {
   return (
-    <AccordionContent noPaddingBottom asChild>
-      <Link
-        className="flex flex-col p-3"
-        target={product.external ? "_blank" : "_self"}
-        href={product.href}
-      >
-        <h2 className="text-sm font-medium">{product.title}</h2>
-        <p className="font-kr text-2xs text-secondary-foreground">
-          {product.description}
-        </p>
-      </Link>
-    </AccordionContent>
+    <Link
+      className="flex flex-col rounded-3 px-3 py-2 hover:bg-muted"
+      target={product.external ? "_blank" : "_self"}
+      href={product.href}
+    >
+      <h2 className="text-2 font-medium text-muted-foreground">
+        {product.title}
+      </h2>
+      <p className="text-1 font-light text-muted-foreground">
+        {product.description}
+      </p>
+    </Link>
   );
 }

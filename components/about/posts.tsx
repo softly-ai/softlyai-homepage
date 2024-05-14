@@ -1,10 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
-import fixtures from "@/fixtures/publication";
 
 import { Section } from "@/components/section";
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
+import { TextLink } from "@/components/ui/link";
 
 interface AboutPostsProps {}
 
@@ -33,14 +32,14 @@ export function AboutPosts(props: AboutPostsProps) {
   return (
     <Section>
       <div className="container">
-        <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+        <h2 className="text-center text-7 font-extrabold tablet:text-8">
           Posts
         </h2>
-        <div className="mt-12 space-y-12 tablet:mx-auto tablet:mt-[72px]">
-          <div className="grid grid-cols-1 gap-6 tablet:grid-cols-3">
+        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-10 tablet:space-y-8">
+          <div className="grid grid-cols-1 gap-5 tablet:grid-cols-3">
             {posts.map((post, index) => (
               <Link key={post.title} target="_blank" href={post.link}>
-                <div className="group flex flex-col rounded-xl shadow-[0_0_4px_0_rgba(0,0,0,0.15)] transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
+                <div className="group flex flex-col rounded-xl shadow-4 transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
                   <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                     <Image
                       fill
@@ -50,12 +49,10 @@ export function AboutPosts(props: AboutPostsProps) {
                       alt={post.title}
                     />
                   </div>
-                  <div className="flex flex-col gap-4 p-4 font-kr">
-                    <h3 className="min-h-14 font-kr text-lg font-bold tracking-[-0.6px]">
-                      {post.title}
-                    </h3>
+                  <div className="flex flex-col gap-4 p-4">
+                    <h3 className="min-h-14 text-4 font-bold">{post.title}</h3>
                     <div className="flex h-5 items-center">
-                      <p className="justify-center font-kr text-xs text-muted-foreground">
+                      <p className="justify-center text-1 text-muted-foreground">
                         {post.publishedAt}
                       </p>
                     </div>
@@ -65,12 +62,15 @@ export function AboutPosts(props: AboutPostsProps) {
             ))}
           </div>
           <div className="flex justify-center">
-            <Button className="gap-1" variant="link" asChild>
-              <Link target="_blank" href="https://blog.softly.ai/">
-                블로그 바로가기
-                <Icons.externalLink className="h-3.5 w-3.5 text-foreground" />
-              </Link>
-            </Button>
+            <TextLink
+              className="font-medium"
+              variant="underline"
+              target="_blank"
+              href="https://blog.softly.ai/"
+            >
+              블로그 바로가기
+              <Icons.externalLink className="size-5 stroke-[1.2px] text-foreground" />
+            </TextLink>
           </div>
         </div>
       </div>

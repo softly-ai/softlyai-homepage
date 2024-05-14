@@ -3,7 +3,6 @@ import technicalFeatures from "@/fixtures/technical-features";
 import { cn } from "@/lib/utils";
 
 import { FadeIn } from "@/components/animated/fade-in";
-import { FeatureCard } from "@/components/feature-card";
 
 interface TechnicalFeaturesProps {}
 

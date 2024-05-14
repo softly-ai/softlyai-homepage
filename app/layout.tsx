@@ -72,7 +72,9 @@ export default function RootLayout({
           content="507293939514e8e03cc1373c21f3bad2c8657c19"
         />
       </head>
-      <body className={cn(fontPretendard.className, "bg-white antialiased")}>
+      <body
+        className={cn(fontPretendard.className, "bg-background antialiased")}
+      >
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

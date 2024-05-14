@@ -4,8 +4,6 @@ interface SectionProps extends React.HTMLAttributes<HTMLDivElement> {}
 
 export function Section({ className, children }: SectionProps) {
   return (
-    <section className={cn("py-16 tablet:py-[88px]", className)}>
-      {children}
-    </section>
+    <section className={cn("py-8 tablet:py-12", className)}>{children}</section>
   );
 }
