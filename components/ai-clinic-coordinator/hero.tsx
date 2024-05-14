@@ -26,7 +26,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
         </Button>
       </div>
       <div className="container mt-9 justify-center gap-9 tablet:mt-11 tablet:flex tablet:justify-between">
-        <div className="hidden flex-col items-end justify-center tablet:flex tablet:gap-[143px]">
+        <div className="hidden flex-col items-end justify-center tablet:flex tablet:w-[266px] tablet:gap-[143px]">
           <div className="w-[132px] border-t-[1px] border-border text-end">
             <p className="mt-2 text-4 font-bold">접수지 작성</p>
           </div>
@@ -49,7 +49,7 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             Your browser does not support the video tag.
           </video>
         </div>
-        <div className="hidden flex-col items-start justify-center tablet:flex tablet:gap-[153px]">
+        <div className="hidden flex-col items-start justify-center tablet:flex tablet:w-[266px] tablet:gap-[153px]">
           <div className="w-[172px] border-t-[1px] border-border">
             <p className="mt-2 text-4 font-bold">24/7 상시 대응</p>
           </div>
