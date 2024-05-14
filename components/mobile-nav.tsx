@@ -106,14 +106,14 @@ function MobileNavItem(navItem: NavigationItem) {
         {navItem.label}
       </AccordionTrigger>
       {navItem.products && (
-        <AccordionContent asChild>
+        <AccordionContent>
           {navItem.products.map((product) => (
             <MobileProductNavItem key={product.title} product={product} />
           ))}
         </AccordionContent>
       )}
       {navItem.links && (
-        <AccordionContent asChild>
+        <AccordionContent>
           {navItem.links.map((link) => (
             <Link
               key={link.label}

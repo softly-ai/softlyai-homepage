@@ -74,14 +74,14 @@ export default function SiteFooter() {
       <hr className="my-7" />
       <div className="flex flex-col items-center justify-between gap-4 tablet:flex-row">
         <div className="space-y-2">
-          <p className="font-regular w-full text-pretty text-center text-1 text-muted-foreground tablet:text-left tablet:text-xs">
+          <p className="w-full text-pretty text-center text-1 font-normal text-muted-foreground tablet:text-left tablet:text-xs">
             회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
             843-81-02613
             <br />
             주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운, 5층 C |
             연락처: contact@softly.ai
           </p>
-          <p className="font-regular w-full text-pretty text-center text-1 text-muted-foreground tablet:text-left tablet:text-xs">
+          <p className="w-full text-pretty text-center text-1 font-normal text-muted-foreground tablet:text-left tablet:text-xs">
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>

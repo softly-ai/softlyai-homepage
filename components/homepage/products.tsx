@@ -86,7 +86,7 @@ function ProductBento({
               {descriptions.map((desc, i) => (
                 <li
                   key={i}
-                  className="relative list-none text-pretty pl-3 text-2 font-regular before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-foreground"
+                  className="relative list-none text-pretty pl-3 text-2 font-normal before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-foreground"
                 >
                   {desc}
                 </li>

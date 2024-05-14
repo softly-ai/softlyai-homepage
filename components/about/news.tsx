@@ -72,7 +72,7 @@ export function AboutNews(props: AboutNewsProps) {
           <div className="flex justify-center">
             <Link variant="underline" href="/news">
               뉴스 더보기
-              <Icons.arrowRight className="storke-[1.2px] size-5" />
+              <Icons.arrowRight className="size-5 stroke-[1.2px]" />
             </Link>
           </div>
         </div>

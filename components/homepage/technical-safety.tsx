@@ -13,7 +13,7 @@ export function TechnicalSafety(props: TechnicalSafetyProps) {
             Enterprise-ready
             <span className="block">compliance</span>
           </h2>
-          <p className="text-pretty text-2 font-regular text-muted-foreground">
+          <p className="text-pretty text-2 font-normal text-muted-foreground">
             SoftlyAI는 ISO 27001을 준수합니다. AWS 클라우드 보안 기술을 적용하여
             고객의 데이터를 안전하게 보호하며, 어떤 경우에도 제 3자와 데이터가
             공유되지 않습니다.

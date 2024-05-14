@@ -28,7 +28,7 @@ export function Publication({
       </header>
       <div className="flex flex-col gap-4">
         <p
-          className="text-1 font-regular text-muted-foreground"
+          className="text-1 font-normal text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
         <p className="hidden text-1 font-light text-muted-foreground tablet:block">
