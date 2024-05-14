@@ -98,10 +98,10 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
             </div>
           </AnimatePresence>
           <div className="flex flex-col items-center justify-center rounded-xl bg-[#e7e7e7]/70 px-[107px] py-[40px]">
-            <div className="flex h-[632px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
+            <div className="flex h-[632px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-5">
               <header className="flex w-full items-center gap-3 border-b-[0.5px] p-4 px-3">
                 <CustomerBot className="size-5" />
-                <h2 className="text-balance font-semibold text-black">
+                <h2 className="text-balance text-3 font-semibold text-black">
                   ABC 병원 AI 코디네이터
                 </h2>
               </header>
