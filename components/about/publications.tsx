@@ -15,7 +15,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
           Publications
         </h2>
         <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-10 tablet:max-w-4xl tablet:space-y-8 tablet:px-6">
-          <ul className="space-y-5 tablet:space-y-0">
+          <ul className="space-y-4 tablet:space-y-0">
             {fixtures.slice(0, 10).map((publication) => (
               <li
                 className="flex flex-col gap-1 tablet:flex-row tablet:gap-4 tablet:py-1"
