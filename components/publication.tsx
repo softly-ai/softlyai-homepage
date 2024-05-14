@@ -44,7 +44,7 @@ export function Publication({
           target="_blank"
         >
           Read the paper
-          <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
+          <Icons.externalLink className="h-4 w-4 shrink-0 text-foreground" />
         </TextLink>
       </div>
     </article>

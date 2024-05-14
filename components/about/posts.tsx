@@ -69,7 +69,7 @@ export function AboutPosts(props: AboutPostsProps) {
               href="https://blog.softly.ai/"
             >
               블로그 바로가기
-              <Icons.externalLink className="size-4 stroke-[1.2px] text-foreground" />
+              <Icons.externalLink className="size-4 text-foreground" />
             </TextLink>
           </div>
         </div>
