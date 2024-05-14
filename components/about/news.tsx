@@ -1,8 +1,8 @@
-import NextLink from "next/link";
+import Link from "next/link";
 
 import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-import { Link } from "@/components/ui/link";
+import { TextLink } from "@/components/ui/link";
 
 interface AboutNewsProps {}
 
@@ -53,13 +53,13 @@ export function AboutNews(props: AboutNewsProps) {
                 className="flex flex-col gap-1 tablet:flex-row tablet:gap-4 tablet:py-1"
                 key={newsItem.title}
               >
-                <NextLink
+                <Link
                   className="text-3 font-medium text-foreground hover:underline tablet:flex-1"
                   target="_blank"
                   href={newsItem.href}
                 >
                   {newsItem.title}
-                </NextLink>
+                </Link>
                 <div className="flex items-center gap-1 text-1 text-muted-foreground tablet:min-w-[100px]">
                   <p>{newsItem.source}</p>
                   <span>•</span>
@@ -69,10 +69,10 @@ export function AboutNews(props: AboutNewsProps) {
             ))}
           </ul>
           <div className="flex justify-center">
-            <Link variant="underline" href="/news" className="font-medium">
+            <TextLink variant="underline" href="/news" className="font-medium">
               뉴스 더보기
               <Icons.arrowRight className="size-5 stroke-[1.2px]" />
-            </Link>
+            </TextLink>
           </div>
         </div>
       </div>

@@ -1,7 +1,7 @@
 import concatNames from "@/lib/utils";
 
 import { Icons } from "@/components/ui/icons";
-import { Link } from "@/components/ui/link";
+import { TextLink } from "@/components/ui/link";
 
 interface PublicationProps {
   venue: string;
@@ -36,7 +36,7 @@ export function Publication({
         </p>
       </div>
       <div className="flex justify-end">
-        <Link
+        <TextLink
           className="font-medium"
           variant="underline"
           href={link}
@@ -45,7 +45,7 @@ export function Publication({
         >
           Read the paper
           <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
-        </Link>
+        </TextLink>
       </div>
     </article>
   );

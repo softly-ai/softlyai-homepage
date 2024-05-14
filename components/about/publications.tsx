@@ -1,9 +1,9 @@
-import NextLink from "next/link";
+import Link from "next/link";
 import fixtures from "@/fixtures/publication";
 
 import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-import { Link } from "@/components/ui/link";
+import { TextLink } from "@/components/ui/link";
 
 interface AboutPublicationsProps {}
 
@@ -21,13 +21,13 @@ export function AboutPublications(props: AboutPublicationsProps) {
                 className="flex flex-col gap-1 tablet:flex-row tablet:gap-4 tablet:py-1"
                 key={publication.title}
               >
-                <NextLink
+                <Link
                   className="text-3 font-medium text-foreground hover:underline tablet:flex-1"
                   target="_blank"
                   href={publication.link}
                 >
                   {publication.title}
-                </NextLink>
+                </Link>
                 <div className="flex items-center gap-1 text-1 text-muted-foreground tablet:min-w-[100px] tablet:justify-end">
                   <p>{publication.venueTitle}</p>
                   <span>•</span>
@@ -37,14 +37,14 @@ export function AboutPublications(props: AboutPublicationsProps) {
             ))}
           </ul>
           <div className="flex justify-center">
-            <Link
+            <TextLink
               className="font-medium"
               variant="underline"
               href="/publications"
             >
               논문 더보기
               <Icons.arrowRight className="size-5 stroke-[1.2px]" />
-            </Link>
+            </TextLink>
           </div>
         </div>
       </div>

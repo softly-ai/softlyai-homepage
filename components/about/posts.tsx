@@ -1,9 +1,9 @@
 import Image from "next/image";
-import NextLink from "next/link";
+import Link from "next/link";
 
 import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-import { Link } from "@/components/ui/link";
+import { TextLink } from "@/components/ui/link";
 
 interface AboutPostsProps {}
 
@@ -38,7 +38,7 @@ export function AboutPosts(props: AboutPostsProps) {
         <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-10 tablet:space-y-8">
           <div className="grid grid-cols-1 gap-5 tablet:grid-cols-3">
             {posts.map((post, index) => (
-              <NextLink key={post.title} target="_blank" href={post.link}>
+              <Link key={post.title} target="_blank" href={post.link}>
                 <div className="group flex flex-col rounded-xl shadow-4 transition-shadow hover:shadow-[0_0_20px_0_rgba(0,0,0,0.15)] ">
                   <div className="relative aspect-square h-[240px] w-full overflow-hidden rounded-t-xl">
                     <Image
@@ -58,11 +58,11 @@ export function AboutPosts(props: AboutPostsProps) {
                     </div>
                   </div>
                 </div>
-              </NextLink>
+              </Link>
             ))}
           </div>
           <div className="flex justify-center">
-            <Link
+            <TextLink
               className="font-medium"
               variant="underline"
               target="_blank"
@@ -70,7 +70,7 @@ export function AboutPosts(props: AboutPostsProps) {
             >
               블로그 바로가기
               <Icons.externalLink className="size-5 stroke-[1.2px] text-foreground" />
-            </Link>
+            </TextLink>
           </div>
         </div>
       </div>
