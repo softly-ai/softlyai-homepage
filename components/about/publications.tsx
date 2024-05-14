@@ -43,7 +43,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
               href="/publications"
             >
               논문 더보기
-              <Icons.arrowRight className="size-5 stroke-[1.2px]" />
+              <Icons.arrowRight className="size-4 stroke-[1.2px]" />
             </TextLink>
           </div>
         </div>
