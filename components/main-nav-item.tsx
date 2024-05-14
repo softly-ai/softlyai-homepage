@@ -25,7 +25,7 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
   if (navItem.external && navItem.href) {
     return (
       <Link
-        className="inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60"
+        className="inline-flex h-8 cursor-default select-none items-center rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:text-foreground disabled:pointer-events-none disabled:opacity-50"
         target="_blank"
         href={navItem.href}
       >

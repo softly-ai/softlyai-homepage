@@ -74,7 +74,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
     >
       <div className="container sticky top-[calc(var(--header-height)+40px)] flex flex-col items-center overflow-hidden">
         <header>
-          <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
+          <h2 className="text-headline5 tablet:text-headline4 text-center font-bold tracking-[-1.6px] tablet:font-extrabold">
             AI 병원코디네이터를 경험해보세요
           </h2>
         </header>
@@ -129,7 +129,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
               </div>
               <footer className="w-full p-3">
                 <div className="flex items-center justify-between gap-2 rounded-3xl border border-input bg-[#fafafa] py-2 pl-4 pr-2">
-                  <p className="flex-1 font-kr text-sm tracking-[-0.05px] text-[#bbb]">
+                  <p className="font-kr flex-1 text-sm tracking-[-0.05px] text-[#bbb]">
                     메시지를 입력해주세요
                   </p>
                   <button
@@ -566,10 +566,10 @@ function Message({ message }: { message: MessageType }) {
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
       >
-        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-sm tracking-[-0.5px] text-card-foreground">
+        <button className="text-card-foreground flex h-9 items-center rounded-full border bg-muted px-4 text-2">
           👍🏻 좋아요! 감사합니다
         </button>
-        <button className="flex h-10 items-center rounded-full border bg-muted px-4 font-kr text-sm tracking-[-0.5px] text-card-foreground">
+        <button className="text-card-foreground flex h-9 items-center rounded-full border bg-transparent px-4 text-2">
           🤔 흠, 아쉽네요
         </button>
       </motion.div>
@@ -583,7 +583,7 @@ function Message({ message }: { message: MessageType }) {
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
       >
-        <p className="text-kr break-keep text-sm tracking-[-0.05px] text-card-foreground">
+        <p className="text-kr text-card-foreground break-keep text-sm tracking-[-0.05px]">
           {message.content}
         </p>
       </motion.div>
@@ -601,7 +601,7 @@ function Message({ message }: { message: MessageType }) {
           <IconSmile />
         </div>
         <div className="flex w-fit max-w-[240px] flex-col items-center justify-center rounded-lg rounded-bl-none bg-[#fff6d0]">
-          <p className="text-kr break-keep px-5 py-4 text-sm  tracking-[-0.05px] text-card-foreground">
+          <p className="text-kr text-card-foreground break-keep px-5 py-4  text-sm tracking-[-0.05px]">
             {message.content}
           </p>
           {message.references && (
@@ -614,7 +614,7 @@ function Message({ message }: { message: MessageType }) {
                   className="flex w-full items-center justify-between gap-1"
                   key={reference.title}
                 >
-                  <span className="w-[172px] truncate font-kr text-sm tracking-[-0.4px] text-muted-foreground underline underline-offset-2">
+                  <span className="font-kr w-[172px] truncate text-sm tracking-[-0.4px] text-muted-foreground underline underline-offset-2">
                     {reference.title}
                   </span>
                   <div className="min-w-4 shrink-0">
@@ -629,7 +629,7 @@ function Message({ message }: { message: MessageType }) {
               <h2 className="font-kr text-sm font-bold tracking-[-0.4px] text-muted-foreground">
                 예약 내역
               </h2>
-              <ul className="ml-4 list-outside list-disc font-kr text-sm tracking-[-0.4px] text-muted-foreground">
+              <ul className="font-kr ml-4 list-outside list-disc text-sm tracking-[-0.4px] text-muted-foreground">
                 <li>성명: {message.reservation.name}</li>
                 <li>예약 병원: {message.reservation.place}</li>
                 <li>예약 일시: {message.reservation.datetime}</li>
@@ -651,7 +651,7 @@ function Message({ message }: { message: MessageType }) {
                   <p className="font-kr text-sm font-bold text-muted-foreground">
                     {recommendation.title}
                   </p>
-                  <p className="truncate font-kr text-sm font-medium text-muted-foreground">
+                  <p className="font-kr truncate text-sm font-medium text-muted-foreground">
                     {recommendation.description}
                   </p>
                 </div>
