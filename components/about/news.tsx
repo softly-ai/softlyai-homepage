@@ -46,7 +46,7 @@ export function AboutNews(props: AboutNewsProps) {
         <h2 className="text-center text-7 font-extrabold tablet:text-8">
           News
         </h2>
-        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:space-y-8">
+        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:space-y-8 tablet:px-6">
           <ul className="space-y-4 tablet:space-y-0">
             {news.map((newsItem) => (
               <li
