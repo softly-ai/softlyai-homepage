@@ -43,13 +43,13 @@ function Feature({ icon, value, descriptions, className }: FeatureCardProps) {
   return (
     <div className="flex flex-col gap-4 pb-4">
       <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="size-6 stroke-[1.6px] text-muted-foreground" />
+        <Icon className="size-8 stroke-[1.6px] text-muted-foreground" />
         <h2 className="text-5 font-bold text-foreground">{value}</h2>
       </header>
       <div className="space-y-2">
         {descriptions.map((description) => (
           <div key={description} className="flex">
-            <Icons.check className="my-1 mr-2 size-3 shrink-0 stroke-1 text-muted-foreground" />
+            <Icons.check className="my-1 mr-2 size-4 shrink-0 text-secondary-foreground" />
             <p className="text-pretty text-2 text-muted-foreground">
               {description}
             </p>

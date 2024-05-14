@@ -105,7 +105,7 @@ function Card({ title, description, icon, imgSrc }: CardProps) {
   return (
     <div className="h-[580px] w-[320px] rounded-xl bg-[#f7f7f7] p-4 shadow-[0_0_4px_0_rgba(0,0,0,0.15)]">
       <header className="flex items-center gap-4">
-        <div className="flex size-7 items-center justify-center rounded-lg border bg-muted">
+        <div className="flex size-9 items-center justify-center rounded-lg border bg-muted">
           <Icon className="size-5 stroke-[1.2px] text-muted-foreground" />
         </div>
         <h2 className="text-4 font-bold">{title}</h2>

@@ -35,7 +35,7 @@ const AccordionTrigger = React.forwardRef<
       {...props}
     >
       {children}
-      <Icons.chevronDown className="size-4 shrink-0 stroke-[1.2px] text-foreground transition-transform duration-200 tablet:size-[20px]" />
+      <Icons.chevronDown className="size-4 shrink-0 stroke-[1.2px] text-foreground transition-transform duration-200 tablet:size-5" />
     </AccordionPrimitive.Trigger>
   </AccordionPrimitive.Header>
 ));
@@ -50,7 +50,7 @@ const AccordionContent = React.forwardRef<
   <AccordionPrimitive.Content
     ref={ref}
     className={cn(
-      "overflow-hidden text-2 font-regular text-muted-foreground transition-all data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down",
+      "font-regular overflow-hidden text-2 text-muted-foreground transition-all data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down",
       className,
     )}
     {...props}

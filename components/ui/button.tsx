@@ -15,7 +15,7 @@ const buttonVariants = cva(
           "hover:bg-secondary-950 bg-secondary !text-secondary-foreground focus-visible:ring-secondary active:bg-black",
       },
       size: {
-        md: "h-6 px-4 text-2 font-semibold",
+        md: "h-8 px-4 text-2 font-semibold",
       },
     },
     defaultVariants: {

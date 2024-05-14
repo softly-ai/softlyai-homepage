@@ -50,7 +50,7 @@ function Feature({ icon, title, description, className }: FeatureCardProps) {
   return (
     <div className="mb-4 flex flex-col gap-4 tablet:mb-0">
       <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="size-6 stroke-[1.6px] text-muted-foreground" />
+        <Icon className="size-8 stroke-[1.6px] text-muted-foreground" />
         <p className="text-5 font-bold text-foreground">{title}</p>
       </header>
       <p className="break-keep text-2 text-muted-foreground">{description}</p>

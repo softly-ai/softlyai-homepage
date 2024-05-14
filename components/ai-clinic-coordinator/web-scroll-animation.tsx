@@ -100,7 +100,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
           <div className="flex flex-col items-center justify-center rounded-xl bg-[#f7f7f7] px-[107px] py-10">
             <div className="flex h-[620px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
               <header className="flex w-full items-center gap-3 border-b-[0.5px] p-4 px-3">
-                <CustomerBot className="size-6" />
+                <CustomerBot className="size-5" />
                 <h2 className="text-balance font-semibold text-black">
                   ABC 병원 AI 코디네이터
                 </h2>
@@ -185,7 +185,7 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
         variants={tabVariants}
       >
         <header className="flex items-center gap-4">
-          <div className="flex size-7 items-center justify-center rounded-4 border bg-muted">
+          <div className="flex size-9 items-center justify-center rounded-4 border bg-muted">
             <Icons.edit className="size-5 stroke-[1.2px] text-muted-foreground" />
           </div>
           <h2 className="text-4 font-bold">접수지 작성</h2>
@@ -232,7 +232,7 @@ function CustomerInquiry({ active }: CustomerInquiryProps) {
         variants={tabVariants}
       >
         <header className="flex items-center gap-4">
-          <div className="flex size-7 items-center justify-center rounded-4 border bg-muted">
+          <div className="flex size-9 items-center justify-center rounded-4 border bg-muted">
             <Icons.headphones className="size-5 stroke-[1.2px] text-muted-foreground" />
           </div>
           <h2 className="text-4 font-bold">진료 관련 문의 응대</h2>
@@ -273,7 +273,7 @@ function MedicalInstitutionAndServiceLinkage({
         variants={tabVariants}
       >
         <header className="flex items-center gap-4">
-          <div className="flex size-7 items-center justify-center rounded-4 border bg-muted">
+          <div className="flex size-9 items-center justify-center rounded-4 border bg-muted">
             <Icons.cornerUpRight className="size-5 stroke-[1.2px] text-muted-foreground" />
           </div>
           <h2 className="text-4 font-bold">의료서비스 정보 제공</h2>
@@ -313,7 +313,7 @@ function MedicalAppointmentConfirmationAndReservation({
         variants={tabVariants}
       >
         <header className="flex items-center gap-4">
-          <div className="flex size-7 items-center justify-center rounded-4 border bg-muted">
+          <div className="flex size-9 items-center justify-center rounded-4 border bg-muted">
             <Icons.calendarCheck className="size-5 stroke-[1.2px] text-muted-foreground" />
           </div>
           <h2 className="text-4 font-bold">진료 일정 확인 및 예약</h2>
@@ -614,7 +614,7 @@ function Message({ message }: { message: MessageType }) {
       animate={{ opacity: 1, scale: 1 }}
     >
       <div className="flex items-end justify-start gap-2">
-        <CustomerBot className="size-[28px]" />
+        <CustomerBot className="size-7" />
         <div className="flex w-fit max-w-[240px] flex-col items-center justify-center rounded-4 rounded-bl-none bg-[hsl(var(--gray-3))]">
           <p className="text-card-foreground break-keep p-4 text-2 font-medium">
             {message.content}
