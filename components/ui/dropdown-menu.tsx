@@ -82,22 +82,6 @@ const DropdownMenuItem = React.forwardRef<
 ));
 DropdownMenuItem.displayName = DropdownMenuPrimitive.Item.displayName;
 
-function DropdownMenuItemContent({
-  title,
-  description,
-}: {
-  title: string;
-  description?: string;
-}) {
-  return (
-    <div>
-      <p className="text-2 font-medium">{title}</p>
-      {description && <p className="text-1 font-light">{description}</p>}
-    </div>
-  );
-}
-DropdownMenuItemContent.displayName = "DropdownMenuItemContent";
-
 const DropdownMenuLabel = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.Label>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Label> & {
@@ -146,7 +130,6 @@ export {
   DropdownMenuTrigger,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuItemContent,
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuShortcut,
