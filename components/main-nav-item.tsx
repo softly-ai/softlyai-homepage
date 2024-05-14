@@ -8,8 +8,8 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "./ui/dropdown-menu";
-import { Icons } from "./ui/icons";
+} from "@/components/ui/dropdown-menu";
+import { Icons } from "@/components/ui/icons";
 
 interface MainNavItemProps {
   navItem: NavigationItem;
@@ -59,59 +59,4 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
       )}
     </DropdownMenu>
   );
-
-  // return (
-  //   <Popover open={isOpen} onOpenChange={setIsOpen}>
-  //     <PopoverTrigger
-  //       className={cn(
-  //         "inline-flex h-9 items-center gap-1.5 px-4 text-sm font-medium text-foreground transition-all hover:opacity-60",
-  //         isOpen && "opacity-60",
-  //       )}
-  //     >
-  //       <p>{navItem.label}</p>
-  //       <Icons.chevronDown
-  //         className={cn(
-  //           "h-3.5 w-3.5 text-foreground transition-all",
-  //           isOpen && "rotate-180",
-  //         )}
-  //       />
-  //     </PopoverTrigger>
-  //     <PopoverContent
-  //       align="start"
-  //       className={cn(
-  //         "flex flex-col rounded-xl border-[0.5px] p-2 shadow-[0_4px_6px_0_rgba(0,0,0,0.09)]",
-  //         navItem.links && "w-[160px]",
-  //         navItem.products && "w-[280px]",
-  //       )}
-  //     >
-  //       {navItem.links &&
-  //         navItem.links.map((link) => (
-  //           <Link
-  //             key={link.label}
-  //             target={link.external ? "_blank" : "_self"}
-  //             className="inline-flex p-2 text-sm font-medium transition-opacity hover:opacity-60"
-  //             onClick={handleTogglePopover}
-  //             href={link.href}
-  //           >
-  //             {link.label}
-  //           </Link>
-  //         ))}
-  //       {navItem.products &&
-  //         navItem.products.map((product) => (
-  //           <Link
-  //             className="inline-flex flex-col p-2 transition-opacity hover:opacity-60"
-  //             target={product.external ? "_blank" : "_self"}
-  //             onClick={handleTogglePopover}
-  //             key={product.title}
-  //             href={product.href}
-  //           >
-  //             <h2 className="text-sm font-medium">{product.title}</h2>
-  //             <p className="font-kr text-2xs text-secondary-foreground">
-  //               {product.description}
-  //             </p>
-  //           </Link>
-  //         ))}
-  //     </PopoverContent>
-  //   </Popover>
-  // );
 }

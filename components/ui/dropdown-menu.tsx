@@ -5,8 +5,6 @@ import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 
 import { cn } from "@/lib/utils";
 
-import { Icons } from "./icons";
-
 const DropdownMenu = DropdownMenuPrimitive.Root;
 
 const DropdownMenuGroup = DropdownMenuPrimitive.Group;

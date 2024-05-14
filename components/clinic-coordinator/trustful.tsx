@@ -1,6 +1,5 @@
+import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-
-import { Section } from "../section";
 
 interface TrustfulProps {}
 

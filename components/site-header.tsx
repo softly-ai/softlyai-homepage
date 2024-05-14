@@ -8,10 +8,9 @@ import { ctaConfigV2, navConfig } from "@/config/site";
 
 import { cn } from "@/lib/utils";
 
+import { MainNav } from "@/components/main-nav";
+import { MobileNav } from "@/components/mobile-nav";
 import { Button } from "@/components/ui/button";
-
-import { MainNav } from "./main-nav";
-import { MobileNav } from "./mobile-nav";
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);

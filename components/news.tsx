@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { Icons } from "./ui/icons";
+import { Icons } from "@/components/ui/icons";
 
 interface NewsProps {
   publishedAt: string;
@@ -14,7 +14,7 @@ export function News({ publishedAt, title, link }: NewsProps) {
       <span className="text-sm leading-6 text-muted-foreground desktop:text-base">
         {publishedAt}
       </span>
-      <h2 className="break-keep text-lg font-semibold text-card-foreground desktop:text-[22px]">
+      <h2 className="text-card-foreground break-keep text-lg font-semibold desktop:text-[22px]">
         {title}
       </h2>
       <Link

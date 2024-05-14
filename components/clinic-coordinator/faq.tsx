@@ -1,11 +1,10 @@
+import { Section } from "@/components/section";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-
-import { Section } from "../section";
 
 interface FAQProps {}
 

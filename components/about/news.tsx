@@ -2,8 +2,7 @@ import NextLink from "next/link";
 
 import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-
-import { Link } from "../ui/link";
+import { Link } from "@/components/ui/link";
 
 interface AboutNewsProps {}
 

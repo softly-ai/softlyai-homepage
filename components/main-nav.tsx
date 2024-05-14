@@ -5,9 +5,8 @@ import { type NavigationItem } from "@/types";
 
 import { cn } from "@/lib/utils";
 
+import { MainNavItem } from "@/components/main-nav-item";
 import { Icons } from "@/components/ui/icons";
-
-import { MainNavItem } from "./main-nav-item";
 
 interface MainNavProps extends React.HTMLAttributes<HTMLDivElement> {
   items: NavigationItem[];
