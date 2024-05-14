@@ -49,7 +49,7 @@ function Feature({ icon, value, descriptions, className }: FeatureCardProps) {
       <div className="space-y-2">
         {descriptions.map((description) => (
           <div key={description} className="flex">
-            <Icons.check className="my-1 mr-2 size-4 shrink-0 text-secondary-foreground" />
+            <Icons.check className="size-5 shrink-0 stroke-1 py-1 pr-2 text-muted-foreground" />
             <p className="text-pretty text-2 text-muted-foreground">
               {description}
             </p>
