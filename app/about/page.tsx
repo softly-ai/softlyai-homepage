@@ -19,12 +19,12 @@ export default function Page() {
   return (
     <>
       <Section className="bg-secondary-100/70 py-11 tablet:py-13">
-        <div className="container space-y-4">
+        <div className="container space-y-4 tablet:space-y-5">
           <h1 className="text-balance text-center text-[38px] font-extrabold leading-[42px] tracking-[-0.4px] tablet:text-[44px] tablet:leading-[48px]">
             We help people focus on{" "}
             <span className="inline tablet:block">what matters the most</span>
           </h1>
-          <p className="text-center text-2 tablet:mt-6 ">
+          <p className="text-center text-2">
             AI is not just a tool, but a partner in progress.{" "}
             <span className="block">
               We aim to redefine productivity, focusing not on doing more, but
