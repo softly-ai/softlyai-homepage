@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
+import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
 
 interface MobileScrollAnimationProps {}
@@ -37,14 +38,14 @@ export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
   }
 
   return (
-    <section className="block py-16 tablet:hidden tablet:py-[88px]">
+    <Section className="block tablet:hidden">
       <div className="flex flex-col items-center overflow-hidden">
         <header className="container">
-          <h2 className="text-center text-headline5 font-bold tracking-[-1.6px] tablet:text-headline4 tablet:font-extrabold">
+          <h2 className="tablet:text-headline4 text-center text-7 font-bold tablet:font-extrabold">
             AI 병원코디네이터를 경험해보세요
           </h2>
         </header>
-        <div className="relative mt-12 w-full overflow-hidden px-[35px]">
+        <div className="relative mt-7 w-full overflow-hidden px-[35px]">
           <motion.div
             style={{ x: offset }}
             className="flex gap-4 transition-transform duration-300"
@@ -85,7 +86,7 @@ export function MobileScrollAnimation(props: MobileScrollAnimationProps) {
           </>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }
 
@@ -101,15 +102,15 @@ function Card({ title, description, icon, imgSrc }: CardProps) {
   const Icon = Icons[icon];
 
   return (
-    <div className="h-[580px] w-[320px] rounded-xl bg-[#f7f7f7] p-4 shadow-[0_0_4px_0_rgba(0,0,0,0.15)]">
-      <header className="flex items-center gap-3">
-        <div className="flex h-9 w-9 items-center justify-center rounded-lg border bg-muted">
-          <Icon className="h-5 w-5" />
+    <div className="h-[580px] w-[320px] rounded-xl bg-white p-4 shadow-4">
+      <header className="flex items-center gap-4">
+        <div className="flex size-9 items-center justify-center rounded-lg border bg-muted">
+          <Icon className="size-5 stroke-[1.2px] text-muted-foreground" />
         </div>
-        <h2 className="font-kr text-lg font-bold tracking-[-0.6px]">{title}</h2>
+        <h2 className="text-4 font-bold">{title}</h2>
       </header>
       <div className="mt-4 flex flex-col gap-4">
-        <p className="min-h-10 font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
+        <p className="min-h-[40px] text-2 text-muted-foreground">
           {description}
         </p>
         <div className="relative aspect-square h-[440px] w-full overflow-hidden">
@@ -133,7 +134,7 @@ const processes = [
     title: "접수지 작성",
     icon: "edit",
     description: "진료에 필요한 내용을 접수지에 작성합니다",
-    imgSrc: "/images/clinic/scroll-1.png",
+    imgSrc: "/images/clinic/use-case-1.png",
   },
   {
     id: 2,
@@ -141,14 +142,14 @@ const processes = [
     icon: "headphones",
     description:
       "접수지를 작성 중인 상황에서도 매뉴얼을 바탕으로 고객 문의에 응대합니다",
-    imgSrc: "/images/clinic/scroll-2.png",
+    imgSrc: "/images/clinic/use-case-2.png",
   },
   {
     id: 3,
     title: "접수지 작성",
     icon: "edit",
     description: "자연스러운 대화 흐름 속에서 접수지 작성을 완료합니다",
-    imgSrc: "/images/clinic/scroll-3.png",
+    imgSrc: "/images/clinic/use-case-3.png",
   },
   {
     id: 4,
@@ -156,7 +157,7 @@ const processes = [
     icon: "headphones",
     description:
       "문의에 대해 검증된 의료 전문 지식을 기반으로 답변을 제공합니다",
-    imgSrc: "/images/clinic/scroll-4.png",
+    imgSrc: "/images/clinic/use-case-4.png",
   },
   {
     id: 5,
@@ -164,7 +165,7 @@ const processes = [
     icon: "cornerUpRight",
     description:
       "접수지 내용을 바탕으로 의료진 및 의료기관 정보를 제공하거나 검증된 의학 컨텐츠를 추천합니다",
-    imgSrc: "/images/clinic/scroll-5.png",
+    imgSrc: "/images/clinic/use-case-5.png",
   },
   {
     id: 6,
@@ -172,6 +173,6 @@ const processes = [
     icon: "calendarCheck",
     description:
       "의료진의 예약 가능한 시간을 바탕으로 고객과 일정을 조율하고 확인된 일시로 예약을 진행합니다",
-    imgSrc: "/images/clinic/scroll-6.png",
+    imgSrc: "/images/clinic/use-case-6.png",
   },
 ] as CardProps[];

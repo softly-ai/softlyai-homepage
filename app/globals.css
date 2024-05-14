@@ -5,48 +5,103 @@
 @layer base {
   :root {
     --header-height: 4rem;
-    --background: 0 0% 100%;
-    --foreground: 20 14.3% 4.1%;
-    --card: 0 0% 100%;
-    --card-foreground: 20 14.3% 4.1%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 20 14.3% 4.1%;
-    --primary: 47.9 95.8% 53.1%;
-    --primary-foreground: 26 83.3% 14.1%;
-    --secondary: 60 4.8% 95.9%;
-    --secondary-foreground: 24 9.8% 10%;
-    --muted: 60 4.8% 95.9%;
-    --muted-foreground: 25 5.3% 44.7%;
-    --accent: 60 4.8% 95.9%;
-    --accent-foreground: 24 9.8% 10%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 60 9.1% 97.8%;
-    --border: 20 5.9% 90%;
-    --input: 20 5.9% 90%;
-    --ring: 20 14.3% 4.1%;
-    --radius: 0.5rem;
+
+    /* Color Scale */
+    --white: 0deg 0% 100%;
+    --black: 0deg 0% 0%;
+    --primary-50: 169deg 65% 97%;
+    --primary-100: 167deg 75% 89%;
+    --primary-200: 168deg 73% 78%;
+    --primary-300: 171deg 67% 64%;
+    --primary-400: 173deg 58% 50%;
+    --primary-500: 174deg 71% 43%;
+    --primary-600: 175deg 74% 32%;
+    --primary-700: 175deg 68% 26%;
+    --primary-800: 176deg 60% 22%;
+    --primary-900: 176deg 53% 19%;
+    --primary-950: 178deg 73% 10%;
+    --secondary-50: 0deg 0% 96%;
+    --secondary-100: 0deg 0% 91%;
+    --secondary-200: 0deg 0% 82%;
+    --secondary-300: 0deg 0% 69%;
+    --secondary-400: 0deg 0% 53%;
+    --secondary-500: 0deg 0% 43%;
+    --secondary-600: 0deg 0% 36%;
+    --secondary-700: 0deg 0% 31%;
+    --secondary-800: 0deg 0% 27%;
+    --secondary-900: 0deg 0% 21%;
+    --secondary-950: 0deg 0% 15%;
+    --brown-50: 60deg 9% 96%;
+    --brown-100: 60deg 10% 92%;
+    --brown-200: 60deg 9% 83%;
+    --brown-300: 60deg 9% 72%;
+    --brown-400: 56deg 9% 61%;
+    --brown-500: 51deg 9% 53%;
+    --brown-600: 48deg 8% 48%;
+    --brown-700: 45deg 8% 40%;
+    --brown-800: 40deg 7% 34%;
+    --brown-900: 42deg 7% 28%;
+    --brown-950: 40deg 8% 15%;
+    --gray-1: 150deg 33% 99%;
+    --gray-2: 150deg 14% 97%;
+    --gray-3: 160deg 10% 94%;
+    --gray-4: 160deg 6% 91%;
+    --gray-5: 140deg 5% 88%;
+    --gray-6: 160deg 4% 85%;
+    --gray-7: 150deg 4% 80%;
+    --gray-8: 150deg 3% 73%;
+    --gray-9: 158deg 3% 54%;
+    --gray-10: 158deg 3% 50%;
+    --gray-11: 160deg 3% 38%;
+    --gray-12: 154deg 12% 12%;
+    --blue-1: 226deg 100% 66% / 0.15;
+    --blue-2: 228deg 100% 96%;
+    --blue-3: 226deg 88% 70%;
+    --blue-4: 6deg 100% 66%;
+    --red-1: 352deg 88% 68% / 0.15;
+    --red-2: 353deg 90% 96%;
+    --red-3: 352deg 97% 72%;
+    --red-4: 352deg 88% 68%;
+    --yellow-1: 44deg 100% 39% / 0.15;
+    --yellow-2: 44deg 100% 94%;
+    --yellow-3: 44deg 99% 41%;
+    --yellow-4: 45deg 100% 39%;
+    --green-1: 146deg 66% 36% / 0.15;
+    --green-2: 144deg 67% 94%;
+    --green-3: 148deg 60% 40%;
+    --green-4: 146deg 66% 36%;
+    --etc-gray-10: 158deg 3% 50% / 0.25;
+    --etc-gray-11: 160deg 3% 38% / 0.7;
+    --etc-gray-12: 154deg 12% 12% / 0.5;
+    --etc-secondary-100: 0deg 0% 91% / 0.7;
+
+    /* Color Token */
+    --primary: var(--primary-500);
+    --primary-foreground: var(--secondary-950);
+    --secondary: var(--secondary-900);
+    --secondary-foreground: var(--secondary-50);
+    --border: var(--gray-6);
+    --input: var(--gray-1);
+    --input-foreground: var(--gray-9);
+    --background: var(--brown-50);
+    --foreground: var(--secondary-950);
+    --muted: var(--etc-secondary-100);
+    --muted-foreground: var(--secondary-800);
   }
 
+  /* Color Token for dark mode */
   .dark {
-    --background: 20 14.3% 4.1%;
-    --foreground: 60 9.1% 97.8%;
-    --card: 20 14.3% 4.1%;
-    --card-foreground: 60 9.1% 97.8%;
-    --popover: 20 14.3% 4.1%;
-    --popover-foreground: 60 9.1% 97.8%;
-    --primary: 47.9 95.8% 53.1%;
-    --primary-foreground: 26 83.3% 14.1%;
-    --secondary: 12 6.5% 15.1%;
-    --secondary-foreground: 60 9.1% 97.8%;
-    --muted: 12 6.5% 15.1%;
-    --muted-foreground: 24 5.4% 63.9%;
-    --accent: 12 6.5% 15.1%;
-    --accent-foreground: 60 9.1% 97.8%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 60 9.1% 97.8%;
-    --border: 12 6.5% 15.1%;
-    --input: 12 6.5% 15.1%;
-    --ring: 35.5 91.7% 32.9%;
+    --primary: var(--primary-500);
+    --primary-foreground: var(--secondary-950);
+    --secondary: var(--secondary-900);
+    --secondary-foreground: var(--etc-gray-11);
+    --border: var(--etc-gray-11);
+    --input: var(--etc-gray-12);
+    --input-foreground: var(--gray-11);
+    --background: var(--brown-50);
+    --foreground: var(--secondary-950);
+    --muted: var(--etc-secondary-100);
+    --muted-foreground: var(--secondary-800);
   }
 }
 

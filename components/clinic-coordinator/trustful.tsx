@@ -1,6 +1,5 @@
+import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
-
-import { Section } from "../section";
 
 interface TrustfulProps {}
 
@@ -21,14 +20,14 @@ const fixtures = [
 
 export function Trustful(props: TrustfulProps) {
   return (
-    <Section className="bg-[#f7f7f7]">
+    <Section className="bg-secondary-100/70">
       <div className="container flex flex-col items-center">
         <header>
-          <h2 className="text-pretty text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h2 className="text-pretty text-center text-7 font-extrabold tablet:text-8">
             믿을 수 있는 데이터 보안과 안정적인 서비스
           </h2>
         </header>
-        <div className="mx-auto mt-12 grid gap-12 tablet:mt-[72px] tablet:max-w-4xl tablet:grid-cols-2 tablet:gap-10">
+        <div className="mx-auto mt-7 grid gap-5 tablet:mt-10 tablet:max-w-4xl tablet:grid-cols-2 tablet:gap-7">
           {fixtures.map((fixture) => (
             <Feature key={fixture.title} {...fixture} />
           ))}
@@ -48,16 +47,12 @@ function Feature({ icon, title, description, className }: FeatureCardProps) {
   const Icon = Icons[icon];
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="mb-4 flex flex-col gap-4 tablet:mb-0">
       <header className="flex items-center gap-3 tablet:flex-col tablet:items-start tablet:gap-4">
-        <Icon className="h-7 w-7 text-muted-foreground tablet:h-8 tablet:w-8" />
-        <p className="font-kr text-lg font-bold tracking-[-0.6px] text-card-foreground">
-          {title}
-        </p>
+        <Icon className="size-8 stroke-[1.6px] text-muted-foreground" />
+        <p className="text-5 font-bold text-foreground">{title}</p>
       </header>
-      <p className="break-keep font-kr text-sm tracking-[-0.05px] text-secondary-foreground">
-        {description}
-      </p>
+      <p className="break-keep text-2 text-muted-foreground">{description}</p>
     </div>
   );
 }

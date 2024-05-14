@@ -20,17 +20,13 @@ export default function Home() {
       <TechnicalSafety />
       <CTA
         mainText={
-          <h2 className="text-headline5 font-extrabold tracking-[-1.5px] text-[#f1f1f1]">
+          <h2 className="text-7 font-extrabold text-secondary-foreground">
             Work with your
             <span className="block">AI associates today</span>
           </h2>
         }
         button={
-          <Button
-            size="sm"
-            className="place-self-start font-semibold tablet:place-self-auto"
-            asChild
-          >
+          <Button className="place-self-start tablet:place-self-auto" asChild>
             <Link href={ctaConfigV2.homepage.href} target="_blank">
               {ctaConfigV2.homepage.label}
             </Link>

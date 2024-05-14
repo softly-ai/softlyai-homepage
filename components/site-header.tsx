@@ -8,10 +8,9 @@ import { ctaConfigV2, navConfig } from "@/config/site";
 
 import { cn } from "@/lib/utils";
 
+import { MainNav } from "@/components/main-nav";
+import { MobileNav } from "@/components/mobile-nav";
 import { Button } from "@/components/ui/button";
-
-import { MainNav } from "./main-nav";
-import { MobileNav } from "./mobile-nav";
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -28,18 +27,14 @@ export default function SiteHeader() {
   return (
     <div
       className={cn(
-        "sticky top-0 z-50 flex h-[var(--header-height)] w-full items-center justify-center bg-white shadow-none transition-shadow",
+        "sticky top-0 z-50 flex h-[var(--header-height)] w-full items-center justify-center bg-background shadow-1 transition-shadow",
         isScrolled && "shadow-[0_1px_4px_0_rgba(91,91,91,.1)]",
       )}
     >
       <div className="container flex items-center justify-between">
         <MainNav className="flex-1" items={navConfig.mainNav} />
         <MobileNav className="block tablet:hidden" items={navConfig.mainNav} />
-        <Button
-          size="sm"
-          className="hidden font-semibold tablet:inline-flex"
-          asChild
-        >
+        <Button className="hidden tablet:inline-flex" asChild>
           <Link target="_blank" href={ctaConfigV2.homepage.href}>
             {ctaConfigV2.homepage.label}
           </Link>

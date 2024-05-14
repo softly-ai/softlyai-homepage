@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 import { Section } from "@/components/section";
-import { Button } from "@/components/ui/button";
 import { Icons } from "@/components/ui/icons";
+import { TextLink } from "@/components/ui/link";
 
 interface AboutNewsProps {}
 
@@ -43,38 +43,36 @@ export function AboutNews(props: AboutNewsProps) {
   return (
     <Section>
       <div className="container">
-        <h2 className="text-center text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+        <h2 className="text-center text-7 font-extrabold tablet:text-8">
           News
         </h2>
-        <div className="mt-12 space-y-12 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:px-8">
+        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:space-y-8 tablet:px-6">
           <ul className="space-y-4 tablet:space-y-0">
             {news.map((newsItem) => (
               <li
-                className="flex flex-col gap-1 py-1 tablet:flex-row tablet:gap-4"
+                className="flex flex-col gap-1 tablet:flex-row tablet:gap-4 tablet:py-1"
                 key={newsItem.title}
               >
                 <Link
-                  className="font-kr text-[15px] font-medium leading-[22px] hover:underline tablet:flex-1"
+                  className="text-3 font-medium text-foreground hover:underline tablet:flex-1 tablet:truncate"
                   target="_blank"
                   href={newsItem.href}
                 >
                   {newsItem.title}
                 </Link>
-                <div className="flex items-center gap-1.5 font-kr text-xs text-muted-foreground tablet:min-w-[100px]">
-                  <p className="">{newsItem.source}</p>
-                  <span className="font-sans">•</span>
-                  <p className="">{newsItem.publishedAt}</p>
+                <div className="flex items-center gap-1 text-1 text-muted-foreground tablet:min-w-[100px]">
+                  <p>{newsItem.source}</p>
+                  <span>•</span>
+                  <p>{newsItem.publishedAt}</p>
                 </div>
               </li>
             ))}
           </ul>
           <div className="flex justify-center">
-            <Button variant="link" asChild>
-              <Link href="/news">
-                뉴스 더보기
-                <Icons.arrowRight className="h-3.5 w-3.5" />
-              </Link>
-            </Button>
+            <TextLink variant="underline" href="/news" className="font-medium">
+              뉴스 더보기
+              <Icons.arrowRight className="size-4 stroke-[1.2px]" />
+            </TextLink>
           </div>
         </div>
       </div>

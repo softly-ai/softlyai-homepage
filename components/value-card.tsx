@@ -27,12 +27,12 @@ export function ValueCard({
     >
       <header className="flex flex-col items-start gap-3">
         <div className="inline-flex items-center justify-center rounded-xl border-2 bg-white p-3.5">
-          <Icon className="h-6 w-6" />
+          <Icon className="size-8" />
         </div>
-        <h2 className="text-3xl font-semibold text-card-foreground">{value}</h2>
+        <h2 className="text-card-foreground text-3xl font-semibold">{value}</h2>
       </header>
       <div>
-        <p className="text-pretty break-keep text-sm text-card-foreground desktop:text-base">
+        <p className="text-card-foreground text-pretty break-keep text-sm desktop:text-base">
           {description}
         </p>
       </div>

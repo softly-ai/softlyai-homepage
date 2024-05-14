@@ -13,18 +13,18 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="bg-[#f7f7f7] py-14 tablet:py-[88px]">
+      <section className="bg-secondary-100/70 py-9 tablet:py-12">
         <div className="container">
-          <h1 className="text-balance text-headline4 font-extrabold tracking-[-1.5px] tablet:text-headline3">
+          <h1 className="text-balance text-7 font-extrabold tablet:text-8">
             Publications
           </h1>
         </div>
       </section>
-      <Section>
+      <Section className="py-7">
         <div className="container divide-y">
           {publications.map((publication) => (
             <div
-              className="pb-6 [&:not(:first-child)]:pt-6"
+              className="pb-5 [&:not(:first-child)]:pt-5"
               key={publication.title.replace(/\s+/g, "-").toLowerCase()}
             >
               <Publication {...publication} />
