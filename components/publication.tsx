@@ -31,7 +31,7 @@ export function Publication({
           className="text-1 font-normal text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
-        <p className="hidden text-1 font-light text-muted-foreground tablet:block">
+        <p className="hidden text-2 font-light text-muted-foreground tablet:block">
           {abstract}
         </p>
       </div>
