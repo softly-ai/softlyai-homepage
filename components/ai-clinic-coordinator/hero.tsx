@@ -37,13 +37,13 @@ export function AIClinicCoordinatorHero(props: AIClinicCoordinatorHeroProps) {
             <p className="mt-2 text-4 font-bold">진료 관련 문의 응대</p>
           </div>
         </div>
-        <div className="mx-auto block h-auto max-h-[596px] w-auto max-w-[340px] rounded-5 shadow-5">
+        <div className="mx-auto block h-auto max-h-[596px] w-auto max-w-[340px]">
           <video
             autoPlay
             loop
             muted
             playsInline
-            className="h-full w-full rounded-5 object-contain"
+            className="h-full w-full rounded-5 object-contain shadow-5"
           >
             <source
               src="/videos/api-hero-animation.mov" // Update this path to your video file
