@@ -63,7 +63,7 @@ export function AboutPosts(props: AboutPostsProps) {
           </div>
           <div className="flex justify-center">
             <Link
-              className="!font-medium"
+              className="font-medium"
               variant="underline"
               target="_blank"
               href="https://blog.softly.ai/"

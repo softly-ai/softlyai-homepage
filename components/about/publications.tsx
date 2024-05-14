@@ -38,7 +38,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
           </ul>
           <div className="flex justify-center">
             <Link
-              className="!font-medium"
+              className="font-medium"
               variant="underline"
               href="/publications"
             >

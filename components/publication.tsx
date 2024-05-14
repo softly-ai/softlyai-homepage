@@ -37,7 +37,7 @@ export function Publication({
       </div>
       <div className="flex justify-end">
         <Link
-          className="!font-medium"
+          className="font-medium"
           variant="underline"
           href={link}
           rel="noreferrer"
