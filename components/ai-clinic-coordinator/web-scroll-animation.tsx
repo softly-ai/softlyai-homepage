@@ -583,10 +583,10 @@ function Message({ message }: { message: MessageType }) {
         initial={{ opacity: 0, scale: 0 }}
         animate={{ opacity: 1, scale: 1 }}
       >
-        <button className="text-card-foreground flex h-7 items-center rounded-full border bg-muted px-4 text-2">
+        <button className="text-card-foreground flex h-9 items-center rounded-full border bg-muted px-4 text-2">
           👍🏻 좋아요! 감사합니다
         </button>
-        <button className="text-card-foreground flex h-7 items-center rounded-full border bg-transparent px-4 text-2">
+        <button className="text-card-foreground flex h-9 items-center rounded-full border bg-transparent px-4 text-2">
           🤔 흠, 아쉽네요
         </button>
       </motion.div>
