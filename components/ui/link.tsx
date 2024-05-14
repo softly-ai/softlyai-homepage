@@ -11,7 +11,7 @@ const linkVariants = cva(
     variants: {
       variant: {
         text: "!text-primary hover:!text-primary-600 active:!text-primary-700",
-        underline: "!text-foreground hover:underline",
+        underline: "!text-foreground hover:underline hover:underline-offset-4",
       },
       size: {
         xs: "text-[10px] leading-[14px]",

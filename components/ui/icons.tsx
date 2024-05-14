@@ -217,28 +217,28 @@ export const Icons = {
   externalLink: (props: LucideProps) => (
     <svg
       {...props}
-      width="15"
-      height="14"
-      viewBox="0 0 15 14"
+      width="17"
+      height="16"
+      viewBox="0 0 17 16"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      strokeWidth="1.5"
+      stroke-width="1.2"
     >
       <path
-        d="M11 7.58333V11.0833C11 11.3928 10.8771 11.6895 10.6583 11.9083C10.4395 12.1271 10.1428 12.25 9.83333 12.25H3.41667C3.10725 12.25 2.8105 12.1271 2.59171 11.9083C2.37292 11.6895 2.25 11.3928 2.25 11.0833V4.66667C2.25 4.35725 2.37292 4.0605 2.59171 3.84171C2.8105 3.62292 3.10725 3.5 3.41667 3.5H6.91667"
-        stroke="currentColor"
+        d="M14.5 8.66667V12.6667C14.5 13.0203 14.3595 13.3594 14.1095 13.6095C13.8594 13.8595 13.5203 14 13.1667 14H3.83333C3.47971 14 3.14057 13.8595 2.89052 13.6095C2.64048 13.3594 2.5 13.0203 2.5 12.6667V3.33333C2.5 2.97971 2.64048 2.64057 2.89052 2.39052C3.14057 2.14048 3.47971 2 3.83333 2H7.83333"
+        stroke="#262626"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M9.25 1.75H12.75V5.25"
-        stroke="currentColor"
+        d="M14.5 2L8.5 8"
+        stroke="#262626"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M6.33325 8.16667L12.7499 1.75"
-        stroke="currentColor"
+        d="M10.5 2H14.5V6"
+        stroke="#262626"
         strokeLinecap="round"
         strokeLinejoin="round"
       />

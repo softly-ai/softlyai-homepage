@@ -31,7 +31,7 @@ export function Publication({
           className="text-1 font-normal text-muted-foreground"
           dangerouslySetInnerHTML={authorNames}
         ></p>
-        <p className="hidden text-1 font-light text-muted-foreground tablet:block">
+        <p className="hidden text-2 font-light text-muted-foreground tablet:block">
           {abstract}
         </p>
       </div>
@@ -44,7 +44,7 @@ export function Publication({
           target="_blank"
         >
           Read the paper
-          <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
+          <Icons.externalLink className="h-4 w-4 shrink-0 text-foreground" />
         </TextLink>
       </div>
     </article>

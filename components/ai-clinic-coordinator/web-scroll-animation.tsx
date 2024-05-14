@@ -97,17 +97,17 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
               />
             </div>
           </AnimatePresence>
-          <div className="flex flex-col items-center justify-center rounded-xl bg-[#f7f7f7] px-[107px] py-10">
-            <div className="flex h-[620px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-[0_0_20.5px_0_rgba(0,0,0,0.25)]">
-              <header className="flex w-full items-center gap-3 border-b-[0.5px] p-4 px-3">
-                <CustomerBot className="size-5" />
-                <h2 className="text-balance font-semibold text-black">
+          <div className="flex flex-col items-center justify-center rounded-xl bg-[#e7e7e7]/70 px-[107px] py-[40px]">
+            <div className="flex h-[632px] w-[349px] flex-col items-start overflow-hidden rounded-xl bg-white shadow-5">
+              <header className="flex w-full items-center gap-2 border-b-[0.5px] px-3 py-4">
+                <CustomerBot className="size-8" />
+                <h2 className="text-balance text-3 font-semibold text-black">
                   ABC 병원 AI 코디네이터
                 </h2>
               </header>
               <div
                 ref={chatScrollTarget}
-                className="custom-scrollbar flex w-full flex-1 flex-col gap-3 overflow-x-hidden px-3 pt-4"
+                className="custom-scrollbar flex w-full flex-1 flex-col gap-3 overflow-x-hidden px-4 pt-4"
               >
                 {messages
                   .slice(0, visibleMessageCount)
@@ -132,7 +132,7 @@ export function WebScrollAnimation(props: WebScrollAnimationProps) {
                   </p>
                   <button
                     disabled
-                    className="p-[5px justify-center] flex size-5 items-center justify-center rounded-full bg-secondary"
+                    className="justify-center] flex size-5 items-center justify-center rounded-full bg-secondary"
                   >
                     <Icons.arrowUp className="h-4 w-4 stroke-[1.2px] text-secondary-foreground" />
                   </button>
@@ -202,7 +202,7 @@ function IntakeNote({ active, order }: IntakeNoteProps) {
               <p className="text-2 text-muted-foreground">
                 자연스러운 대화 흐름 속에서 접수지의 내용을 작성합니다
               </p>
-              <div className="relative h-[335px] w-[270px]">
+              <div className="relative h-[365px] w-[270px]">
                 <Image
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -584,7 +584,7 @@ function Message({ message }: { message: MessageType }) {
         animate={{ opacity: 1, scale: 1 }}
       >
         <button className="text-card-foreground flex h-9 items-center rounded-full border bg-muted px-4 text-2">
-          👍🏻 좋아요! 감사합니다
+          👍 좋아요! 감사합니다
         </button>
         <button className="text-card-foreground flex h-9 items-center rounded-full border bg-transparent px-4 text-2">
           🤔 흠, 아쉽네요
@@ -615,62 +615,68 @@ function Message({ message }: { message: MessageType }) {
     >
       <div className="flex items-end justify-start gap-2">
         <CustomerBot className="size-7" />
-        <div className="flex w-fit max-w-[240px] flex-col items-center justify-center rounded-4 rounded-bl-none bg-[hsl(var(--gray-3))]">
+        <div className="flex w-fit max-w-[248px] flex-col items-center justify-center rounded-4 rounded-bl-none bg-[hsl(var(--gray-3))]">
           <p className="text-card-foreground break-keep p-4 text-2 font-medium">
             {message.content}
           </p>
           {message.references && (
-            <div className="flex flex-col gap-0.5 border-t-[0.5px] border-t-border p-4">
-              <h2 className="text-2 font-bold text-muted-foreground">
+            <div className="flex w-full flex-col gap-0.5 border-t-[0.5px] border-t-border p-4">
+              <h2 className="text-1 font-bold text-muted-foreground">
                 참고자료
               </h2>
               {message.references.map((reference) => (
                 <div
-                  className="flex w-full items-center justify-between gap-1"
+                  className="flex w-full items-center gap-1"
                   key={reference.title}
                 >
-                  <span className="w-[172px] truncate text-2 text-muted-foreground underline underline-offset-2">
+                  <span className="max-w-[198px] truncate text-1 text-muted-foreground underline underline-offset-2">
                     {reference.title}
                   </span>
                   <div className="min-w-4 shrink-0">
-                    <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
+                    <Icons.externalLink className="foreground size-[14px] shrink-0 text-muted" />
                   </div>
                 </div>
               ))}
             </div>
           )}
           {message.reservation && (
-            <div className="flex flex-col gap-1 border-t-[0.5px] border-t-border p-4">
+            <div className="flex w-full flex-col gap-1 border-t-[0.5px] border-t-border p-4">
               <h2 className="text-1 font-semibold text-muted-foreground">
                 예약 내역
               </h2>
-              <ul className="ml-4 list-outside list-disc text-1 text-muted-foreground">
-                <li>성명: {message.reservation.name}</li>
-                <li>예약 병원: {message.reservation.place}</li>
-                <li>예약 일시: {message.reservation.datetime}</li>
+              <ul className="ml-2 list-none text-1 text-muted-foreground">
+                <li className="relative pl-2 before:absolute before:left-0 before:top-[7.5px] before:h-[2px] before:w-[2px] before:rounded-full before:bg-foreground">
+                  성명: {message.reservation.name}
+                </li>
+                <li className="relative pl-2 before:absolute before:left-0 before:top-[7.5px] before:h-[2px] before:w-[2px] before:rounded-full before:bg-foreground">
+                  예약 병원: {message.reservation.place}
+                </li>
+                <li className="relative pl-2 before:absolute before:left-0 before:top-[7.5px] before:h-[2px] before:w-[2px] before:rounded-full before:bg-foreground">
+                  예약 일시: {message.reservation.datetime}
+                </li>
               </ul>
             </div>
           )}
         </div>
       </div>
       {message.recommendations && (
-        <div className="ml-[42px] mt-[12px] flex gap-3">
+        <div className="ml-[38px] mt-[12px] flex gap-3">
           {message.recommendations.map((recommendation) => (
             <div
               key={recommendation.title}
               className="flex w-[145px] flex-col rounded-3 border"
             >
               <div className="img-box h-[120px] bg-muted"></div>
-              <div className="text-box flex min-w-0 items-center  gap-[10px] p-3 text-muted-foreground">
+              <div className="text-box flex min-w-0 items-center justify-between gap-[10px] p-3 text-foreground">
                 <div className="flex max-w-[95px] flex-col gap-1">
                   <p className="text-2 font-bold text-muted-foreground">
                     {recommendation.title}
                   </p>
-                  <p className="truncate text-2 font-medium text-muted-foreground">
+                  <p className="truncate text-1 text-muted-foreground">
                     {recommendation.description}
                   </p>
                 </div>
-                <Icons.externalLink className="h-4 w-4 shrink-0 stroke-[1.2px] text-foreground" />
+                <Icons.externalLink className="h-4 w-4 shrink-0 text-muted-foreground" />
               </div>
             </div>
           ))}

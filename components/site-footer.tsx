@@ -85,8 +85,8 @@ export default function SiteFooter() {
             2024 © SoftlyAI. All Rights Reserved
           </p>
         </div>
-        <div className="logo-box grid grid-cols-3 gap-2 tablet:gap-0">
-          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 pt-0">
+        <div className="logo-box flex gap-2">
+          <div className="flex min-w-[126px] flex-1 flex-col items-center justify-between gap-1 pt-0">
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill
@@ -103,7 +103,7 @@ export default function SiteFooter() {
               </p>
             </header>
           </div>
-          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-50">
+          <div className="flex flex-1 flex-col items-center justify-between gap-1 opacity-50">
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill
@@ -121,7 +121,7 @@ export default function SiteFooter() {
               </p>
             </header>
           </div>
-          <div className="flex flex-1 flex-col items-center justify-between gap-1.5 p-1 opacity-50">
+          <div className="flex min-w-[105px] flex-1 flex-col items-center justify-between gap-1 opacity-50">
             <div className="relative aspect-square h-[52px] w-[52px]">
               <Image
                 fill

@@ -38,7 +38,10 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
         <DropdownMenuContent>
           {navItem.links.map((link) => (
             <DropdownMenuItem key={link.label} asChild>
-              <Link href={link.href}>
+              <Link
+                target={link.external ? "_blank" : "_self"}
+                href={link.href}
+              >
                 <p className="text-2 font-medium">{link.label}</p>
               </Link>
             </DropdownMenuItem>
@@ -49,7 +52,10 @@ export function MainNavItem({ navItem }: MainNavItemProps) {
         <DropdownMenuContent className="w-[280px]">
           {navItem.products.map((product) => (
             <DropdownMenuItem key={product.title} asChild>
-              <Link href={product.href}>
+              <Link
+                target={product.external ? "_blank" : "_self"}
+                href={product.href}
+              >
                 <p className="text-2 font-medium">{product.title}</p>
                 <p className="text-1 font-light">{product.description}</p>
               </Link>

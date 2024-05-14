@@ -46,7 +46,7 @@ export function AboutNews(props: AboutNewsProps) {
         <h2 className="text-center text-7 font-extrabold tablet:text-8">
           News
         </h2>
-        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:space-y-8">
+        <div className="mt-7 space-y-6 tablet:mx-auto tablet:mt-[72px] tablet:max-w-4xl tablet:space-y-8 tablet:px-6">
           <ul className="space-y-4 tablet:space-y-0">
             {news.map((newsItem) => (
               <li
@@ -54,7 +54,7 @@ export function AboutNews(props: AboutNewsProps) {
                 key={newsItem.title}
               >
                 <Link
-                  className="text-3 font-medium text-foreground hover:underline tablet:flex-1"
+                  className="text-3 font-medium text-foreground hover:underline tablet:flex-1 tablet:truncate"
                   target="_blank"
                   href={newsItem.href}
                 >
@@ -71,7 +71,7 @@ export function AboutNews(props: AboutNewsProps) {
           <div className="flex justify-center">
             <TextLink variant="underline" href="/news" className="font-medium">
               뉴스 더보기
-              <Icons.arrowRight className="size-5 stroke-[1.2px]" />
+              <Icons.arrowRight className="size-4 stroke-[1.2px]" />
             </TextLink>
           </div>
         </div>
