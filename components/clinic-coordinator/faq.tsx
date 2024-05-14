@@ -46,7 +46,7 @@ export function FAQ(props: FAQProps) {
           </h2>
         </header>
         <div className="mx-auto mt-7 w-full max-w-[752px] tablet:mx-13 tablet:mt-10">
-          <Accordion className="w-full" type="single" collapsible>
+          <Accordion type="single" collapsible>
             {questionList.map((faq, index) => (
               <AccordionItem key={`faq_${index}`} value={`faq_${index}`}>
                 <AccordionTrigger>{faq.question}</AccordionTrigger>
