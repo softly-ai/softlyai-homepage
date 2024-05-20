@@ -1,4 +1,3 @@
-import Link from "next/link";
 import fixtures from "@/fixtures/publication";
 
 import { Section } from "@/components/section";
@@ -24,7 +23,7 @@ export function AboutPublications(props: AboutPublicationsProps) {
                 <TextLink
                   variant="underline"
                   size="lg"
-                  className="tablet:flex-1 tablet:truncate"
+                  className="w-full tablet:block tablet:truncate"
                   target="_blank"
                   href={publication.link}
                 >
