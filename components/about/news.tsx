@@ -53,13 +53,15 @@ export function AboutNews(props: AboutNewsProps) {
                 className="flex flex-col gap-1 tablet:flex-row tablet:gap-4 tablet:py-1"
                 key={newsItem.title}
               >
-                <Link
-                  className="text-3 font-medium text-foreground hover:underline tablet:flex-1 tablet:truncate"
+                <TextLink
+                  variant="underline"
+                  size="lg"
+                  className="tablet:flex-1 tablet:truncate"
                   target="_blank"
                   href={newsItem.href}
                 >
                   {newsItem.title}
-                </Link>
+                </TextLink>
                 <div className="flex items-center gap-1 text-1 text-muted-foreground tablet:min-w-[100px]">
                   <p>{newsItem.source}</p>
                   <span>•</span>
