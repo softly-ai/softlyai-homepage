@@ -20,9 +20,11 @@ export default function Page() {
     <>
       <Section className="bg-secondary-100/70 py-11 tablet:py-13">
         <div className="container space-y-4 tablet:space-y-5">
-          <h1 className="text-balance text-center text-[38px] font-extrabold leading-[42px] tracking-[-0.4px] tablet:text-[44px] tablet:leading-[48px]">
-            We help people focus on{" "}
-            <span className="inline tablet:block">what matters the most</span>
+          <h1 className="text-balance text-center text-[30px] font-extrabold leading-6 tracking-[-0.4px] tablet:text-[36px] tablet:leading-7">
+            We help people focus on what matters the most{" "}
+            <span className="inline tablet:block">
+              - making better decisions faster
+            </span>
           </h1>
           <p className="text-center text-2">
             AI is not just a tool, but a partner in progress.{" "}
