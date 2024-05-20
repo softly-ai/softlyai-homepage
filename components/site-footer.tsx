@@ -5,6 +5,8 @@ import { navConfig, socialConfig } from "@/config/site";
 
 import { Icons } from "@/components/ui/icons";
 
+import { TextLink } from "./ui/link";
+
 export default function SiteFooter() {
   return (
     <footer className="container my-9 tablet:my-11">
@@ -38,13 +40,15 @@ export default function SiteFooter() {
                   {nav.products &&
                     nav.products.map((product) => (
                       <li key={product.title}>
-                        <Link
-                          className="transition-opacity hover:opacity-60"
+                        <TextLink
+                          variant="underline"
+                          size="md"
+                          className="font-normal"
                           target={product.external ? "_blank" : "_self"}
                           href={product.href}
                         >
                           {product.title}
-                        </Link>
+                        </TextLink>
                       </li>
                     ))}
                   {nav.links &&
@@ -57,13 +61,15 @@ export default function SiteFooter() {
                       },
                     ].map((link) => (
                       <li key={link.label}>
-                        <Link
-                          className="transition-opacity hover:opacity-60"
+                        <TextLink
+                          variant="underline"
+                          size="md"
+                          className="font-normal"
                           target={link.external ? "_blank" : "_self"}
                           href={link.href}
                         >
                           {link.label}
-                        </Link>
+                        </TextLink>
                       </li>
                     ))}
                 </ul>
