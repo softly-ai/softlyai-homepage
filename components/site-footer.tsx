@@ -42,7 +42,6 @@ export default function SiteFooter() {
                       <li key={product.title}>
                         <TextLink
                           variant="underline"
-                          size="md"
                           className="font-normal"
                           target={product.external ? "_blank" : "_self"}
                           href={product.href}
@@ -63,7 +62,6 @@ export default function SiteFooter() {
                       <li key={link.label}>
                         <TextLink
                           variant="underline"
-                          size="md"
                           className="font-normal"
                           target={link.external ? "_blank" : "_self"}
                           href={link.href}
