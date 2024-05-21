@@ -14,46 +14,18 @@ const DropdownMenuPortal = DropdownMenuPrimitive.Portal;
 const DropdownMenuTrigger = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.Trigger>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Trigger>
->(({ className, children, ...props }, ref) => {
-  const [isActive, setIsActive] = React.useState(false);
-  const triggerRef = React.useRef<HTMLButtonElement>(null);
-
-  // imperatively expose the triggerRef to parent components
-  React.useImperativeHandle(ref, () => triggerRef.current!);
-
-  // event listener to detect if the click is outside the dropdown trigger
-  React.useEffect(() => {
-    const handleClick = (e: MouseEvent) => {
-      if (
-        triggerRef.current &&
-        !triggerRef.current.contains(e.target as HTMLElement)
-      ) {
-        setIsActive(false);
-      }
-    };
-
-    document.addEventListener("mousedown", handleClick);
-    return () => document.removeEventListener("mousedown", handleClick);
-  }, []);
-
-  return (
-    <DropdownMenuPrimitive.Trigger
-      ref={triggerRef}
-      className={cn(
-        "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium hover:bg-muted disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
-        !isActive &&
-          "hover:!text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary",
-        isActive && "active:!text-foreground", // force active state to prevent override by hover
-        className,
-      )}
-      onMouseDown={() => setIsActive(true)}
-      onMouseUp={() => setIsActive(false)}
-      {...props}
-    >
-      {children}
-    </DropdownMenuPrimitive.Trigger>
-  );
-});
+>(({ className, children, ...props }, ref) => (
+  <DropdownMenuPrimitive.Trigger
+    ref={ref}
+    className={cn(
+      "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:!text-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:!text-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
+      className,
+    )}
+    {...props}
+  >
+    {children}
+  </DropdownMenuPrimitive.Trigger>
+));
 DropdownMenuTrigger.displayName = DropdownMenuPrimitive.Trigger.displayName;
 
 const DropdownMenuContent = React.forwardRef<
