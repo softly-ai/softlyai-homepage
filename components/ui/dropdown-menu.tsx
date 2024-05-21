@@ -14,18 +14,32 @@ const DropdownMenuPortal = DropdownMenuPrimitive.Portal;
 const DropdownMenuTrigger = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.Trigger>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Trigger>
->(({ className, children, ...props }, ref) => (
-  <DropdownMenuPrimitive.Trigger
-    ref={ref}
-    className={cn(
-      "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary active:bg-muted active:!text-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-muted-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
-      className,
-    )}
-    {...props}
-  >
-    {children}
-  </DropdownMenuPrimitive.Trigger>
-));
+>(({ className, children, ...props }, ref) => {
+  const [isActive, setIsActive] = React.useState(false);
+
+  return (
+    <DropdownMenuPrimitive.Trigger
+      ref={ref}
+      className={cn(
+        "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-muted-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
+        !isActive &&
+          "hover:bg-muted hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary",
+        isActive && "active:bg-muted active:!text-foreground", // force active state to prevent override by hover
+        className,
+      )}
+      onPointerDown={() => {
+        setIsActive(true);
+      }}
+      onPointerUp={(e) => {
+        setIsActive(false);
+        e.currentTarget.blur(); // lose focus after click
+      }}
+      {...props}
+    >
+      {children}
+    </DropdownMenuPrimitive.Trigger>
+  );
+});
 DropdownMenuTrigger.displayName = DropdownMenuPrimitive.Trigger.displayName;
 
 const DropdownMenuContent = React.forwardRef<
