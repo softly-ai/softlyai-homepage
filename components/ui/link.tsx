@@ -6,7 +6,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const linkVariants = cva(
-  "inline-flex items-center justify-center gap-1 font-normal",
+  "inline-flex items-center justify-start gap-1 font-normal",
   {
     variants: {
       variant: {
@@ -14,9 +14,10 @@ const linkVariants = cva(
         underline: "!text-foreground hover:underline hover:underline-offset-4",
       },
       size: {
-        xs: "text-[10px] leading-[14px]",
-        sm: "text-1",
-        md: "text-2",
+        xs: "text-[10px] leading-[14px] font-normal",
+        sm: "text-1 font-normal",
+        md: "text-2 font-medium",
+        lg: "text-3 font-medium",
       },
     },
     defaultVariants: {
@@ -41,6 +42,7 @@ const TextLink = React.forwardRef<HTMLAnchorElement, TextLinkProps>(
       href,
       children,
       variant,
+      size,
       disabled = false,
       asChild = false,
       ...props
@@ -51,7 +53,7 @@ const TextLink = React.forwardRef<HTMLAnchorElement, TextLinkProps>(
       return (
         <Slot
           className={cn(
-            linkVariants({ variant }),
+            linkVariants({ variant, size }),
             className,
             disabled && "pointer-events-none opacity-50",
           )}
@@ -65,7 +67,7 @@ const TextLink = React.forwardRef<HTMLAnchorElement, TextLinkProps>(
     return (
       <NextLink
         className={cn(
-          linkVariants({ variant }),
+          linkVariants({ variant, size }),
           className,
           disabled && "pointer-events-none opacity-50",
         )}
