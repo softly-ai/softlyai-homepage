@@ -21,7 +21,7 @@ const DropdownMenuTrigger = React.forwardRef<
     <DropdownMenuPrimitive.Trigger
       ref={ref}
       className={cn(
-        "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium hover:bg-muted disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-muted-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
+        "flex h-8 cursor-default select-none items-center gap-1 rounded-3 px-3 text-2 font-medium hover:bg-muted disabled:pointer-events-none disabled:opacity-50 data-[state=open]:bg-muted data-[state=open]:text-foreground data-[state=closed]:outline-none data-[state=closed]:ring-0 [&[data-state=open]>svg]:rotate-180",
         !isActive &&
           "hover:text-muted-foreground focus:outline-none focus-visible:!ring-1 focus-visible:!ring-primary",
         isActive && "active:!text-foreground", // force active state to prevent override by hover
