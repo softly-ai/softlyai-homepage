@@ -8,6 +8,12 @@ interface AboutNewsProps {}
 
 const news = [
   {
+    title: "소프트리에이아이, AI 마켓 리서치 서비스에 나스닥 종목 추가",
+    source: "뉴스1",
+    publishedAt: "2024년 5월 28일",
+    href: "https://www.news1.kr/articles/5428988",
+  },
+  {
     title: "소프트리에이아이, 'AI 병원코디' 출시…환자 맞춤형 응대 서비스 제공",
     source: "머니투데이",
     publishedAt: "2024년 2월 27일",
