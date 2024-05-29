@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 import { Section } from "@/components/section";
 import { Icons } from "@/components/ui/icons";
 import { TextLink } from "@/components/ui/link";
@@ -36,12 +34,6 @@ const news = [
     source: "KISO 저널",
     publishedAt: "2022년 9월 27일",
     href: "https://journal.kiso.or.kr/?p=11827",
-  },
-  {
-    title: "소프트리에이아이, Google Founders Academy 선정",
-    source: "구글코리아 블로그",
-    publishedAt: "2022년 9월 6일",
-    href: "https://blog.google/intl/ko-kr/company-news/outreach-initiatives/2022_09_google-for-startups-founders-academy/",
   },
 ];
 
