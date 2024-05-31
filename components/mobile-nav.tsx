@@ -71,7 +71,7 @@ export function MobileNav({ items, className }: MobileNavProps) {
           <div className="mt-5 text-center">
             <Button asChild>
               <Link target="_blank" href={ctaConfigV2.homepage.href}>
-                Request a demo
+                {ctaConfigV2.homepage.label}
               </Link>
             </Button>
           </div>
