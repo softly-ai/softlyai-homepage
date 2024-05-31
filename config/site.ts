@@ -58,7 +58,7 @@ export const navConfig: NavConfig = {
 export const ctaConfigV2 = {
   homepage: {
     label: "Request a demo",
-    href: "https://calendly.com/softly-ai/clinic-coordinator-api",
+    href: "https://forms.gle/inWkzRhLhYpMFahL6",
   },
   products: {
     aiClinicCoordinator: {
