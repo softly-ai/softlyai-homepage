@@ -82,8 +82,8 @@ export default function SiteFooter() {
             회사명: (주)소프트리에이아이 | 대표자: 박성준 | 사업자등록번호:
             843-81-02613
             <br />
-            주소: 서울특별시 강남구 역삼로 165 해성빌딩 팁스타운, 5층 C |
-            연락처: contact@softly.ai
+            주소: 서울특별시 강남구 역삼로 169, 팁스타운 S2 7층 C | 연락처:
+            contact@softly.ai
           </p>
           <p className="w-full text-pretty text-center text-1 font-normal text-muted-foreground tablet:text-left tablet:text-xs">
             2024 © SoftlyAI. All Rights Reserved
