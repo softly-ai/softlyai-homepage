@@ -8,11 +8,13 @@ import { LogoRails } from "@/components/homepage/logo-rails";
 import { Products } from "@/components/homepage/products";
 import { SkillsAndCompetencies } from "@/components/homepage/skills-and-competencies";
 import { TechnicalSafety } from "@/components/homepage/technical-safety";
+import { LiquidationAlert } from "@/components/liquidation-alert";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
     <>
+      <LiquidationAlert />
       <HomepageHero />
       <LogoRails />
       <Products />
